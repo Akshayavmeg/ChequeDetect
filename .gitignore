@@ -1,0 +1,47 @@
+# Environment / secrets
+.env
+*.env.local
+
+# Node / frontend
+node_modules/
+dist/
+
+# Java / backend
+target/
+*.class
+
+# Python / ai-service
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Real cheque dataset (IDRBT): never commit images or dataset files
+datasets/idrbt/
+
+# Added for publishing: never commit data, model weights, outputs or local state
+.env.*
+!.env.example
+*.pdiparams
+*.pdparams
+*.onnx
+*.pt
+*.log
+*.tsbuildinfo
+storage/
+datasets/
+ocr-eval/
+ocr-poc/
+trocr-poc/
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+!docs/**/*.png

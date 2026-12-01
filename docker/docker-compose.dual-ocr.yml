@@ -1,0 +1,50 @@
+# EXPERIMENTAL Dual-OCR comparison. DEVELOPMENT ONLY. This file is an OVERRIDE: the standard stack (docker-compose.yml) is unchanged and runs exactly as before without it.
+#
+#   docker compose -f docker-compose.yml -f docker-compose.dual-ocr.yml --profile dual-ocr up -d --build ocr-dual backend
+#
+# What it adds:
+#  - ocr-dual: a SEPARATE image/container (PP-OCRv5 baseline + PP-OCRv6 Small recogniser on the same PP-OCRv5 detections). The production ai-service is not touched.
+#    Weights are mounted READ-ONLY from the host and verified against the DUALOCR-2 hashes at start-up; nothing is downloaded. 3 GB memory cap (no swap), 2 threads.
+#    It is on an INTERNAL-ONLY network (no route to the internet, no published port): cheque images never leave the machine, and only the backend can reach it.
+#  - backend: app.ocr.dual.enabled=true (the code default is false) and a second network to reach ocr-dual. Recreating the backend restarts it: do this deliberately in development.
+# Required in docker/.env: DUAL_OCR_V5_MODELS (folder holding PP-OCRv5_mobile_det and PP-OCRv5_mobile_rec) and DUAL_OCR_V6_MODELS (folder holding PP-OCRv6_small_rec).
+services:
+  ocr-dual:
+    profiles: ["dual-ocr"]
+    build:
+      context: ..
+      dockerfile: ocr-dual/Dockerfile
+    environment:
+      INTERNAL_API_KEY: ${INTERNAL_API_KEY}
+      OMP_NUM_THREADS: "2"
+      ENHANCE_VARIANT_DIR: /variants   # EXPERIMENTAL enhancement: derived (preprocessed) images only; the original cheque is never written
+    volumes:
+      - ${DUAL_OCR_V5_MODELS:?set DUAL_OCR_V5_MODELS in docker/.env}:/models/v5:ro
+      - ${DUAL_OCR_V6_MODELS:?set DUAL_OCR_V6_MODELS in docker/.env}:/models/v6:ro
+      - dual_ocr_variants:/variants
+    mem_limit: 3g
+    memswap_limit: 3g
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    networks: [dual_ocr]
+
+  backend:
+    environment:
+      APP_OCR_DUAL_ENABLED: "true"
+      # EXPERIMENTAL OCR enhancement: SEPARATE flags, all false unless you set them in docker/.env (see docs/OCR-ENHANCEMENT-EXPERIMENT.md)
+      APP_OCR_ENHANCE_ENABLED: ${APP_OCR_ENHANCE_ENABLED:-false}
+      APP_OCR_ENHANCE_PREPROCESSING: ${APP_OCR_ENHANCE_PREPROCESSING:-false}
+      APP_OCR_ENHANCE_TESSERACT: ${APP_OCR_ENHANCE_TESSERACT:-false}
+      DUAL_OCR_URL: http://ocr-dual:8000
+    networks: [default, dual_ocr]
+
+networks:
+  dual_ocr:
+    internal: true
+
+volumes:
+  dual_ocr_variants:

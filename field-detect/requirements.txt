@@ -1,0 +1,9 @@
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+python-multipart
+pillow
+numpy
+# Test-only
+pytest==9.2.0
+httpx==0.29.0
+# NOT included on purpose: torch / onnxruntime. A real detector is added only after a trained model has been evaluated and the licences (B6-B8) are cleared.

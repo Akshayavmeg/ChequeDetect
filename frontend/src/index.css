@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    @apply h-full;
+  }
+
+  body {
+    @apply bg-surface-subtle text-text-primary font-sans antialiased;
+  }
+}
+
+@layer components {
+  .cd-section { @apply mb-4 rounded-md border border-border bg-surface-subtle p-4 text-sm; }
+  .cd-section h3 { @apply mb-2 text-sm font-semibold text-primary; }
+  .cd-panel { @apply space-y-4 rounded-md border border-border bg-surface p-5 shadow-card; }
+  .cd-panel h3 { @apply text-base font-semibold text-primary; }
+  .cd-card { @apply rounded-md border border-border bg-surface shadow-card; }
+}

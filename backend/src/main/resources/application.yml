@@ -1,0 +1,149 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: cheque-backend
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/cheque_db}
+    username: ${DB_USERNAME:cheque_app}
+    password: ${DB_PASSWORD:}
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 11MB
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    locations: filesystem:${MIGRATIONS_PATH:../database/migrations}
+    baseline-on-migrate: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: when-authorized
+
+app:
+  jwt:
+    # Required, no default: never hardcode a signing secret. Set via env var.
+    secret: ${JWT_SECRET}
+    expiration-seconds: ${JWT_EXPIRATION_SECONDS:3600}
+  cors:
+    allowed-origin: ${FRONTEND_ORIGIN:http://localhost:5173}
+  storage:
+    # Never served statically. In Docker this is a persistent named volume.
+    root: ${APP_STORAGE_ROOT:./storage}
+    max-file-bytes: 10485760
+  ai:
+    # Internal AI service (Docker network only). The key is shared with the AI service via INTERNAL_API_KEY; never hardcoded.
+    base-url: ${AI_SERVICE_URL:http://localhost:8000}
+    api-key: ${INTERNAL_API_KEY:}
+    connect-timeout-ms: 3000
+    read-timeout-ms: 120000
+    stale-after-seconds: 300
+  ocr:
+    dual:
+      # EXPERIMENTAL Dual-OCR comparison (PP-OCRv5 baseline vs PP-OCRv6 Small candidate, same v5 detections). SHIPS DISABLED: while false no endpoint does any work and the
+      # standard OCR workflow is exactly as before. Enable only in development (docker compose dual-ocr profile). The key is shared with the experimental service via the environment.
+      enabled: ${APP_OCR_DUAL_ENABLED:false}
+      base-url: ${DUAL_OCR_URL:http://ocr-dual:8000}
+      api-key: ${INTERNAL_API_KEY:}
+      connect-timeout-ms: 3000
+      read-timeout-ms: 150000
+    yolo:
+      # EXPERIMENTAL field localisation (a detector that only LOCATES fields). SHIPS FALSE. It never reads text and never declares a field absent: only an operator can confirm absence.
+      enabled: ${APP_OCR_YOLO_ENABLED:false}
+      base-url: ${FIELD_DETECT_URL:http://field-detect:8000}
+      api-key: ${INTERNAL_API_KEY:}
+      connect-timeout-ms: 3000
+      read-timeout-ms: 120000
+    enhance:
+      # EXPERIMENTAL OCR enhancement pipeline (OpenCV variants, Tesseract printed-field fallback, anchor-based payee candidates). EVERY flag SHIPS FALSE and is independent of the
+      # Dual-OCR flag. preprocessing-enabled adds the image variants below; tesseract-enabled allows the offline Tesseract fallback. Nothing here confirms or approves anything.
+      enabled: ${APP_OCR_ENHANCE_ENABLED:false}
+      preprocessing-enabled: ${APP_OCR_ENHANCE_PREPROCESSING:false}
+      tesseract-enabled: ${APP_OCR_ENHANCE_TESSERACT:false}
+      variants: original,deskew,denoise,contrast,adaptive,combined
+      base-url: ${DUAL_OCR_URL:http://ocr-dual:8000}
+      api-key: ${INTERNAL_API_KEY:}
+      connect-timeout-ms: 3000
+      read-timeout-ms: 900000
+  validation:
+    # Business policy is configuration, never code. The date policy below is a DEVELOPMENT ASSUMPTION, not a MassMutual policy.
+    time-zone: Asia/Kolkata
+    date-policy:
+      id: IN-DEFAULT-3M
+      jurisdiction: IN
+      validity-months: 3          # DEVELOPMENT ASSUMPTION (unconfirmed)
+      future-dated-allowed: false # DEVELOPMENT ASSUMPTION (unconfirmed)
+      tolerance-days: 0           # DEVELOPMENT ASSUMPTION (unconfirmed)
+    # CRITICAL severity requires the rule's policy to be confirmed by MassMutual. ALL MUST SHIP AS false; only tests may override.
+    policy-confirmed:
+      CHEQUE_DATE: false
+      CHEQUE_SERIES: false
+      ACCOUNT_STATUS: false
+      DUPLICATE: false
+    min-field-confidence: 0.90
+    payee-match-threshold: 0.92
+    payee-partial-threshold: 0.75
+  banking:
+    # 'mock' = fictional seed data; allowed only with the dev or test profile (startup fails otherwise). Use 'none' elsewhere.
+    provider: ${BANKING_PROVIDER:none}
+  fraud:
+    # M6 fraud analysis. EVERY module ships DISABLED: enabling one needs evaluation evidence and explicit approval (design F-12).
+    # All thresholds are unvalidated assumptions: there is no labelled data and no base rate behind them.
+    modules:
+      TAMPERING: false
+      DUPLICATE: false
+      SIGNATURE: false
+      PATTERNS: false
+      # M7 anomaly module (detectors A1/A2/A4/A5 exist but are unevaluated). Ships DISABLED; enabling needs evaluation evidence and explicit approval.
+      ANOMALY: false
+    patterns:
+      burst-window-hours: 24
+      burst-weak: 5
+      burst-moderate: 10
+      payee-reuse-weak: 3
+      payee-reuse-moderate: 6
+      date-cluster-weak: 5
+      date-cluster-moderate: 10
+    tampering:
+      max-strength: WEAK   # image-integrity indicators are capped at WEAK while unevaluated
+    stale-after-seconds: 600
+  decision:
+    # M8 decision engine (recommendation only, B-1). Ships DISABLED. Approved defaults 2026-11-30: B-2 APPROVE means "No concern identified under the configured
+    # checks"; B-3 every critical rule failure routes to MANUAL_REVIEW (no rejection recommendation exists); B-4 fresh validation and all four confirmations are
+    # required, a completed fraud module is not; B-5 soft evidence never rejects. B-6..B-15 remain open. Enabling needs explicit approval.
+    enabled: false
+    policy-version: m8.policy.b1-b5-defaults
+    approval-policy-confirmed: false
+    required-confirmations: [ACCOUNT_NUMBER, PAYEE_NAME, CHEQUE_DATE, AMOUNT]
+    required-fraud-modules: []
+  anomaly:
+    # M7 anomaly detectors (A1 amount outlier, A2 step change, A4 frequency burst, A5 new payee). EVERY number is an unvalidated assumption: there is no
+    # labelled data and no base rate behind any of them. The module itself stays DISABLED (app.fraud.modules.ANOMALY=false).
+    max-strength: MODERATE      # no anomaly indicator is ever STRONG
+    baseline-limit: 200         # most recent eligible records read for a baseline
+    amount:
+      min-history: 10           # fewer eligible confirmed amounts -> INCONCLUSIVE
+      deviation-weak: 3.5       # robust deviation (median/MAD) from the account's earlier amounts
+      deviation-moderate: 6.0
+      relative-scale-floor: 0.05   # keeps the scale above zero when every earlier amount is identical
+    step:
+      recent-count: 5           # fewer recent amounts -> INCONCLUSIVE
+      ratio-weak: 3.0           # amount / median of the recent amounts (or its inverse)
+      ratio-moderate: 5.0
+    frequency:
+      min-history: 10           # fewer eligible dated records -> INCONCLUSIVE
+      window-days: 7
+      min-burst-count: 4        # cheques in the window (this one included) below this are never flagged
+      deviation-weak: 3.0
+      deviation-moderate: 5.0
+    payee:
+      min-history: 10           # fewer eligible confirmed payees -> INCONCLUSIVE (unless the payee is on the reference list)

@@ -1,0 +1,98 @@
+# Test-only configuration. Automatically picked up by the test classpath in
+# place of src/main/resources/application.yml.
+#
+# The Flyway migration (database/migrations) is Postgres-specific (pgcrypto,
+# JSONB) and is NOT exercised here — Docker/Postgres aren't available in this
+# environment. Tests instead run against H2 with the schema generated
+# directly from the JPA entities, which is sufficient for what M1 has entity
+# classes for (User). The real migration SQL is reviewed by hand against
+# docs/database-design.md; it has not been run against a live PostgreSQL.
+spring:
+  datasource:
+    url: jdbc:h2:mem:cheque_test;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  flyway:
+    enabled: false
+
+app:
+  jwt:
+    # Test-only signing secret. Never used outside the automated test suite.
+    secret: test-only-signing-secret-do-not-use-outside-automated-tests
+    expiration-seconds: 3600
+  cors:
+    allowed-origin: http://localhost:5173
+  storage:
+    root: ${java.io.tmpdir}/cheque-upload-tests
+    max-file-bytes: 10485760
+  ai:
+    base-url: http://localhost:1
+    api-key: test-only-internal-api-key
+    connect-timeout-ms: 500
+    read-timeout-ms: 1000
+    stale-after-seconds: 300
+  validation:
+    time-zone: Asia/Kolkata
+    date-policy:
+      id: IN-DEFAULT-3M
+      jurisdiction: IN
+      validity-months: 3
+      future-dated-allowed: false
+      tolerance-days: 0
+    policy-confirmed:
+      CHEQUE_DATE: false
+      CHEQUE_SERIES: false
+      ACCOUNT_STATUS: false
+      DUPLICATE: false
+    min-field-confidence: 0.90
+    payee-match-threshold: 0.92
+    payee-partial-threshold: 0.75
+  banking:
+    provider: none
+  fraud:
+    # M6 fraud analysis. EVERY module ships DISABLED: enabling one needs evaluation evidence and explicit approval (design F-12).
+    # All thresholds are unvalidated assumptions: there is no labelled data and no base rate behind them.
+    modules:
+      TAMPERING: false
+      DUPLICATE: false
+      SIGNATURE: false
+      PATTERNS: false
+      # M7 anomaly module (detectors A1/A2/A4/A5 exist but are unevaluated). Ships DISABLED; enabling needs evaluation evidence and explicit approval.
+      ANOMALY: false
+    patterns:
+      burst-window-hours: 24
+      burst-weak: 5
+      burst-moderate: 10
+      payee-reuse-weak: 3
+      payee-reuse-moderate: 6
+      date-cluster-weak: 5
+      date-cluster-moderate: 10
+    tampering:
+      max-strength: WEAK   # image-integrity indicators are capped at WEAK while unevaluated
+    stale-after-seconds: 600
+  anomaly:
+    # M7 anomaly detectors (A1 amount outlier, A2 step change, A4 frequency burst, A5 new payee). EVERY number is an unvalidated assumption: there is no
+    # labelled data and no base rate behind any of them. The module itself stays DISABLED (app.fraud.modules.ANOMALY=false).
+    max-strength: MODERATE      # no anomaly indicator is ever STRONG
+    baseline-limit: 200         # most recent eligible records read for a baseline
+    amount:
+      min-history: 10           # fewer eligible confirmed amounts -> INCONCLUSIVE
+      deviation-weak: 3.5       # robust deviation (median/MAD) from the account's earlier amounts
+      deviation-moderate: 6.0
+      relative-scale-floor: 0.05   # keeps the scale above zero when every earlier amount is identical
+    step:
+      recent-count: 5           # fewer recent amounts -> INCONCLUSIVE
+      ratio-weak: 3.0           # amount / median of the recent amounts (or its inverse)
+      ratio-moderate: 5.0
+    frequency:
+      min-history: 10           # fewer eligible dated records -> INCONCLUSIVE
+      window-days: 7
+      min-burst-count: 4        # cheques in the window (this one included) below this are never flagged
+      deviation-weak: 3.0
+      deviation-moderate: 5.0
+    payee:
+      min-history: 10           # fewer eligible confirmed payees -> INCONCLUSIVE (unless the payee is on the reference list)

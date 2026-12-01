@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f6aa8"/><stop offset="1" stop-color="#a9c0dc"/></linearGradient>
+<linearGradient id="stone" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8f8a82"/><stop offset=".5" stop-color="#b3ada2"/><stop offset="1" stop-color="#8f8a82"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16263d"/><stop offset="1" stop-color="#e0b878"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".7" r=".5"><stop offset="0" stop-color="#ffd9a0" stop-opacity=".8"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="600" height="1000" fill="url(#sky)"/>
+<rect x="0" y="260" width="600" height="600" fill="url(#stone)"/>
+<rect x="150" y="180" width="300" height="680" fill="#a29c91"/>
+<rect x="215" y="215" width="170" height="14" fill="#6f6a62"/>
+<g fill="url(#glass)"><rect x="40" y="380" width="60" height="400"/><rect x="120" y="380" width="60" height="400"/><rect x="420" y="380" width="60" height="400"/><rect x="500" y="380" width="60" height="400"/></g>
+<rect x="195" y="330" width="210" height="530" fill="#2a2a2c"/>
+<rect x="210" y="350" width="180" height="510" fill="url(#glass)"/>
+<g fill="#7d776d"><rect x="280" y="350" width="6" height="510"/><rect x="314" y="350" width="6" height="510"/></g>
+<rect x="0" y="860" width="600" height="140" fill="#6c6a68"/>
+<rect x="0" y="860" width="600" height="5" fill="#8d8a84"/>
+<ellipse cx="300" cy="860" rx="260" ry="120" fill="url(#glow)"/>
+<g fill="#2f4a33"><ellipse cx="60" cy="760" rx="30" ry="70"/><ellipse cx="540" cy="760" rx="30" ry="70"/></g>
+</svg>

@@ -1,0 +1,70 @@
+# Development stack. Build contexts are the repo root so each service's
+# Dockerfile can reach files outside its own directory (backend needs
+# database/migrations + database/seed; see backend/Dockerfile).
+#
+# Only the frontend's port is published to the host - backend, ai-service and
+# postgres are reachable only on the internal compose network, per
+# docs/architecture.md §9 and this milestone's "don't expose the database or
+# internal AI service unnecessarily" requirement.
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-cheque_db}
+      POSTGRES_USER: ${POSTGRES_USER:-cheque_app}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER:-cheque_app} -d $${POSTGRES_DB:-cheque_db}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  ai-service:
+    build:
+      context: ..
+      dockerfile: ai-service/Dockerfile
+    environment:
+      INTERNAL_API_KEY: ${INTERNAL_API_KEY}
+    # No published port: only the backend reaches it, over the compose network. OCR needs about 2 GB
+    # (M3 measured peak RSS ~1.6 GB).
+    mem_limit: 3g
+
+  backend:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    environment:
+      SPRING_PROFILES_ACTIVE: dev
+      DB_URL: jdbc:postgresql://postgres:5432/${POSTGRES_DB:-cheque_db}
+      DB_USERNAME: ${POSTGRES_USER:-cheque_app}
+      DB_PASSWORD: ${POSTGRES_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET}
+      FRONTEND_ORIGIN: http://localhost
+      MIGRATIONS_PATH: /app/database/migrations
+      SEED_PATH: /app/database/seed
+      APP_STORAGE_ROOT: /app/storage
+      AI_SERVICE_URL: http://ai-service:8000
+      INTERNAL_API_KEY: ${INTERNAL_API_KEY}
+    volumes:
+      - cheque_uploads:/app/storage
+    depends_on:
+      postgres:
+        condition: service_healthy
+      # not a hard dependency: OCR fails gracefully (retryable) while the AI service is down
+      ai-service:
+        condition: service_started
+
+  frontend:
+    build:
+      context: ..
+      dockerfile: frontend/Dockerfile
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+
+volumes:
+  pgdata:
+  cheque_uploads:

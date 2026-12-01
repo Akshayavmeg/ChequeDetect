@@ -1,0 +1,13 @@
+# Activate with SPRING_PROFILES_ACTIVE=dev. Adds synthetic seed data on top of
+# the base schema migration — never used in a non-dev/test environment.
+spring:
+  flyway:
+    locations: filesystem:${MIGRATIONS_PATH:../database/migrations},filesystem:${SEED_PATH:../database/seed}
+
+app:
+  banking:
+    provider: mock   # fictional mock banking data (database/seed/V7); dev profile only
+
+logging:
+  level:
+    com.massmutual.cheque: DEBUG
