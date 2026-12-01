@@ -568,7 +568,7 @@ export async function selectEnhancePayee(token: string, chequeId: string, body: 
 // A review outcome records the reviewer's assessment only: nothing is approved, rejected or paid. 'Not detected, needs review' is never proof that a field is absent.
 
 export type ReviewStatus = 'PENDING' | 'IN_REVIEW' | 'COMPLETED'
-export type ReviewOutcome = 'REVIEWED_NO_CONCERN' | 'CONCERN_RECORDED' | 'ESCALATED' | 'UNRESOLVED_DISPUTED'
+export type ReviewOutcome = 'REVIEWED_NO_CONCERN' | 'CONCERN_RECORDED' | 'ESCALATED' | 'UNRESOLVED_DISPUTED' | 'APPROVED' | 'REJECTED'
 
 export interface ReviewCaseSummary {
   caseId: string
@@ -716,3 +716,57 @@ export const getSettings = (token: string) => getJson<Setting[]>(token, '/admin/
 export interface SearchHit { cheque: ChequeRecord; matchedOn: string }
 export const searchCheques = (token: string, q: string) => getJson<SearchHit[]>(token, `/cheques/search?q=${encodeURIComponent(q)}`, 'Search failed.')
 export const getCheque = (token: string, id: string) => getJson<ChequeRecord>(token, `/cheques/${id}`, 'Could not load the cheque.')
+
+// ---- Workflow: neutral M6/M7 stage status (every role; no evidence detail) --------------------------------
+export type StageState = 'PENDING' | 'PROCESSING' | 'COMPLETED' | 'FAILED' | 'DISABLED' | 'INSUFFICIENT_DATA' | 'NOT_ASSESSED'
+export interface AnalysisStages {
+  m6: { status: StageState; reason: string | null }
+  m7: { status: StageState; reason: string | null }
+  autoAfterValidation: boolean
+}
+
+export async function getAnalysisStages(token: string, chequeId: string): Promise<AnalysisStages> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/analysis-status`, { headers: { Authorization: `Bearer ${token}` } })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not load the analysis status.'))
+  return res.json()
+}
+
+// ---- Reviewer decision: Approve / Reject through the existing M9 case workflow (open -> claim -> complete) ----------
+export type ReviewDecision = 'APPROVED' | 'REJECTED'
+export type ChequeReviewState = { kind: 'NONE' } | { kind: 'OPEN'; caseSummary: ReviewCaseSummary } | { kind: 'FINAL'; caseSummary: ReviewCaseSummary }
+
+/** The latest review case of one cheque (the reviewer queue endpoint, filtered; there is no per-cheque lookup endpoint). */
+export async function getChequeReviewState(token: string, chequeId: string): Promise<ChequeReviewState> {
+  const all = await listReviewCases(token)
+  const mine = all.filter((c) => c.chequeId === chequeId).sort((a, b) => b.caseNumber - a.caseNumber)[0]
+  return !mine ? { kind: 'NONE' } : mine.status === 'COMPLETED' ? { kind: 'FINAL', caseSummary: mine } : { kind: 'OPEN', caseSummary: mine }
+}
+
+/** Records the reviewer's decision on ONE cheque. Every step is an existing endpoint; the server enforces the role, the M9 preconditions and finality. */
+export async function decideCheque(token: string, chequeId: string, decision: ReviewDecision, note: string, me: string): Promise<ReviewCaseSummary> {
+  let state = await getChequeReviewState(token, chequeId)
+  if (state.kind === 'FINAL') throw new ApiError(409, 'This cheque already has a final review decision.')
+  let c = state.kind === 'OPEN' ? state.caseSummary : await openReviewCase(token, chequeId)
+  if (c.status === 'PENDING') c = await claimReviewCase(token, c.caseId)
+  else if (c.assignedTo && c.assignedTo !== me) throw new ApiError(409, `This case is being worked by ${c.assignedTo}.`)
+  return completeReviewCase(token, c.caseId, decision, note, c.version)
+}
+
+// ---- Cross-record field comparison (read-only; reference data only where it legitimately exists) -------
+export type ComparisonResult = 'MATCH' | 'MISMATCH' | 'PARTIAL_MATCH' | 'NOT_AVAILABLE' | 'INCONCLUSIVE'
+export interface FieldComparisonRow {
+  field: string
+  extracted: string | null
+  extractedBasis: string
+  reference: string | null
+  referenceSource: string
+  result: ComparisonResult
+  explanation: string
+}
+export interface FieldComparison { chequeId: string; bankingSource: string; rows: FieldComparisonRow[] }
+
+export async function getFieldComparison(token: string, chequeId: string): Promise<FieldComparison> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/field-comparison`, { headers: { Authorization: `Bearer ${token}` } })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not load the field comparison.'))
+  return res.json()
+}

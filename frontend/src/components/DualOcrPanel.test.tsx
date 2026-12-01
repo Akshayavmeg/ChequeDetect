@@ -119,7 +119,7 @@ describe('DualOcrPanel', () => {
     renderIt(false)
     expect(await screen.findByText('Chosen: PP-OCRv6 Small')).toBeInTheDocument()
     expect(screen.queryByRole('button', { name: /Use PP-OCR/ })).not.toBeInTheDocument()
-    expect(screen.queryByRole('button', { name: /Run comparison/ })).not.toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: /Use Dual-OCR for Extraction/ })).not.toBeInTheDocument()
   })
 
   it('reloads and explains when the field was changed by someone else', async () => {
@@ -137,7 +137,7 @@ describe('DualOcrPanel', () => {
     renderIt()
     expect(await screen.findByText(/No comparison has been run/)).toBeInTheDocument()
     getRun.mockResolvedValue(completed())
-    await userEvent.click(screen.getByRole('button', { name: 'Run comparison' }))
+    await userEvent.click(screen.getByRole('button', { name: 'Use Dual-OCR for Extraction' }))
     expect(await screen.findByText('PP-OCRv5 Mobile (baseline)')).toBeInTheDocument()
     expect(runIt).toHaveBeenCalledWith('t', 'c1')
   })
@@ -148,7 +148,7 @@ describe('DualOcrPanel', () => {
     renderIt()
     await screen.findByText(/No comparison has been run/)
     getRun.mockResolvedValue(completed())
-    await userEvent.click(screen.getByRole('button', { name: 'Run comparison' }))
+    await userEvent.click(screen.getByRole('button', { name: 'Use Dual-OCR for Extraction' }))
     expect(await screen.findByText('PP-OCRv6 Small (experimental)')).toBeInTheDocument()
   })
 

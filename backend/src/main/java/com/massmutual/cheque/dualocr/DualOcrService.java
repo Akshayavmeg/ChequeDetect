@@ -47,7 +47,8 @@ public class DualOcrService {
     static final String NOTICE = "Experimental comparison. Neither output is verified. Confidence values are per-model recognition scores: they are not comparable between models "
             + "and do not show which reading is correct. Nothing is selected until an operator confirms a value.";
     private static final Map<ConfirmField, String> OCR_KEY = Map.of(ConfirmField.ACCOUNT_NUMBER, "accountNumber", ConfirmField.PAYEE_NAME, "payeeName",
-            ConfirmField.CHEQUE_DATE, "chequeDate", ConfirmField.AMOUNT, "amountNumeric");
+            ConfirmField.CHEQUE_DATE, "chequeDate", ConfirmField.AMOUNT, "amountNumeric", ConfirmField.AMOUNT_WORDS, "amountWords",
+            ConfirmField.BANK_NAME, "bankName", ConfirmField.CHEQUE_NUMBER, "chequeNumber", ConfirmField.IFSC, "ifsc");
 
     private final DualOcrProperties props;
     private final DualOcrClient client;

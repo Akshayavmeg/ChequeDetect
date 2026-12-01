@@ -25,6 +25,10 @@ const PICKABLE: Partial<Record<OcrFieldKey, ConfirmFieldName>> = {
   payeeName: 'PAYEE_NAME',
   chequeDate: 'CHEQUE_DATE',
   amountNumeric: 'AMOUNT',
+  amountWords: 'AMOUNT_WORDS',
+  bankName: 'BANK_NAME',
+  chequeNumber: 'CHEQUE_NUMBER',
+  ifsc: 'IFSC',
 }
 
 const BASELINE_LABEL = 'PP-OCRv5 Mobile (baseline)'
@@ -151,11 +155,12 @@ export function DualOcrPanel({ chequeId, token, canWrite, onChanged }: Props) {
           <p className="text-xs text-text-secondary">
             Two readers look at the same detected text lines. Neither reading is verified. Confidence is each model&apos;s own score: it is not comparable between
             models, and a higher number does not mean a more correct reading. Nothing is chosen until you choose it.
+            Use it when PaddleOCR left important fields empty or you are not satisfied with a value; the PaddleOCR result above is never replaced.
           </p>
         </div>
         {canWrite && (
           <Button variant="secondary" className="!px-3 !py-1.5" loading={busy === 'run'} onClick={() => void start()}>
-            {done ? 'Run comparison again' : 'Run comparison'}
+            {busy === 'run' ? 'Running Dual-OCR…' : done ? 'Use Dual-OCR for Extraction again' : 'Use Dual-OCR for Extraction'}
           </Button>
         )}
       </div>

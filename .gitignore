@@ -1,10 +1,15 @@
 # Environment / secrets
 .env
+.env.*
+!.env.example
 *.env.local
+*.pem
+*.key
 
 # Node / frontend
 node_modules/
 dist/
+*.tsbuildinfo
 
 # Java / backend
 target/
@@ -19,29 +24,38 @@ __pycache__/
 # OS / editor
 .DS_Store
 Thumbs.db
+desktop.ini
 .idea/
 .vscode/
 
-# Real cheque dataset (IDRBT): never commit images or dataset files
-datasets/idrbt/
-
-# Added for publishing: never commit data, model weights, outputs or local state
-.env.*
-!.env.example
-*.pdiparams
-*.pdparams
-*.onnx
-*.pt
+# Logs and temporary output
 *.log
-*.tsbuildinfo
-storage/
-datasets/
-ocr-eval/
-ocr-poc/
-trocr-poc/
+
+# Cheque images, datasets and research outputs: never commit (anchored to the repo root so source packages named "storage" are NOT affected)
+/datasets/
+/storage/
+/ocr-poc/
+/ocr-eval/
+/trocr-poc/
+**/results/
 *.png
 *.jpg
 *.jpeg
 *.tif
 *.tiff
+*.pdf
 !docs/**/*.png
+
+# Model weights and database files
+*.pdiparams
+*.pdparams
+*.onnx
+*.pt
+*.pth
+*.sqlite
+*.db
+*.dump
+*.bak
+
+# Hash inventories of private datasets / baselines
+*.sha256

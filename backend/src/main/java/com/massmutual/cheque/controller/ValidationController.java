@@ -28,12 +28,23 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/api/v1/cheques/{id}")
 public class ValidationController {
 
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(ValidationController.class);
+
     private final ConfirmationService confirmations;
     private final ValidationService validation;
+    private final com.massmutual.cheque.validation.FieldComparisonService comparison;
+    private final com.massmutual.cheque.fraud.FraudAnalysisService analysis;
+    private final com.massmutual.cheque.fraud.FraudProperties fraudProps;
+    private final boolean autoAfterValidation;
 
-    public ValidationController(ConfirmationService confirmations, ValidationService validation) {
+    public ValidationController(ConfirmationService confirmations, ValidationService validation, com.massmutual.cheque.validation.FieldComparisonService comparison, com.massmutual.cheque.fraud.FraudAnalysisService analysis,
+            com.massmutual.cheque.fraud.FraudProperties fraudProps, @org.springframework.beans.factory.annotation.Value("${app.fraud.auto-after-validation:false}") boolean autoAfterValidation) {
         this.confirmations = confirmations;
         this.validation = validation;
+        this.comparison = comparison;
+        this.analysis = analysis;
+        this.fraudProps = fraudProps;
+        this.autoAfterValidation = autoAfterValidation;
     }
 
     @GetMapping("/confirmations")
@@ -57,7 +68,32 @@ public class ValidationController {
     @PostMapping("/validation")
     @PreAuthorize("hasRole('OPERATOR')")
     public ValidationRunResponse validate(@PathVariable UUID id, Authentication authentication, HttpServletRequest request) {
-        return validation.run(id, authentication.getName(), request.getRemoteAddr());
+        ValidationRunResponse out = validation.run(id, authentication.getName(), request.getRemoteAddr());
+        autoAnalyse(id, out, authentication.getName(), request.getRemoteAddr());
+        return out;
+    }
+
+    /**
+     * Opt-in (app.fraud.auto-after-validation, default false): once M5 has COMPLETED, start ONE M6/M7 run. The run executes each enabled module on its own
+     * (one module's error never stops another) and the database refuses a second concurrent run, so a repeat validation cannot start duplicates.
+     * Nothing here can fail the validation response, and no decision is made.
+     */
+    private void autoAnalyse(UUID id, ValidationRunResponse out, String user, String ip) {
+        boolean anyModule = java.util.Arrays.stream(com.massmutual.cheque.fraud.FraudModule.values()).anyMatch(fraudProps::enabled);
+        if (!autoAfterValidation || !anyModule || out == null || !"COMPLETED".equals(out.status())) return;
+        try {
+            analysis.start(id, user, ip);
+        } catch (ApiException e) {
+            log.info("auto analysis not started code={}", e.getErrorCode()); // e.g. FRAUD_ANALYSIS_IN_PROGRESS: already running, nothing to do
+        } catch (RuntimeException e) {
+            log.warn("auto analysis failed to start type={}", e.getClass().getSimpleName());
+        }
+    }
+
+    /** Read-only cross-check of this cheque's extracted values against the reference data that legitimately exists (see FieldComparisonService). */
+    @GetMapping("/field-comparison")
+    public com.massmutual.cheque.validation.FieldComparisonService.Comparison fieldComparison(@PathVariable UUID id) {
+        return comparison.compare(id);
     }
 
     @GetMapping("/validation")

@@ -1,5 +1,9 @@
 import { Link } from 'react-router-dom'
-import { Copy, Eye, MoreHorizontal } from 'lucide-react'
+import { useState } from 'react'
+import { Copy, Eye, MoreHorizontal, ThumbsDown, ThumbsUp } from 'lucide-react'
+import { useAuth } from '../auth/AuthContext'
+import { DecisionDialog } from './ReviewerDecision'
+import { getChequeReviewState, type ReviewDecision } from '../lib/api'
 import { Badge } from './ui/Badge'
 import { usePopover } from './ui/Header'
 import type { ChequeRecord } from '../lib/api'
@@ -15,18 +19,37 @@ export const STATUS_FILTERS = [
 
 function RowMenu({ row }: { row: ChequeRecord }) {
   const { open, setOpen, ref } = usePopover()
+  const { token, user } = useAuth()
+  const [decision, setDecision] = useState<ReviewDecision | null>(null)
+  const [final, setFinal] = useState<string | null>(null)
+  const eligible = user?.role === 'REVIEWER' && !!token && row.status === 'OCR_COMPLETED'
+  const toggle = () => {
+    setOpen((v) => !v)
+    if (!open && eligible && token) void getChequeReviewState(token, row.chequeId).then((s) => setFinal(s.kind === 'FINAL' ? (s.caseSummary.outcome === 'APPROVED' ? 'Approved' : s.caseSummary.outcome === 'REJECTED' ? 'Rejected' : 'Review recorded') : null)).catch(() => setFinal(null))
+  }
   return (
     <div className="relative inline-block" ref={ref}>
-      <button type="button" aria-label={`Actions for ${row.originalFilename}`} aria-expanded={open} onClick={() => setOpen((v) => !v)} className="rounded-full p-1.5 text-text-secondary hover:bg-surface-subtle">
+      <button type="button" aria-label={`Actions for ${row.originalFilename}`} aria-expanded={open} onClick={toggle} className="rounded-full p-1.5 text-text-secondary hover:bg-surface-subtle">
         <MoreHorizontal className="h-5 w-5" />
       </button>
       {open && (
         <div className="absolute right-0 top-full z-20 mt-1 w-48 rounded-md border border-border bg-surface p-1.5 text-left shadow-card-hover">
           <Link to={`/cheques/${row.chequeId}`} className="flex w-full items-center gap-2 rounded-sm px-3 py-2 text-sm hover:bg-surface-subtle"><Eye className="h-4 w-4" aria-hidden="true" /> View details</Link>
+          {eligible && (final ? (
+            <p className="px-3 py-2 text-xs text-text-secondary" data-review-final={final}>{final}: decision is final</p>
+          ) : (
+            <>
+              <button type="button" onClick={() => { setOpen(false); setDecision('APPROVED') }} className="flex w-full items-center gap-2 rounded-sm px-3 py-2 text-sm hover:bg-surface-subtle"><ThumbsUp className="h-4 w-4" aria-hidden="true" /> Approve</button>
+              <button type="button" onClick={() => { setOpen(false); setDecision('REJECTED') }} className="flex w-full items-center gap-2 rounded-sm px-3 py-2 text-sm hover:bg-surface-subtle"><ThumbsDown className="h-4 w-4" aria-hidden="true" /> Reject</button>
+            </>
+          ))}
           <button type="button" onClick={() => { setOpen(false); void navigator.clipboard?.writeText(row.chequeId) }} className="flex w-full items-center gap-2 rounded-sm px-3 py-2 text-sm hover:bg-surface-subtle">
             <Copy className="h-4 w-4" aria-hidden="true" /> Copy cheque ID
           </button>
         </div>
+      )}
+      {decision && token && user && (
+        <DecisionDialog chequeId={row.chequeId} token={token} me={user.username} decision={decision} onClose={() => setDecision(null)} onDone={() => { setDecision(null); setFinal(null) }} />
       )}
     </div>
   )

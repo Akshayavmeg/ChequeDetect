@@ -49,6 +49,14 @@ public class FraudController {
         return service.history(id, auth.getName(), req.getRemoteAddr());
     }
 
+    /** Neutral M6/M7 stage status for the workflow stepper. Every role; no indicator or evidence detail. */
+    @GetMapping("/analysis-status")
+    @PreAuthorize("hasAnyRole('ADMIN','OPERATOR','REVIEWER')")
+    public FraudAnalysisService.Stages stages(@PathVariable UUID id,
+            @org.springframework.beans.factory.annotation.Value("${app.fraud.auto-after-validation:false}") boolean auto) {
+        return service.stages(id, auto);
+    }
+
     @GetMapping("/fraud-referral")
     public ReferralView referral(@PathVariable UUID id) {
         return service.referral(id);
