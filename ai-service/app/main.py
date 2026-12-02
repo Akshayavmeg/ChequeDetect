@@ -3,7 +3,7 @@ from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
 
-from app.api import fraud, health, ocr
+from app.api import fraud, health, ocr, signature
 from app.config import settings
 from app.utils.errors import register_exception_handlers
 
@@ -30,3 +30,4 @@ register_exception_handlers(app)
 app.include_router(health.router, prefix="/ai/v1")
 app.include_router(ocr.router, prefix="/ai/v1")
 app.include_router(fraud.router, prefix="/ai/v1")
+app.include_router(signature.router, prefix="/ai/v1")

@@ -188,6 +188,7 @@ public class ConfirmationService {
             case ACCOUNT_NUMBER -> require(ACCOUNT.matcher(v).matches(), v, "Account number must be 9 to 18 digits only (no spaces or letters).");
             case PAYEE_NAME -> require(NAME.matcher(v).matches(), v, "Payee name must be 2 to 100 characters: letters, spaces, dots, apostrophes or hyphens.");
             case EXPECTED_PAYEE -> require(NAME.matcher(v).matches(), v, "Expected payee must be 2 to 100 characters: letters, spaces, dots, apostrophes or hyphens.");
+            case ACCOUNT_HOLDER_NAME -> require(NAME.matcher(v).matches(), v, "Account holder name must be 2 to 100 characters: letters, spaces, dots, apostrophes or hyphens.");
             case CHEQUE_DATE -> require(validDate(v), v, "Cheque date must be a real date written yyyy-mm-dd, within the last 20 years and not more than a year ahead.");
             case CHEQUE_NUMBER -> require(CHEQUE_NO.matcher(v).matches(), v, "Cheque number must be exactly 6 digits (leading zeros kept).");
             case IFSC -> {

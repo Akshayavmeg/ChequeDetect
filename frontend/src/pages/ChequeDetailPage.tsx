@@ -7,6 +7,7 @@ import { Badge } from '../components/ui/Badge'
 import { LoadingState } from '../components/ui/LoadingState'
 import { ErrorBanner, PageHeader } from '../components/ui/PageHeader'
 import { ApiError, getCheque, type ChequeRecord } from '../lib/api'
+import { ReviewerDecision } from '../components/ReviewerDecision'
 import { FraudEvidencePanel } from '../components/FraudEvidencePanel'
 import { canProcessCheques } from '../lib/permissions'
 import { formatDateTime } from '../lib/datetime'
@@ -33,6 +34,9 @@ export function ChequeDetailPage() {
       {error ? <ErrorBanner message={error} onRetry={() => void load()} /> : !cheque || !token ? <LoadingState label="Loading cheque…" /> : (
         <>
           <PageHeader icon={FileSearch} title={cheque.originalFilename} subtitle={`Reference ${cheque.chequeId} · ${formatBytes(cheque.fileSizeBytes)} · uploaded by ${cheque.uploadedBy} on ${formatDateTime(cheque.uploadedAt)}`} actions={<Badge status={cheque.status as 'UPLOADED'} />} />
+          {user?.role === 'REVIEWER' && cheque.status === 'OCR_COMPLETED' && (
+            <div className="mb-4"><ReviewerDecision chequeId={cheque.chequeId} token={token} me={user.username} /></div>
+          )}
           <section className="cd-card p-5">
             <OcrResultPanel chequeId={cheque.chequeId} token={token} canStart={canStart} onChanged={() => void load()} />
           </section>

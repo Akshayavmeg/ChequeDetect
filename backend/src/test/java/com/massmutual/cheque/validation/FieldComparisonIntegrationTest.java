@@ -81,6 +81,11 @@ class FieldComparisonIntegrationTest {
             ObjectNode f = (ObjectNode) root.get("fields").get(e.getKey());
             f.put("value", e.getValue()).put("confidence", 0.9).put("status", "DETECTED");
         }
+        // these tests exercise the comparison rules, so the standard readings are made reliable (>= the configured 0.90); low-confidence behaviour has its own test
+        for (String k : root.get("fields").propertyNames()) {
+            ObjectNode f = (ObjectNode) root.get("fields").get(k);
+            if (!f.get("value").isNull() && f.get("confidence").asDouble() < 0.9) f.put("confidence", 0.95);
+        }
         return t.cheque(ValidationTestSupport.sha(sha), mapper.writeValueAsString(root), true);
     }
 
@@ -97,7 +102,7 @@ class FieldComparisonIntegrationTest {
 
     @Test
     void aCleanChequeMatchesEveryFieldThatHasAReference() throws Exception {
-        UUID id = cheque('a', Map.of("amountNumeric", "1500.50", "amountWords", "One thousand five hundred and fifty paise only"));
+        UUID id = cheque('a', Map.of("amountNumeric", "1500.50", "amountWords", "One thousand five hundred rupees and fifty paise only"));
         JsonNode c = compare(id, "operator");
         assertThat(res(c, "Account number")).isEqualTo("MATCH");
         assertThat(res(c, "Cheque number")).isEqualTo("MATCH");
@@ -109,15 +114,17 @@ class FieldComparisonIntegrationTest {
         assertThat(row(c, "Account number").get("reference").asString()).endsWith("0001").startsWith("*");
         assertThat(row(c, "Account number").get("referenceSource").asString()).contains("MOCK");
         // no amount reference exists: never compared with anything but the cheque's own words
-        assertThat(res(c, "Amount (figures)")).isEqualTo("NOT_AVAILABLE");
+        assertThat(res(c, "Amount in figures")).isEqualTo("MATCH"); // a well-formed amount (format check only: no reference amount exists)
+        assertThat(row(c, "Amount in figures").get("explanation").asString()).contains("no authorized reference amount");
+        assertThat(res(c, "Figures versus words")).isEqualTo("MATCH");
     }
 
     @Test
     void accountMismatchIsReportedAndNothingElseIsGuessed() throws Exception {
         JsonNode c = compare(cheque('b', Map.of("accountNumber", "999900000099")), "reviewer");
-        assertThat(res(c, "Account number")).isEqualTo("MISMATCH");
+        assertThat(res(c, "Account number")).isEqualTo("NOT_AVAILABLE"); // absent from the FICTIONAL mock list: says nothing about a real account
         assertThat(res(c, "Cheque number")).isEqualTo("NOT_AVAILABLE"); // no account record, so no issued series to compare with
-        assertThat(row(c, "Account number").get("explanation").asString()).contains("No account with this number");
+        assertThat(row(c, "Account number").get("explanation").asString()).contains("fictional").contains("no authorized banking reference");
     }
 
     @Test
@@ -139,24 +146,30 @@ class FieldComparisonIntegrationTest {
 
     @Test
     void amountWordsAreComparedWithTheFiguresOnTheSameCheque() throws Exception {
-        assertThat(res(compare(cheque('h', Map.of("amountNumeric", "1500.00", "amountWords", "One thousand five hundred only")), "operator"), "Amount in words")).isEqualTo("MATCH");
-        assertThat(res(compare(cheque('i', Map.of("amountNumeric", "1500.00", "amountWords", "Two thousand only")), "operator"), "Amount in words")).isEqualTo("MISMATCH");
-        assertThat(res(compare(cheque('j', Map.of("amountNumeric", "250000", "amountWords", "Two lakh fifty thousand only")), "operator"), "Amount in words")).isEqualTo("MATCH");
-        assertThat(res(compare(cheque('k', Map.of("amountNumeric", "1500", "amountWords", "gibberish text")), "operator"), "Amount in words")).isEqualTo("INCONCLUSIVE");
+        assertThat(res(compare(cheque('h', Map.of("amountNumeric", "1500.00", "amountWords", "One thousand five hundred only")), "operator"), "Figures versus words")).isEqualTo("MATCH");
+        JsonNode bad = compare(cheque('i', Map.of("amountNumeric", "1500.00", "amountWords", "Two thousand only")), "operator");
+        assertThat(res(bad, "Figures versus words")).isEqualTo("MISMATCH");
+        assertThat(row(bad, "Figures versus words").get("explanation").asString()).contains("nothing is reconciled");
+        assertThat(row(bad, "Amount in words").get("extracted").asString()).isEqualTo("Two thousand only"); // original wording preserved
+        assertThat(res(compare(cheque('j', Map.of("amountNumeric", "250000", "amountWords", "Two lakh fifty thousand only")), "operator"), "Figures versus words")).isEqualTo("MATCH");
+        JsonNode gib = compare(cheque('k', Map.of("amountNumeric", "1500", "amountWords", "gibberish text")), "operator");
+        assertThat(res(gib, "Amount in words")).isEqualTo("INCONCLUSIVE");
+        assertThat(res(gib, "Figures versus words")).isEqualTo("INCONCLUSIVE");
     }
 
     @Test
     void missingReferenceDataIsNotAvailableAndAMissingReadingIsInconclusive() throws Exception {
         JsonNode c = compare(t.cheque(ValidationTestSupport.sha('l'), t.payload("100001", 0.97, "AXIS BANK", "UTIB0MOCK01", 0.98, null, "Test Payee Alpha", "2026-11-20", java.util.List.of()), true), "operator");
         assertThat(res(c, "Account number")).isEqualTo("INCONCLUSIVE");
-        assertThat(res(c, "Amount (figures)")).isEqualTo("NOT_AVAILABLE");
+        assertThat(res(c, "Amount in figures")).isEqualTo("INCONCLUSIVE");
         assertThat(res(c, "Amount in words")).isEqualTo("NOT_AVAILABLE");
+        assertThat(res(c, "Figures versus words")).isEqualTo("NOT_ASSESSED");
     }
 
     @Test
     void confirmedValuesTakePrecedenceAndTheOriginalOcrIsUnchanged() throws Exception {
         UUID id = cheque('m', Map.of("accountNumber", "999900000099")); // OCR read a wrong account
-        assertThat(res(compare(id, "operator"), "Account number")).isEqualTo("MISMATCH");
+        assertThat(res(compare(id, "operator"), "Account number")).isEqualTo("NOT_AVAILABLE");
         mvc.perform(put("/api/v1/cheques/" + id + "/confirmations/ACCOUNT_NUMBER").header("Authorization", t.token("operator")).contentType(MediaType.APPLICATION_JSON)
                 .content("{\"action\":\"CORRECT\",\"value\":\"999900000001\",\"expectedVersion\":0}")).andExpect(status().isOk());
         JsonNode c = compare(id, "operator");

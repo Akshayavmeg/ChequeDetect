@@ -180,6 +180,7 @@ export type ConfirmFieldName =
   | 'BANK_NAME'
   | 'CHEQUE_NUMBER'
   | 'IFSC'
+  | 'ACCOUNT_HOLDER_NAME'
 export type ConfirmAction = 'CONFIRM_AS_READ' | 'CORRECT' | 'MARK_UNREADABLE'
 export type ConfirmationStatusName = 'CONFIRMED_AS_READ' | 'CORRECTED' | 'MARKED_UNREADABLE'
 
@@ -568,7 +569,7 @@ export async function selectEnhancePayee(token: string, chequeId: string, body: 
 // A review outcome records the reviewer's assessment only: nothing is approved, rejected or paid. 'Not detected, needs review' is never proof that a field is absent.
 
 export type ReviewStatus = 'PENDING' | 'IN_REVIEW' | 'COMPLETED'
-export type ReviewOutcome = 'REVIEWED_NO_CONCERN' | 'CONCERN_RECORDED' | 'ESCALATED' | 'UNRESOLVED_DISPUTED'
+export type ReviewOutcome = 'REVIEWED_NO_CONCERN' | 'CONCERN_RECORDED' | 'ESCALATED' | 'UNRESOLVED_DISPUTED' | 'APPROVED' | 'REJECTED'
 
 export interface ReviewCaseSummary {
   caseId: string
@@ -728,5 +729,93 @@ export interface AnalysisStages {
 export async function getAnalysisStages(token: string, chequeId: string): Promise<AnalysisStages> {
   const res = await fetch(`${API_BASE}/cheques/${chequeId}/analysis-status`, { headers: { Authorization: `Bearer ${token}` } })
   if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not load the analysis status.'))
+  return res.json()
+}
+
+// ---- Reviewer decision: Approve / Reject through the existing M9 case workflow (open -> claim -> complete) ----------
+export type ReviewDecision = 'APPROVED' | 'REJECTED'
+export type ChequeReviewState = { kind: 'NONE' } | { kind: 'OPEN'; caseSummary: ReviewCaseSummary } | { kind: 'FINAL'; caseSummary: ReviewCaseSummary }
+
+/** The latest review case of one cheque (the reviewer queue endpoint, filtered; there is no per-cheque lookup endpoint). */
+export async function getChequeReviewState(token: string, chequeId: string): Promise<ChequeReviewState> {
+  const all = await listReviewCases(token)
+  const mine = all.filter((c) => c.chequeId === chequeId).sort((a, b) => b.caseNumber - a.caseNumber)[0]
+  return !mine ? { kind: 'NONE' } : mine.status === 'COMPLETED' ? { kind: 'FINAL', caseSummary: mine } : { kind: 'OPEN', caseSummary: mine }
+}
+
+/** Records the reviewer's decision on ONE cheque. Every step is an existing endpoint; the server enforces the role, the M9 preconditions and finality. */
+export async function decideCheque(token: string, chequeId: string, decision: ReviewDecision, note: string, me: string): Promise<ReviewCaseSummary> {
+  let state = await getChequeReviewState(token, chequeId)
+  if (state.kind === 'FINAL') throw new ApiError(409, 'This cheque already has a final review decision.')
+  let c = state.kind === 'OPEN' ? state.caseSummary : await openReviewCase(token, chequeId)
+  if (c.status === 'PENDING') c = await claimReviewCase(token, c.caseId)
+  else if (c.assignedTo && c.assignedTo !== me) throw new ApiError(409, `This case is being worked by ${c.assignedTo}.`)
+  return completeReviewCase(token, c.caseId, decision, note, c.version)
+}
+
+// ---- Eight-field validation (M5): extracted values compared with the reference data that legitimately exists ----------
+// Descriptive only: no risk score, no approval or rejection. NOT_AVAILABLE / NOT_APPLICABLE / NOT_ASSESSED mean "could not be evaluated", never a pass.
+export type ComparisonResult = 'MATCH' | 'MISMATCH' | 'PARTIAL_MATCH' | 'INCONCLUSIVE' | 'NOT_AVAILABLE' | 'NOT_APPLICABLE' | 'NOT_ASSESSED'
+export type ValidationGroup = 'ACCOUNT' | 'CHEQUE_INFO' | 'TRANSACTION' | 'HISTORICAL'
+export interface FieldComparisonRow {
+  code: string
+  group: ValidationGroup
+  priority: 'CRITICAL' | 'HIGH'
+  field: string
+  extracted: string | null
+  extractedBasis: string
+  reference: string | null
+  normalized: string | null
+  referenceSource: string
+  referenceProvenance: string
+  result: ComparisonResult
+  explanation: string
+  /** How a historical record was matched (EXACT, SAME_CHEQUE_REFERENCE, DUPLICATE_CANDIDATE, ...); null for non-historical rows. */
+  matchType: string | null
+}
+export interface FieldValidationSummary { total: number; assessed: number; match: number; mismatch: number; partialMatch: number; inconclusive: number; unavailable: number }
+export interface FieldValidation {
+  runId: string
+  runNumber: number
+  validatedAt: string
+  bankingSource: string | null
+  reused: boolean
+  summary: FieldValidationSummary
+  rows: FieldComparisonRow[]
+}
+
+/** The latest stored eight-field validation, or null (204) when none has been run yet. */
+export async function getFieldValidation(token: string, chequeId: string): Promise<FieldValidation | null> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/field-validation`, { headers: { Authorization: `Bearer ${token}` } })
+  if (res.status === 204) return null
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not load the field validation.'))
+  return res.json()
+}
+
+export async function runFieldValidation(token: string, chequeId: string): Promise<FieldValidation> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/field-validation`, { method: 'POST', headers: { Authorization: `Bearer ${token}` } })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not run the field validation.'))
+  return res.json()
+}
+
+export interface SignatureAnalysis {
+  chequeId: string
+  analyzedAt: string
+  ocrChequeNumber: string | null
+  chequeNumberBasis: string
+  ocrAccountNumber: string | null
+  accountBasis: string
+  model: { name: string; version: string | null }
+  extraction: { status: 'EXTRACTED' | 'NOT_FOUND'; usable: boolean; warnings: string[]; quality: Record<string, number>; image: string | null }
+  reference: { status: 'FOUND' | 'NOT_FOUND' | 'NOT_AVAILABLE' | 'AMBIGUOUS'; chequeNumber: string | null; accountNumber: string | null; count: number; image: string | null; specimen: string | null }
+  comparison: { status: 'MATCH' | 'MISMATCH' | 'INCONCLUSIVE' | 'NOT_AVAILABLE'; similarityPercent: number | null; similarity: number | null; thresholds: { match: number; mismatch: number } | null }
+  warnings: string[]
+  limitations: string[]
+}
+
+/** Runs signature extraction + reference lookup + Siamese comparison for one cheque. Nothing is stored or decided. */
+export async function runSignatureAnalysis(token: string, chequeId: string): Promise<SignatureAnalysis> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/signature-analysis`, { method: 'POST', headers: { Authorization: `Bearer ${token}` } })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Signature analysis could not be completed.'))
   return res.json()
 }

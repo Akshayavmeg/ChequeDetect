@@ -16,6 +16,9 @@ class Settings(BaseSettings):
     ocr_min_field_confidence: float = 0.90  # below this a rule-selected field is flagged for manual review
     ocr_deadline_s: float = 100.0  # stop starting new pages after this (backend read timeout is longer)
 
+    # Signature analysis: the reference dataset is mounted read-only; it is never served as static files.
+    signature_dataset_dir: str = "/data/signature-dataset-112"
+
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
 

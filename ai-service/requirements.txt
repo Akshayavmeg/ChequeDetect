@@ -14,3 +14,7 @@ numpy
 # Test-only
 pytest==9.2.0
 httpx==0.29.0
+
+# Signature analysis (CPU). torch: install from the CPU wheel index (https://download.pytorch.org/whl/cpu).
+opencv-python-headless
+torch

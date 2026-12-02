@@ -20,15 +20,16 @@ const ROUTES: { path: string; heading: string | RegExp; roles: Role[] }[] = [
   { path: '/cheques', heading: 'Cheque Processing', roles: ['ADMIN', 'OPERATOR', 'REVIEWER'] },
   { path: '/manual-review', heading: 'Manual Review', roles: ['ADMIN', 'REVIEWER'] },
   { path: '/fraud-analysis', heading: 'Fraud Analysis', roles: ['ADMIN', 'OPERATOR', 'REVIEWER'] },
+  { path: '/signature-analysis', heading: 'Signature Analysis', roles: ['ADMIN', 'OPERATOR', 'REVIEWER'] },
   { path: '/reports', heading: 'Reports', roles: ['ADMIN'] },
   { path: '/audit-logs', heading: 'Audit Logs', roles: ['ADMIN'] },
   { path: '/users', heading: 'Users & Roles', roles: ['ADMIN'] },
   { path: '/settings', heading: 'Settings', roles: ['ADMIN'] },
 ]
 const SIDEBAR: Record<Role, string[]> = {
-  ADMIN: ['Overview', 'Cheque Processing', 'Manual Review', 'Fraud Analysis', 'Reports', 'Audit Logs', 'Users & Roles', 'Settings'],
-  OPERATOR: ['Overview', 'Upload Cheque', 'Cheque Processing', 'Fraud Analysis'],
-  REVIEWER: ['Overview', 'Cheque Processing', 'Manual Review', 'Fraud Analysis'],
+  ADMIN: ['Overview', 'Cheque Processing', 'Manual Review', 'Fraud Analysis', 'Signature Analysis', 'Reports', 'Audit Logs', 'Users & Roles', 'Settings'],
+  OPERATOR: ['Overview', 'Upload Cheque', 'Cheque Processing', 'Fraud Analysis', 'Signature Analysis'],
+  REVIEWER: ['Overview', 'Cheque Processing', 'Manual Review', 'Fraud Analysis', 'Signature Analysis'],
 }
 
 function renderAs(role: Role, path: string) {

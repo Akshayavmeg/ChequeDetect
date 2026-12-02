@@ -47,6 +47,9 @@ app:
     connect-timeout-ms: 3000
     read-timeout-ms: 120000
     stale-after-seconds: 300
+  signature:
+    # Signature analysis runs in the AI service. Empty = the AI service base URL above. The reference dataset lives in the AI service, never behind a static URL.
+    base-url: ${SIGNATURE_SERVICE_URL:}
   ocr:
     dual:
       # EXPERIMENTAL Dual-OCR comparison (PP-OCRv5 baseline vs PP-OCRv6 Small candidate, same v5 detections). SHIPS DISABLED: while false no endpoint does any work and the
@@ -74,6 +77,9 @@ app:
       api-key: ${INTERNAL_API_KEY:}
       connect-timeout-ms: 3000
       read-timeout-ms: 900000
+  reference-data:
+    # Location of validation-dataset/Cheque_Extracted_Attributes.xlsx (a VISUAL TRANSCRIPTION, not bank-verified data). Read-only; imported only on an explicit ADMIN call.
+    workbook-path: ${APP_REFERENCE_WORKBOOK_PATH:}
   validation:
     # Business policy is configuration, never code. The date policy below is a DEVELOPMENT ASSUMPTION, not a MassMutual policy.
     time-zone: Asia/Kolkata

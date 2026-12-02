@@ -13,7 +13,9 @@ public enum ConfirmField {
     AMOUNT_WORDS("amountWords"),
     BANK_NAME("bankName"),
     CHEQUE_NUMBER("chequeNumber"),
-    IFSC("ifsc");
+    IFSC("ifsc"),
+    /** Operator-entered printed account-holder name (V17). No OCR counterpart. Compared only with a bank account-holder record; never with the payee. */
+    ACCOUNT_HOLDER_NAME(null);
 
     /** The fields the M5 rules read. Staleness and run snapshots use exactly these, so confirming AMOUNT never changes M5 behaviour. */
     public static final java.util.List<ConfirmField> RULE_INPUTS = java.util.List.of(ACCOUNT_NUMBER, PAYEE_NAME, CHEQUE_DATE, EXPECTED_PAYEE);
