@@ -25,23 +25,28 @@ Thumbs.db
 # Real cheque dataset (IDRBT): never commit images or dataset files
 datasets/idrbt/
 
-# Added for publishing: never commit data, model weights, outputs or local state
+# Local datasets and generated outputs
+validation-dataset/
+outputs/
+ocr-eval/results/
+ocr-poc/results/
+trocr-poc/results/
+
+# Local configuration and temporary files
+desktop.ini
+**/desktop.ini
+.env
 .env.*
 !.env.example
-*.pdiparams
-*.pdparams
-*.onnx
-*.pt
+
+# Logs and generated artifacts
 *.log
-*.tsbuildinfo
-storage/
-datasets/
+
+# Experimental OCR research projects
 ocr-eval/
 ocr-poc/
 trocr-poc/
-*.png
-*.jpg
-*.jpeg
-*.tif
-*.tiff
-!docs/**/*.png
+
+# Internal research manifests
+docs/m4-test-data-cleanup-manifest.txt
+docs/m9-yolo-program/BASELINE_FILE_INVENTORY_20261201.sha256

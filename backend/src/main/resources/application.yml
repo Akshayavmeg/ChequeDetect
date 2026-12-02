@@ -116,6 +116,8 @@ app:
     tampering:
       max-strength: WEAK   # image-integrity indicators are capped at WEAK while unevaluated
     stale-after-seconds: 600
+    # Start one M6/M7 run automatically when an M5 validation completes. Only has an effect for modules enabled above. Ships OFF.
+    auto-after-validation: ${APP_FRAUD_AUTO_AFTER_VALIDATION:false}
   decision:
     # M8 decision engine (recommendation only, B-1). Ships DISABLED. Approved defaults 2026-11-30: B-2 APPROVE means "No concern identified under the configured
     # checks"; B-3 every critical rule failure routes to MANUAL_REVIEW (no rejection recommendation exists); B-4 fresh validation and all four confirmations are

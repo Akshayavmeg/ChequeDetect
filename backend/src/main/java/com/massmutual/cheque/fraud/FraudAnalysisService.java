@@ -164,6 +164,40 @@ public class FraudAnalysisService {
         }
     }
 
+    // ---- neutral stage status (every role; no indicator, evidence or reason detail) ----------------------------------
+    public record StageStatus(String status, String reason) {}
+
+    public record Stages(StageStatus m6, StageStatus m7, boolean autoAfterValidation) {}
+
+    private static final List<FraudModule> M6_MODULES = List.of(FraudModule.TAMPERING, FraudModule.DUPLICATE, FraudModule.SIGNATURE, FraudModule.PATTERNS);
+
+    /** PENDING | PROCESSING | COMPLETED | FAILED | DISABLED | INSUFFICIENT_DATA, derived only from what was stored. Not audited: it carries no evidence. */
+    @org.springframework.transaction.annotation.Transactional(readOnly = true)
+    public Stages stages(UUID chequeId, boolean autoAfterValidation) {
+        ocrSource.cheque(chequeId);
+        var run = runs.findFirstByChequeIdOrderByRunNumberDesc(chequeId).orElse(null);
+        List<FraudModuleResultRow> rows = run == null ? List.of() : moduleRows.findByRunId(run.getId());
+        List<FraudFindingRow> findings = run == null ? List.of() : findingRows.findByRunId(run.getId());
+        return new Stages(stage(M6_MODULES, run, rows, findings), stage(List.of(FraudModule.ANOMALY), run, rows, findings), autoAfterValidation);
+    }
+
+    private StageStatus stage(List<FraudModule> group, FraudAnalysisRun run, List<FraudModuleResultRow> rows, List<FraudFindingRow> findings) {
+        List<FraudModule> on = group.stream().filter(props::enabled).toList();
+        if (on.isEmpty()) return new StageStatus("DISABLED", "MODULE_DISABLED");
+        if (run == null) return new StageStatus("PENDING", null);
+        if ("RUNNING".equals(run.getStatus())) return new StageStatus("PROCESSING", null);
+        if ("FAILED".equals(run.getStatus())) return new StageStatus("FAILED", "FRAUD_ANALYSIS_ERROR");
+        List<FraudModuleResultRow> mine = rows.stream().filter(r -> on.stream().anyMatch(m -> m.name().equals(r.getModule()))).toList();
+        if (mine.isEmpty()) return new StageStatus("PENDING", "NOT_RUN_SINCE_ENABLED");
+        if (mine.stream().anyMatch(r -> "ERROR".equals(r.getStatus()))) return new StageStatus("FAILED", "MODULE_ERROR");
+        boolean insufficient = findings.stream().anyMatch(f -> on.stream().anyMatch(m -> m.name().equals(f.getModule())) && f.getCode() != null && f.getCode().startsWith("INSUFFICIENT_"));
+        if (insufficient) return new StageStatus("INSUFFICIENT_DATA", "INSUFFICIENT_HISTORY");
+        if (mine.stream().noneMatch(r -> "COMPLETED".equals(r.getStatus()))) { // every enabled module was inconclusive or not assessed: never shown as "completed"
+            return new StageStatus("NOT_ASSESSED", mine.get(0).getReasonCode() == null ? "INCONCLUSIVE" : mine.get(0).getReasonCode());
+        }
+        return new StageStatus("COMPLETED", null);
+    }
+
     // ---- reads --------------------------------------------------------------------------------------------------
     /** Detail read: ADMIN/REVIEWER only (enforced in the controller). Every view is audited. */
     public RunView latest(UUID chequeId, String username, String ip) {

@@ -4,6 +4,7 @@ import { Button } from './ui/Button'
 import { ChequeImageViewer, LABELS, type ImageState } from './ChequeImageViewer'
 import { ConfirmationSection } from './ConfirmationSection'
 import { DualOcrPanel } from './DualOcrPanel'
+import { WorkflowProgress } from './WorkflowProgress'
 import { EnhancementPanel } from './EnhancementPanel'
 import { ReferForReview } from './ReferForReview'
 import { FieldDetectionPanel } from './FieldDetectionPanel'
@@ -146,6 +147,7 @@ export function OcrResultPanel({ chequeId, token, canStart, onChanged }: Props) 
         </div>
       )}
 
+      <WorkflowProgress chequeId={chequeId} token={token} ocrStatus={state?.status ?? 'UPLOADED'} refreshKey={dualVersion * 1000 + confirmationsVersion} />
       <ProcessingProgress chequeId={chequeId} token={token} refreshKey={`${status}|${dualVersion}|${confirmationsVersion}`} onRetryOcr={canStart ? start : undefined} />
 
       {state?.status === 'UPLOADED' && (

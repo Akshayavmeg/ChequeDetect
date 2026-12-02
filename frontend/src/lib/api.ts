@@ -716,3 +716,17 @@ export const getSettings = (token: string) => getJson<Setting[]>(token, '/admin/
 export interface SearchHit { cheque: ChequeRecord; matchedOn: string }
 export const searchCheques = (token: string, q: string) => getJson<SearchHit[]>(token, `/cheques/search?q=${encodeURIComponent(q)}`, 'Search failed.')
 export const getCheque = (token: string, id: string) => getJson<ChequeRecord>(token, `/cheques/${id}`, 'Could not load the cheque.')
+
+// ---- Workflow: neutral M6/M7 stage status (every role; no evidence detail) --------------------------------
+export type StageState = 'PENDING' | 'PROCESSING' | 'COMPLETED' | 'FAILED' | 'DISABLED' | 'INSUFFICIENT_DATA' | 'NOT_ASSESSED'
+export interface AnalysisStages {
+  m6: { status: StageState; reason: string | null }
+  m7: { status: StageState; reason: string | null }
+  autoAfterValidation: boolean
+}
+
+export async function getAnalysisStages(token: string, chequeId: string): Promise<AnalysisStages> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/analysis-status`, { headers: { Authorization: `Bearer ${token}` } })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not load the analysis status.'))
+  return res.json()
+}
