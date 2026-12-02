@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000189",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000189.jpg",
+ "tier": "moderate",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 188,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": -0.16,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 85,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "34482",
+  "accountNumber": "831200955813",
+  "routingNumber": "991802867",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Bright Path Tutoring",
+  "amountNumeric": "66.33",
+  "amountWords": "Sixty-six and 33/100",
+  "chequeDate": null
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "missing"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    71.5,
+    68.3
+   ],
+   [
+    317.8,
+    69.5
+   ],
+   [
+    317.9,
+    94.8
+   ],
+   [
+    71.7,
+    93.7
+   ]
+  ],
+  "chequeNumber": [
+   [
+    858.7,
+    70.1
+   ],
+   [
+    925.9,
+    70.4
+   ],
+   [
+    926.1,
+    93.9
+   ],
+   [
+    858.9,
+    93.6
+   ]
+  ],
+  "payeeName": [
+   [
+    188.9,
+    228.0
+   ],
+   [
+    414.6,
+    229.1
+   ],
+   [
+    414.8,
+    257.1
+   ],
+   [
+    189.1,
+    256.1
+   ]
+  ],
+  "amountNumeric": [
+   [
+    216.2,
+    285.2
+   ],
+   [
+    296.8,
+    285.5
+   ],
+   [
+    296.9,
+    305.4
+   ],
+   [
+    216.3,
+    305.1
+   ]
+  ],
+  "amountWords": [
+   [
+    188.7,
+    335.7
+   ],
+   [
+    383.1,
+    336.6
+   ],
+   [
+    383.3,
+    361.0
+   ],
+   [
+    188.9,
+    360.1
+   ]
+  ],
+  "routingNumber": [
+   [
+    109.9,
+    478.3
+   ],
+   [
+    270.2,
+    479.0
+   ],
+   [
+    270.4,
+    500.8
+   ],
+   [
+    110.0,
+    500.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    331.2,
+    479.3
+   ],
+   [
+    544.4,
+    480.3
+   ],
+   [
+    544.6,
+    502.0
+   ],
+   [
+    331.3,
+    501.1
+   ]
+  ]
+ }
+}

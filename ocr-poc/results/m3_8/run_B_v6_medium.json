@@ -1,0 +1,14 @@
+{
+ "protocol": "M3.8-1",
+ "run": "B_v6_medium",
+ "failures": {},
+ "load_s": 8.9,
+ "latency_s": {
+  "n": 82,
+  "mean": 8.155,
+  "median": 6.888,
+  "p95": 18.66,
+  "max": 23.761
+ },
+ "peak_rss_mb": 770
+}

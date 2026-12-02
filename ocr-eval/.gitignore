@@ -1,0 +1,4 @@
+# Generated, reproducible from the seed - never commit images or downloaded models.
+data/
+.models/
+results/raw/

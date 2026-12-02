@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000262",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000262.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 261,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 5.85,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 39,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "60408",
+  "accountNumber": "9659625129",
+  "routingNumber": "997343168",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Omar Brooks",
+  "amountNumeric": "102.05",
+  "amountWords": "One hundred two and 05/100",
+  "chequeDate": "2026-11-17"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "hard",
+  "amountNumeric": "present",
+  "amountWords": "hard",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    735.6,
+    19.5
+   ],
+   [
+    779.5,
+    15.2
+   ],
+   [
+    782.6,
+    30.2
+   ],
+   [
+    738.5,
+    34.5
+   ]
+  ],
+  "chequeDate": [
+   [
+    607.3,
+    75.8
+   ],
+   [
+    676.2,
+    69.0
+   ],
+   [
+    679.9,
+    90.2
+   ],
+   [
+    610.6,
+    97.1
+   ]
+  ],
+  "payeeName": [
+   [
+    205.3,
+    161.3
+   ],
+   [
+    330.3,
+    149.1
+   ],
+   [
+    332.1,
+    173.0
+   ],
+   [
+    206.3,
+    185.3
+   ]
+  ],
+  "amountNumeric": [
+   [
+    694.9,
+    121.3
+   ],
+   [
+    738.7,
+    117.0
+   ],
+   [
+    742.0,
+    134.8
+   ],
+   [
+    698.1,
+    139.1
+   ]
+  ],
+  "amountWords": [
+   [
+    72.2,
+    226.9
+   ],
+   [
+    303.1,
+    204.3
+   ],
+   [
+    304.8,
+    228.9
+   ],
+   [
+    72.4,
+    251.7
+   ]
+  ],
+  "bankName": [
+   [
+    66.7,
+    340.0
+   ],
+   [
+    266.8,
+    320.5
+   ],
+   [
+    268.1,
+    343.0
+   ],
+   [
+    66.9,
+    362.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    95.3,
+    393.1
+   ],
+   [
+    221.9,
+    380.8
+   ],
+   [
+    222.7,
+    398.7
+   ],
+   [
+    95.6,
+    411.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    269.3,
+    376.2
+   ],
+   [
+    410.3,
+    362.5
+   ],
+   [
+    412.0,
+    380.4
+   ],
+   [
+    270.3,
+    394.1
+   ]
+  ]
+ }
+}

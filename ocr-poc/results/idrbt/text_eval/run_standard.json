@@ -1,0 +1,21 @@
+{
+ "impl": "standard",
+ "images": 112,
+ "failures": {},
+ "failure_count": 0,
+ "images_with_zero_lines": 0,
+ "wall_s": 1498.5,
+ "latency_s": {
+  "mean": 13.38,
+  "median": 11.7,
+  "p95": 25.36,
+  "max": 31.75
+ },
+ "cpu_cores_used": 1.9,
+ "peak_rss_mb": 1562,
+ "determinism": {
+  "images": 10,
+  "identical_text_on_rerun": 10
+ },
+ "dataset_hashes_ok_after": true
+}

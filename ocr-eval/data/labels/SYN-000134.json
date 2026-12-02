@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000134",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000134.jpg",
+ "tier": "moderate",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 133,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": -1.4,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 76,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "65129",
+  "accountNumber": "521402710473",
+  "routingNumber": "991530294",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Apex Plumbing LLC",
+  "amountNumeric": "59.83",
+  "amountWords": "Fifty-nine and 83/100",
+  "chequeDate": "2026-04-23"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    341.3,
+    61.2
+   ],
+   [
+    802.4,
+    70.3
+   ],
+   [
+    801.4,
+    108.5
+   ],
+   [
+    340.3,
+    99.1
+   ]
+  ],
+  "chequeNumber": [
+   [
+    121.7,
+    64.9
+   ],
+   [
+    172.2,
+    65.9
+   ],
+   [
+    171.7,
+    84.9
+   ],
+   [
+    121.1,
+    83.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    831.1,
+    147.4
+   ],
+   [
+    972.8,
+    150.3
+   ],
+   [
+    972.2,
+    177.7
+   ],
+   [
+    830.5,
+    174.7
+   ]
+  ],
+  "payeeName": [
+   [
+    176.3,
+    204.3
+   ],
+   [
+    446.2,
+    210.1
+   ],
+   [
+    445.0,
+    255.5
+   ],
+   [
+    175.0,
+    249.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    131.0,
+    293.8
+   ],
+   [
+    202.1,
+    295.4
+   ],
+   [
+    201.4,
+    322.6
+   ],
+   [
+    130.3,
+    321.0
+   ]
+  ],
+  "amountWords": [
+   [
+    372.4,
+    297.5
+   ],
+   [
+    617.6,
+    303.0
+   ],
+   [
+    616.9,
+    333.0
+   ],
+   [
+    371.5,
+    327.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    99.2,
+    472.6
+   ],
+   [
+    258.5,
+    476.5
+   ],
+   [
+    257.9,
+    498.3
+   ],
+   [
+    98.6,
+    494.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    319.2,
+    478.0
+   ],
+   [
+    532.2,
+    483.2
+   ],
+   [
+    531.7,
+    505.1
+   ],
+   [
+    318.6,
+    499.8
+   ]
+  ]
+ }
+}

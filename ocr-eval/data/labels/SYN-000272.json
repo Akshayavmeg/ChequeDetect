@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000272",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000272.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 271,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 2.5,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 51,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "39437",
+  "accountNumber": "99825885109",
+  "routingNumber": "994882787",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Grace Haddad",
+  "amountNumeric": "34.91",
+  "amountWords": "Thirty-four and 91/100",
+  "chequeDate": "2026-08-22"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "hard",
+  "amountNumeric": "hard",
+  "amountWords": "present",
+  "chequeDate": "hard"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    278.1,
+    50.4
+   ],
+   [
+    570.0,
+    33.6
+   ],
+   [
+    572.9,
+    56.7
+   ],
+   [
+    281.1,
+    73.5
+   ]
+  ],
+  "chequeNumber": [
+   [
+    78.1,
+    68.4
+   ],
+   [
+    118.0,
+    66.1
+   ],
+   [
+    120.0,
+    81.3
+   ],
+   [
+    80.1,
+    83.6
+   ]
+  ],
+  "chequeDate": [
+   [
+    632.9,
+    87.4
+   ],
+   [
+    787.1,
+    78.5
+   ],
+   [
+    790.4,
+    105.9
+   ],
+   [
+    636.3,
+    114.7
+   ]
+  ],
+  "payeeName": [
+   [
+    139.4,
+    176.5
+   ],
+   [
+    289.9,
+    167.9
+   ],
+   [
+    293.3,
+    194.5
+   ],
+   [
+    142.9,
+    203.1
+   ]
+  ],
+  "amountNumeric": [
+   [
+    116.9,
+    252.3
+   ],
+   [
+    180.7,
+    248.6
+   ],
+   [
+    183.0,
+    265.8
+   ],
+   [
+    119.2,
+    269.4
+   ]
+  ],
+  "amountWords": [
+   [
+    300.8,
+    236.7
+   ],
+   [
+    496.5,
+    225.5
+   ],
+   [
+    499.5,
+    249.1
+   ],
+   [
+    303.9,
+    260.3
+   ]
+  ],
+  "routingNumber": [
+   [
+    113.3,
+    392.3
+   ],
+   [
+    235.9,
+    385.3
+   ],
+   [
+    238.1,
+    402.4
+   ],
+   [
+    115.6,
+    409.4
+   ]
+  ],
+  "accountNumber": [
+   [
+    281.7,
+    382.7
+   ],
+   [
+    431.8,
+    374.1
+   ],
+   [
+    434.0,
+    391.2
+   ],
+   [
+    284.0,
+    399.8
+   ]
+  ]
+ }
+}

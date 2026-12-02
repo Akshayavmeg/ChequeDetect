@@ -1,0 +1,15 @@
+{
+ "system": "en_mobile",
+ "rec_model": "en_PP-OCRv5_mobile_rec",
+ "images": 30,
+ "failures": {},
+ "load_s": 3.0,
+ "latency_s": {
+  "mean": 13.95,
+  "median": 12.0,
+  "p95": 23.86,
+  "max": 28.8
+ },
+ "peak_rss_mb": 1392,
+ "images_hash_ok_after": true
+}

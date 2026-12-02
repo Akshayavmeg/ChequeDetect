@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000094",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000094.png",
+ "tier": "clean",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 93,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.01,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "74626",
+  "accountNumber": "01431176807",
+  "routingNumber": "990972578",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Riverside Dental Group",
+  "amountNumeric": "41.58",
+  "amountWords": "Forty-one and 58/100",
+  "chequeDate": "2026-06-10"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1071.0,
+    41.9
+   ],
+   [
+    1134.0,
+    41.9
+   ],
+   [
+    1134.0,
+    65.9
+   ],
+   [
+    1071.0,
+    65.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    865.0,
+    107.0
+   ],
+   [
+    1005.0,
+    106.9
+   ],
+   [
+    1005.0,
+    134.9
+   ],
+   [
+    865.0,
+    135.0
+   ]
+  ],
+  "payeeName": [
+   [
+    256.0,
+    174.1
+   ],
+   [
+    649.0,
+    174.0
+   ],
+   [
+    649.0,
+    222.0
+   ],
+   [
+    256.0,
+    222.1
+   ]
+  ],
+  "amountNumeric": [
+   [
+    983.0,
+    186.9
+   ],
+   [
+    1050.0,
+    186.9
+   ],
+   [
+    1050.0,
+    210.9
+   ],
+   [
+    983.0,
+    210.9
+   ]
+  ],
+  "amountWords": [
+   [
+    54.0,
+    255.1
+   ],
+   [
+    348.0,
+    255.0
+   ],
+   [
+    348.0,
+    299.0
+   ],
+   [
+    54.0,
+    299.1
+   ]
+  ],
+  "bankName": [
+   [
+    46.0,
+    418.1
+   ],
+   [
+    320.0,
+    418.0
+   ],
+   [
+    320.0,
+    448.0
+   ],
+   [
+    46.0,
+    448.1
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.0,
+    494.1
+   ],
+   [
+    265.0,
+    494.1
+   ],
+   [
+    265.0,
+    518.1
+   ],
+   [
+    86.0,
+    518.1
+   ]
+  ],
+  "accountNumber": [
+   [
+    332.0,
+    494.0
+   ],
+   [
+    552.0,
+    494.0
+   ],
+   [
+    552.0,
+    518.0
+   ],
+   [
+    332.0,
+    518.0
+   ]
+  ]
+ }
+}

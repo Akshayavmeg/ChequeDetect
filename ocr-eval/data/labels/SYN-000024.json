@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000024",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000024.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 23,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.27,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "50733",
+  "accountNumber": "5584051924",
+  "routingNumber": "998062464",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Casey Sullivan",
+  "amountNumeric": "12.40",
+  "amountWords": "Twelve and 40/100",
+  "chequeDate": "2026-01-18"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    47.1,
+    38.4
+   ],
+   [
+    322.1,
+    39.7
+   ],
+   [
+    322.0,
+    67.7
+   ],
+   [
+    47.0,
+    66.4
+   ]
+  ],
+  "chequeNumber": [
+   [
+    926.1,
+    40.5
+   ],
+   [
+    998.1,
+    40.8
+   ],
+   [
+    998.0,
+    66.8
+   ],
+   [
+    926.0,
+    66.5
+   ]
+  ],
+  "chequeDate": [
+   [
+    175.5,
+    156.0
+   ],
+   [
+    308.5,
+    156.6
+   ],
+   [
+    308.4,
+    183.6
+   ],
+   [
+    175.4,
+    183.0
+   ]
+  ],
+  "payeeName": [
+   [
+    175.3,
+    215.0
+   ],
+   [
+    354.3,
+    215.9
+   ],
+   [
+    354.1,
+    246.9
+   ],
+   [
+    175.1,
+    246.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    207.0,
+    277.2
+   ],
+   [
+    298.0,
+    277.6
+   ],
+   [
+    297.9,
+    300.6
+   ],
+   [
+    206.9,
+    300.2
+   ]
+  ],
+  "amountWords": [
+   [
+    174.7,
+    334.0
+   ],
+   [
+    380.7,
+    335.0
+   ],
+   [
+    380.6,
+    361.0
+   ],
+   [
+    174.6,
+    360.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.0,
+    491.6
+   ],
+   [
+    264.0,
+    492.4
+   ],
+   [
+    263.9,
+    516.4
+   ],
+   [
+    84.9,
+    515.6
+   ]
+  ],
+  "accountNumber": [
+   [
+    332.0,
+    492.8
+   ],
+   [
+    531.0,
+    493.7
+   ],
+   [
+    530.9,
+    517.7
+   ],
+   [
+    331.9,
+    516.8
+   ]
+  ]
+ }
+}

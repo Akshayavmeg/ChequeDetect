@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000137",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000137.jpg",
+ "tier": "moderate",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 136,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": -1.3,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 71,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "43806",
+  "accountNumber": "6273597328",
+  "routingNumber": "999701368",
+  "bankName": "Cedar Valley Savings",
+  "payeeName": "Harbor City Electric",
+  "amountNumeric": "538.27",
+  "amountWords": null,
+  "chequeDate": "2026-01-25"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "missing",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    415.4,
+    63.1
+   ],
+   [
+    753.3,
+    67.8
+   ],
+   [
+    751.6,
+    105.3
+   ],
+   [
+    413.4,
+    100.5
+   ]
+  ],
+  "chequeNumber": [
+   [
+    134.4,
+    67.2
+   ],
+   [
+    189.6,
+    67.9
+   ],
+   [
+    188.5,
+    86.6
+   ],
+   [
+    133.3,
+    85.8
+   ]
+  ],
+  "chequeDate": [
+   [
+    844.0,
+    146.9
+   ],
+   [
+    1022.2,
+    149.5
+   ],
+   [
+    1021.2,
+    173.7
+   ],
+   [
+    843.0,
+    171.1
+   ]
+  ],
+  "payeeName": [
+   [
+    187.4,
+    211.5
+   ],
+   [
+    452.0,
+    215.5
+   ],
+   [
+    449.5,
+    263.9
+   ],
+   [
+    184.6,
+    259.8
+   ]
+  ],
+  "amountNumeric": [
+   [
+    138.4,
+    301.3
+   ],
+   [
+    209.9,
+    302.4
+   ],
+   [
+    208.5,
+    325.8
+   ],
+   [
+    137.0,
+    324.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    100.5,
+    471.1
+   ],
+   [
+    261.1,
+    473.7
+   ],
+   [
+    259.9,
+    495.5
+   ],
+   [
+    99.2,
+    492.8
+   ]
+  ],
+  "accountNumber": [
+   [
+    321.4,
+    474.8
+   ],
+   [
+    501.4,
+    477.8
+   ],
+   [
+    500.3,
+    499.5
+   ],
+   [
+    320.2,
+    496.5
+   ]
+  ]
+ }
+}

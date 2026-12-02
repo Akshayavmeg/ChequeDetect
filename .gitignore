@@ -28,9 +28,6 @@ datasets/idrbt/
 # Local datasets and generated outputs
 validation-dataset/
 outputs/
-ocr-eval/results/
-ocr-poc/results/
-trocr-poc/results/
 
 # Local configuration and temporary files
 desktop.ini
@@ -39,12 +36,8 @@ desktop.ini
 !.env.example
 
 # Logs and generated artifacts
-*.log
 
 # Experimental OCR research projects
-ocr-eval/
-ocr-poc/
-trocr-poc/
 
 # Internal research manifests
 docs/m4-test-data-cleanup-manifest.txt
@@ -62,10 +55,6 @@ docs/m9-yolo-program/BASELINE_FILE_INVENTORY_20261201.sha256
 # Cheque images, datasets and research outputs: never commit (anchored to the repo root so source packages named "storage" are NOT affected)
 /datasets/
 /storage/
-/ocr-poc/
-/ocr-eval/
-/trocr-poc/
-**/results/
 *.png
 *.jpg
 *.jpeg
@@ -75,8 +64,6 @@ docs/m9-yolo-program/BASELINE_FILE_INVENTORY_20261201.sha256
 !docs/**/*.png
 
 # Model weights and database files
-*.pdiparams
-*.pdparams
 *.onnx
 *.pt
 *.pth
@@ -86,7 +73,6 @@ docs/m9-yolo-program/BASELINE_FILE_INVENTORY_20261201.sha256
 *.bak
 
 # Hash inventories of private datasets / baselines
-*.sha256
 
 # Private data and credentials (publishing policy): never commit in plaintext
 docker/.env
@@ -100,3 +86,8 @@ docker/.env
 # Real account-number data (kept only in the encrypted private backup)
 ai-service/app/signature_analysis/data/reference_index.json
 ai-service/tests/fixtures/signature_gt_boxes.json
+
+# Research folders are published (public OCR models and benchmark code/results). Held back until separately authorised: IDRBT-derived result files.
+*.sha256
+!ocr-poc/models/MANIFEST.sha256
+!trocr-poc/results/MANIFEST.sha256

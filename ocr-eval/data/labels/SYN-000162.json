@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000162",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000162.jpg",
+ "tier": "moderate",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 161,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 1.61,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 85,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "098762",
+  "accountNumber": "207432779604",
+  "routingNumber": "991262164",
+  "bankName": "Cedar Valley Savings",
+  "payeeName": "Quinn Ivanov",
+  "amountNumeric": "13280.89",
+  "amountWords": "Thirteen thousand two hundred eighty and 89/100",
+  "chequeDate": "2026-02-14"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "hard",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    66.8,
+    92.2
+   ],
+   [
+    290.7,
+    84.5
+   ],
+   [
+    291.9,
+    115.1
+   ],
+   [
+    68.1,
+    122.6
+   ]
+  ],
+  "chequeNumber": [
+   [
+    863.2,
+    63.0
+   ],
+   [
+    944.1,
+    60.2
+   ],
+   [
+    944.5,
+    83.9
+   ],
+   [
+    863.7,
+    86.6
+   ]
+  ],
+  "chequeDate": [
+   [
+    186.5,
+    192.9
+   ],
+   [
+    305.5,
+    189.0
+   ],
+   [
+    306.5,
+    213.1
+   ],
+   [
+    187.5,
+    216.9
+   ]
+  ],
+  "payeeName": [
+   [
+    188.8,
+    247.2
+   ],
+   [
+    337.2,
+    242.5
+   ],
+   [
+    338.1,
+    266.5
+   ],
+   [
+    189.8,
+    271.1
+   ]
+  ],
+  "amountNumeric": [
+   [
+    219.5,
+    299.5
+   ],
+   [
+    350.8,
+    295.5
+   ],
+   [
+    351.6,
+    315.9
+   ],
+   [
+    220.3,
+    319.9
+   ]
+  ],
+  "amountWords": [
+   [
+    193.1,
+    350.8
+   ],
+   [
+    693.7,
+    335.9
+   ],
+   [
+    694.3,
+    360.0
+   ],
+   [
+    194.1,
+    374.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    120.3,
+    491.9
+   ],
+   [
+    278.8,
+    487.5
+   ],
+   [
+    279.6,
+    508.6
+   ],
+   [
+    121.2,
+    512.8
+   ]
+  ],
+  "accountNumber": [
+   [
+    337.4,
+    486.0
+   ],
+   [
+    552.7,
+    480.1
+   ],
+   [
+    553.4,
+    501.2
+   ],
+   [
+    338.2,
+    507.0
+   ]
+  ]
+ }
+}

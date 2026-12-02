@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000246",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000246.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 245,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 2.9,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 42,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "059093",
+  "accountNumber": "356314933354",
+  "routingNumber": "990173652",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Morgan Bennett",
+  "amountNumeric": "268.39",
+  "amountWords": "Two hundred sixty-eight and 39/100",
+  "chequeDate": null
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "present",
+  "chequeDate": "missing"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    52.3,
+    78.2
+   ],
+   [
+    265.9,
+    64.1
+   ],
+   [
+    266.9,
+    86.7
+   ],
+   [
+    52.6,
+    100.8
+   ]
+  ],
+  "chequeNumber": [
+   [
+    659.3,
+    36.6
+   ],
+   [
+    723.3,
+    32.4
+   ],
+   [
+    725.2,
+    49.7
+   ],
+   [
+    661.1,
+    53.9
+   ]
+  ],
+  "payeeName": [
+   [
+    144.6,
+    192.2
+   ],
+   [
+    285.3,
+    183.1
+   ],
+   [
+    286.2,
+    203.0
+   ],
+   [
+    145.1,
+    212.2
+   ]
+  ],
+  "amountNumeric": [
+   [
+    166.1,
+    233.0
+   ],
+   [
+    244.2,
+    228.0
+   ],
+   [
+    244.9,
+    243.3
+   ],
+   [
+    166.5,
+    248.3
+   ]
+  ],
+  "amountWords": [
+   [
+    146.0,
+    273.5
+   ],
+   [
+    426.3,
+    255.6
+   ],
+   [
+    427.6,
+    274.6
+   ],
+   [
+    146.5,
+    292.5
+   ]
+  ],
+  "routingNumber": [
+   [
+    84.9,
+    390.3
+   ],
+   [
+    212.9,
+    382.3
+   ],
+   [
+    213.6,
+    399.8
+   ],
+   [
+    85.2,
+    407.8
+   ]
+  ],
+  "accountNumber": [
+   [
+    261.2,
+    379.3
+   ],
+   [
+    434.6,
+    368.4
+   ],
+   [
+    435.8,
+    385.9
+   ],
+   [
+    262.0,
+    396.8
+   ]
+  ]
+ }
+}

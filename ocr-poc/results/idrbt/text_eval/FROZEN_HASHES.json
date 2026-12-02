@@ -1,0 +1,9 @@
+{
+ "idrbt_text_lib.py": "87b2998adcb5ea6e6933388cda204b274e1a77d8a42e0be03020340766028647",
+ "idrbt_text_run.py": "99dca8630fb40c78e504843dcfe1f1d55b3cdc4ee4aee987c49cec9508828907",
+ "idrbt_text_score.py": "3355efeb9c3af9bcf373af50033e750b8825ff71f939dbdd9eb53453933eb153",
+ "idrbt_text_report.py": "91af0708fdd7ebc3c8a7d78dbffdce70b699658628a0f4b546d4152de519a12b",
+ "text_eval_config.json": "38bd7cdde5493b84e8e66fd66a58b1e44af35f9241cf7e851d3c988ba2617a57",
+ "hybrid_ocr.py": "d4a68656b49ee5a6435e9736c67c3a9da585e2bb50dfc26397b7714f0fe57d3f",
+ "common.py": "9aaba6a628c6c56bb84ab52ed755debbc3e0692fd70dd5741e87fb23d23145d6"
+}

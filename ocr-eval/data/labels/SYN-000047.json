@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000047",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000047.png",
+ "tier": "clean",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 46,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.03,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "050343",
+  "accountNumber": "13772480376",
+  "routingNumber": "991324138",
+  "bankName": "Summit Ridge Bank",
+  "payeeName": "Elena Mendoza",
+  "amountNumeric": "13.34",
+  "amountWords": "Thirteen and 34/100",
+  "chequeDate": "2026-01-30"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    421.9,
+    34.1
+   ],
+   [
+    781.9,
+    33.9
+   ],
+   [
+    781.9,
+    75.9
+   ],
+   [
+    421.9,
+    76.1
+   ]
+  ],
+  "chequeNumber": [
+   [
+    97.9,
+    43.2
+   ],
+   [
+    170.9,
+    43.2
+   ],
+   [
+    170.9,
+    64.2
+   ],
+   [
+    97.9,
+    64.2
+   ]
+  ],
+  "chequeDate": [
+   [
+    891.9,
+    112.9
+   ],
+   [
+    1089.9,
+    112.8
+   ],
+   [
+    1089.9,
+    138.8
+   ],
+   [
+    891.9,
+    138.9
+   ]
+  ],
+  "payeeName": [
+   [
+    166.0,
+    191.2
+   ],
+   [
+    374.0,
+    191.1
+   ],
+   [
+    374.0,
+    227.1
+   ],
+   [
+    166.0,
+    227.2
+   ]
+  ],
+  "amountNumeric": [
+   [
+    119.0,
+    300.2
+   ],
+   [
+    216.0,
+    300.2
+   ],
+   [
+    216.0,
+    324.2
+   ],
+   [
+    119.0,
+    324.2
+   ]
+  ],
+  "amountWords": [
+   [
+    383.0,
+    288.1
+   ],
+   [
+    601.0,
+    288.0
+   ],
+   [
+    601.0,
+    314.0
+   ],
+   [
+    383.0,
+    314.1
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.1,
+    494.2
+   ],
+   [
+    265.1,
+    494.1
+   ],
+   [
+    265.1,
+    518.1
+   ],
+   [
+    86.1,
+    518.2
+   ]
+  ],
+  "accountNumber": [
+   [
+    333.1,
+    494.1
+   ],
+   [
+    551.1,
+    494.0
+   ],
+   [
+    551.1,
+    518.0
+   ],
+   [
+    333.1,
+    518.1
+   ]
+  ]
+ }
+}

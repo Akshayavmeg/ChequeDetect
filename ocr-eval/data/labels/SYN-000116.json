@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000116",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000116.jpg",
+ "tier": "moderate",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 115,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 1.9,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 80,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "071968",
+  "accountNumber": "573335808689",
+  "routingNumber": "997605110",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Greenfield Landscaping",
+  "amountNumeric": "298.60",
+  "amountWords": "Two hundred ninety-eight and 60/100",
+  "chequeDate": "2026-07-25"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    379.2,
+    78.3
+   ],
+   [
+    760.7,
+    66.3
+   ],
+   [
+    761.6,
+    95.1
+   ],
+   [
+    380.2,
+    107.3
+   ]
+  ],
+  "chequeNumber": [
+   [
+    115.8,
+    94.9
+   ],
+   [
+    178.4,
+    92.9
+   ],
+   [
+    179.2,
+    111.9
+   ],
+   [
+    116.5,
+    113.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    836.3,
+    139.5
+   ],
+   [
+    970.2,
+    135.1
+   ],
+   [
+    970.9,
+    162.0
+   ],
+   [
+    837.1,
+    166.4
+   ]
+  ],
+  "payeeName": [
+   [
+    182.1,
+    235.8
+   ],
+   [
+    506.9,
+    225.0
+   ],
+   [
+    508.7,
+    277.1
+   ],
+   [
+    184.1,
+    288.1
+   ]
+  ],
+  "amountNumeric": [
+   [
+    142.1,
+    326.6
+   ],
+   [
+    249.7,
+    322.9
+   ],
+   [
+    250.5,
+    344.4
+   ],
+   [
+    142.9,
+    348.2
+   ]
+  ],
+  "amountWords": [
+   [
+    383.9,
+    315.6
+   ],
+   [
+    765.0,
+    302.5
+   ],
+   [
+    766.2,
+    341.9
+   ],
+   [
+    385.3,
+    355.1
+   ]
+  ],
+  "routingNumber": [
+   [
+    120.9,
+    501.8
+   ],
+   [
+    282.3,
+    496.0
+   ],
+   [
+    283.0,
+    517.4
+   ],
+   [
+    121.7,
+    523.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    343.4,
+    493.8
+   ],
+   [
+    556.9,
+    486.0
+   ],
+   [
+    557.6,
+    507.4
+   ],
+   [
+    344.2,
+    515.2
+   ]
+  ]
+ }
+}

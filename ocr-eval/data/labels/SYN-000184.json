@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000184",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000184.jpg",
+ "tier": "moderate",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 183,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": -0.71,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 84,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "84080",
+  "accountNumber": "6185842008",
+  "routingNumber": "996955638",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Sofia Rivera",
+  "amountNumeric": "61.32",
+  "amountWords": "Sixty-one and 32/100",
+  "chequeDate": "2026-11-10"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "hard",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    994.9,
+    73.8
+   ],
+   [
+    1056.0,
+    74.6
+   ],
+   [
+    1056.0,
+    96.5
+   ],
+   [
+    994.9,
+    95.7
+   ]
+  ],
+  "chequeDate": [
+   [
+    814.5,
+    130.8
+   ],
+   [
+    941.0,
+    132.4
+   ],
+   [
+    941.0,
+    158.9
+   ],
+   [
+    814.4,
+    157.2
+   ]
+  ],
+  "payeeName": [
+   [
+    268.6,
+    184.6
+   ],
+   [
+    417.6,
+    186.6
+   ],
+   [
+    417.2,
+    219.5
+   ],
+   [
+    268.1,
+    217.4
+   ]
+  ],
+  "amountNumeric": [
+   [
+    919.3,
+    207.1
+   ],
+   [
+    983.2,
+    208.0
+   ],
+   [
+    983.2,
+    228.2
+   ],
+   [
+    919.3,
+    227.3
+   ]
+  ],
+  "amountWords": [
+   [
+    89.2,
+    256.0
+   ],
+   [
+    313.1,
+    259.1
+   ],
+   [
+    312.6,
+    293.0
+   ],
+   [
+    88.6,
+    289.8
+   ]
+  ],
+  "bankName": [
+   [
+    74.0,
+    405.0
+   ],
+   [
+    290.4,
+    408.3
+   ],
+   [
+    290.0,
+    431.3
+   ],
+   [
+    73.5,
+    428.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    108.4,
+    475.5
+   ],
+   [
+    268.7,
+    478.0
+   ],
+   [
+    268.4,
+    500.1
+   ],
+   [
+    108.0,
+    497.6
+   ]
+  ],
+  "accountNumber": [
+   [
+    328.8,
+    478.9
+   ],
+   [
+    508.5,
+    481.7
+   ],
+   [
+    508.3,
+    503.9
+   ],
+   [
+    328.5,
+    501.0
+   ]
+  ]
+ }
+}

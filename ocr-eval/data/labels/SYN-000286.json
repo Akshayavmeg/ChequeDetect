@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000286",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000286.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 285,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 3.66,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 53,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "55274",
+  "accountNumber": "26809237713",
+  "routingNumber": "991836451",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Harbor City Electric",
+  "amountNumeric": "4036.65",
+  "amountWords": "Four thousand thirty-six and 65/100",
+  "chequeDate": null
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "hard",
+  "chequeDate": "missing"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    740.7,
+    24.6
+   ],
+   [
+    784.2,
+    20.8
+   ],
+   [
+    785.7,
+    38.1
+   ],
+   [
+    742.2,
+    41.9
+   ]
+  ],
+  "payeeName": [
+   [
+    189.7,
+    168.8
+   ],
+   [
+    415.0,
+    149.1
+   ],
+   [
+    418.9,
+    186.9
+   ],
+   [
+    194.0,
+    206.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    689.3,
+    133.9
+   ],
+   [
+    760.7,
+    127.7
+   ],
+   [
+    762.2,
+    145.5
+   ],
+   [
+    690.9,
+    151.7
+   ]
+  ],
+  "amountWords": [
+   [
+    57.2,
+    237.7
+   ],
+   [
+    401.1,
+    207.8
+   ],
+   [
+    404.5,
+    241.1
+   ],
+   [
+    61.2,
+    270.9
+   ]
+  ],
+  "bankName": [
+   [
+    65.7,
+    352.9
+   ],
+   [
+    230.5,
+    338.6
+   ],
+   [
+    232.5,
+    356.1
+   ],
+   [
+    67.8,
+    370.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    99.3,
+    403.6
+   ],
+   [
+    217.5,
+    393.3
+   ],
+   [
+    219.4,
+    410.1
+   ],
+   [
+    101.3,
+    420.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    262.3,
+    389.4
+   ],
+   [
+    411.8,
+    376.4
+   ],
+   [
+    413.5,
+    393.2
+   ],
+   [
+    264.2,
+    406.2
+   ]
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000054",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000054.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 53,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.05,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "099842",
+  "accountNumber": "6932111714",
+  "routingNumber": "996377261",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Oakwood Property Management",
+  "amountNumeric": "12412.11",
+  "amountWords": "Twelve thousand four hundred twelve and 11/100",
+  "chequeDate": "2026-05-17"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    45.8,
+    41.5
+   ],
+   [
+    356.8,
+    41.2
+   ],
+   [
+    356.8,
+    75.2
+   ],
+   [
+    45.8,
+    75.5
+   ]
+  ],
+  "chequeNumber": [
+   [
+    925.8,
+    38.7
+   ],
+   [
+    1017.8,
+    38.6
+   ],
+   [
+    1017.8,
+    64.6
+   ],
+   [
+    925.8,
+    64.7
+   ]
+  ],
+  "chequeDate": [
+   [
+    174.9,
+    158.4
+   ],
+   [
+    307.9,
+    158.3
+   ],
+   [
+    307.9,
+    185.3
+   ],
+   [
+    174.9,
+    185.4
+   ]
+  ],
+  "payeeName": [
+   [
+    174.9,
+    217.4
+   ],
+   [
+    586.9,
+    217.0
+   ],
+   [
+    587.0,
+    248.0
+   ],
+   [
+    175.0,
+    248.4
+   ]
+  ],
+  "amountNumeric": [
+   [
+    207.0,
+    279.4
+   ],
+   [
+    350.0,
+    279.2
+   ],
+   [
+    350.0,
+    302.2
+   ],
+   [
+    207.0,
+    302.4
+   ]
+  ],
+  "amountWords": [
+   [
+    175.1,
+    336.4
+   ],
+   [
+    724.1,
+    335.9
+   ],
+   [
+    724.1,
+    361.9
+   ],
+   [
+    175.1,
+    362.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.2,
+    494.5
+   ],
+   [
+    260.2,
+    494.3
+   ],
+   [
+    260.2,
+    518.3
+   ],
+   [
+    86.2,
+    518.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    327.2,
+    494.3
+   ],
+   [
+    527.2,
+    494.1
+   ],
+   [
+    527.2,
+    518.1
+   ],
+   [
+    327.2,
+    518.3
+   ]
+  ]
+ }
+}

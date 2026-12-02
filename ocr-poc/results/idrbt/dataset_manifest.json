@@ -1,0 +1,1458 @@
+{
+ "Cheque 083654.tif": {
+  "sha256": "a02f428be8d4ba83e29bda58547f745b7a00c6f91d10b9d9cc09b5a1e638519a",
+  "bytes": 7778028,
+  "width": 2372,
+  "height": 1093,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 083655.tif": {
+  "sha256": "552f167a35157f6bd76745ac58f141f1eab80ceba08518c449fe9add9e205322",
+  "bytes": 7778028,
+  "width": 2372,
+  "height": 1093,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 083656.tif": {
+  "sha256": "75e3a3a5a13615e657e99226553e057a54e41cf8623b9028bbb5d8d173aaf71c",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 083657.tif": {
+  "sha256": "d687114bf3e2c14b93a099962deb0ff804c6a6e8a097573bcce230b7d2124fc7",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 083658.tif": {
+  "sha256": "96a118f01701cd05acee0b37a015567dacfcd77b12cdc3007932498ad3698d7f",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 083659.tif": {
+  "sha256": "d5a319b38cfe372e2ecfb652ef3fe1673e66984cdd7019c0c99896eef9ad172d",
+  "bytes": 7778028,
+  "width": 2372,
+  "height": 1093,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 083660.tif": {
+  "sha256": "9a21c80b65964338975b2bf754351da25750769c1e741995d51395edc6d9bead",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 100828.tif": {
+  "sha256": "14d18af6d8ae68a625ec7f4246a7f15d451b813e6be73b99cd869e40eea6419a",
+  "bytes": 7827213,
+  "width": 2387,
+  "height": 1093,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 100829.tif": {
+  "sha256": "8a3b5559de57178fea4e2cf455350b7f09af977f9aa87f37c2731338f3780c81",
+  "bytes": 7827213,
+  "width": 2387,
+  "height": 1093,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 100830.tif": {
+  "sha256": "b8fd6288754363f8454a66b5bfe1b5fb7a88d8bef213c5b3d9711b98926729c8",
+  "bytes": 7827213,
+  "width": 2387,
+  "height": 1093,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 100831.tif": {
+  "sha256": "8c296fa0673c7b181a8664cf35329bafcddc6a65c6d0ecc828d99b192f8f1cb6",
+  "bytes": 7827213,
+  "width": 2387,
+  "height": 1093,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 100832.tif": {
+  "sha256": "95423455a3a00bf2664e879335a61705098abf1ed2a8e3384a98e31321a04900",
+  "bytes": 7827213,
+  "width": 2387,
+  "height": 1093,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 100833.tif": {
+  "sha256": "1d68dfb5daabd2f341f8f304c644208ee907368d0909c8f41304cafd2c1e9d18",
+  "bytes": 7827213,
+  "width": 2387,
+  "height": 1093,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 100834.tif": {
+  "sha256": "b596fbcaf7a3b21b88d1db1896e6f001aa7e39becea7635105620d4d92704092",
+  "bytes": 7827213,
+  "width": 2387,
+  "height": 1093,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 100835.tif": {
+  "sha256": "eee04c4d7588a00a4d1841fd052a205e5611fd1dac1f565021c2b15d93982910",
+  "bytes": 7778028,
+  "width": 2372,
+  "height": 1093,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 120611.tif": {
+  "sha256": "fc206cf5ee8040fb3099bc908abcb1d1ab6787d1615f3d215dda190c51d78922",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 120612.tif": {
+  "sha256": "d1b93b8b126a775adfc0757ee5fd0dfd1ff38c1843fd25880670f46aa6cc3cc9",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 120613.tif": {
+  "sha256": "6f00e55679834d07481f70a1d2e4fe088b3ba487b6158582f9bfc711ffd36bfe",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 120614.tif": {
+  "sha256": "e414553e30654d28bac2d2f9731874bfda40d79c8be2f29f27d348b085510292",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 120615.tif": {
+  "sha256": "eadef150eb66d184f0e0655b2e8f63411cf9de19a0ecd2350e707e4c79ad5522",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 120616.tif": {
+  "sha256": "de882fa4c92b62f2826e26f3b6ef8a9d218564059da6447dee69706b2038c1e6",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 120617.tif": {
+  "sha256": "a5aa1fdae0600fcace35f96c6e42541af2f15350063f4b5bd22f3e1f9a13fd93",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 120618.tif": {
+  "sha256": "f4682cd4a2c0397518b25488c06bde5cbfc478aaa0e78cee24eec62975b0d5a7",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 120619.tif": {
+  "sha256": "f31639d0264a49ef93c8936895bc0ced01ce09333fae24b4dbd3c887843280a2",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 120620.tif": {
+  "sha256": "a7f9986a27b0f0b5a62a3793ad4121d6705d9b20fd537924c6d16722e6a1f4f5",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309061.tif": {
+  "sha256": "7fc8678498022edf330a3917809b0fca949086885deb4e173b77dbc1c5abce1e",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309062.tif": {
+  "sha256": "806b30697b93547034da3e5d845213f2553f6057b62dbc1324cba756a692a28b",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309063.tif": {
+  "sha256": "d90bfb6886cce08debffe0628f4eaabcc8a98c60a469371e0efde5f56f07a1a8",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309066.tif": {
+  "sha256": "b28b603b90edbc04a75703bf1e82265d03381d0bc429ab48e319d3613f1fd8ed",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309067.tif": {
+  "sha256": "495c2428d068a596d0c8168f9a2750cd6ad1cd648037ff3ccf282f2284cc2f51",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309068.tif": {
+  "sha256": "312bcc64d6aef6229b327f8ed3329b717b8a8191c346494507ba65e82b350b84",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309069.tif": {
+  "sha256": "c7eb6e23c1408c72523a71639b7fbe6f0d58548cc4fc107083b8eaa96c2b3c68",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309070.tif": {
+  "sha256": "efcad3e5427f58baa79daff7e6439f04e59dee9eafab6707d62be226c6087b02",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309071.tif": {
+  "sha256": "66462c751634ba326fcbadec956bb9de906c3c28fc92ca5786f580360ebd7d30",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309072.tif": {
+  "sha256": "c4343a7cd2ffa25b77cd91255af49da3141e8f9df40646477f74c41d64691087",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309073.tif": {
+  "sha256": "48c79423471412f94f222a0c6e4eb1586fa2a82a69f87f9f01b86baaf512bc11",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309074.tif": {
+  "sha256": "abc42d52c67e96b11177015d825a22706198356e6e38bfda7ea2c1cc2f2ec933",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309075.tif": {
+  "sha256": "9a39d2cf3218c6dfe082721264a324287b0804aefa2445545e59aada4d02c668",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309076.tif": {
+  "sha256": "3c9736f8603e17f3a7209d138411c8dd5e699e19fcf9135c45f7140ec4805bae",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309077.tif": {
+  "sha256": "d449ebaa0ca54dd975f3a4dd25b8565149dc65a506865a901cd73643d26ab138",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309078.tif": {
+  "sha256": "c3127e7ab82c10e495b0de90117ccfef4bf5159c655dc9930aaa6b210317afae",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309079.tif": {
+  "sha256": "7243a07d3362e7f3b1d6129684da011cc22c362dd16600a1abe847aa7680dca6",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309080.tif": {
+  "sha256": "7103b51dc08d4d12130e9213c703146d4f30e790f73d754644d999b951089be0",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309082.tif": {
+  "sha256": "3480bef33edb6b22dbe16f100d0e53b9913fafa296f806e0c93b73bd8a83c1f4",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309083.tif": {
+  "sha256": "203588dedf50b6a8d945162e5716563cf859258a46ba386f792e64dc3176698b",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309084.tif": {
+  "sha256": "c97b01fc552c6c1bd01149a1c73a5afd2cb69180d949c4f4718b91f995e6f160",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309086.tif": {
+  "sha256": "8609f074b8a5b6df6e32e65e51a0b6b98de26b24e9510c3e4ce34dcdc837a6c0",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309089.tif": {
+  "sha256": "832fbe0c3bae332f74f3dcc3d8f33084484c8e019b6d3033ff65813afcf4b9f9",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309090.tif": {
+  "sha256": "8e1af6b77da8384d9adb912d80f6e3c5ef2bc51b7b029d6f86aa161d122912e8",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309091.tif": {
+  "sha256": "8a9b1c200a51eaf0d7e0f1beb60035d893eb23367fc653cd857b6cd3bebb9e3b",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309092.tif": {
+  "sha256": "20c8bf52ce230086d5227d198a7fd12d0287d8bc89e19b9ea11d0858b51887f4",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309093.tif": {
+  "sha256": "b5d8e42f7660da30e9577b29a07301076be0c9416469ac88903253b26dd9569e",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309094.tif": {
+  "sha256": "6a6060c5720d23fb2ac97e30caace87e977dc18eb7fc5acaf0a09fb58578a9b2",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309095.tif": {
+  "sha256": "6a26cbc87a941dfe2491d136d5e8f7a62dc4ae101385dd3aa9963bc04f3e4ff0",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309096.tif": {
+  "sha256": "39a49cf5cb1e28e191928424c58aa61267d4eaa4b6d5ae3408d86134c107dae6",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309097.tif": {
+  "sha256": "df6ce2375f12b2f5a70402e86fd38aa35e769150efccb1aafd3a73de28e96407",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309098.tif": {
+  "sha256": "c5696d7a71e4d4cdce8d876b0fbb0b3bdc6c48a5a35b0b60b33240ae94b8fb16",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309099.tif": {
+  "sha256": "9c3001ca930e241c175c4102036f66e32d87c8f8b5edadc6e9ea44bde45b60fd",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309100.tif": {
+  "sha256": "c65f7b4b7c5e812fa7481db633e3ff34843ab152573dd7609d154bdaef906c32",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309101.tif": {
+  "sha256": "4c5f8e5c129b45e1d4effa64d9a61eb59ddbaf4a5eca4ec2b76552d0408aaa97",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309102.tif": {
+  "sha256": "0859f2a93089ae6e1ca6ed263a048c331715bafbdbb5a65c3a5c632274793bb6",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309103.tif": {
+  "sha256": "362e32cbe8a7d74aec28195675f4b652db4aca53486cf565e9d5ae86cdfc96b7",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309104.tif": {
+  "sha256": "20332419ee3ed909eea3c335b9ad85c12fd7dac5374c389e496d578ce9d06ab2",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309105.tif": {
+  "sha256": "33a10002b1d08ee5f27bb6da26295305521a4e2650a2c9fa5d037948d0ecf1f7",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309106.tif": {
+  "sha256": "5a35fee3153a995cbf03b9bf7e84cf8e1da58a72cbb2bf2602f8fafaf5bf25d4",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309107.tif": {
+  "sha256": "dc922ae9bb74e2c7edae94f294cded6d1c0bdfef3851a25c545e000b9c657bb4",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309108.tif": {
+  "sha256": "2662ac4b8caa3f6ac10020c049ce5da5ee7b4b7cc0320523053aaf5f9848e948",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309109.tif": {
+  "sha256": "9f9d7ddc4c602ff56dc663522fcc10fa1c1979b1ed113204040495691ff4a32f",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309110.tif": {
+  "sha256": "b3c7ff2146e4f37a4a7f5ddd639aa881ee6582238aac25a4f6b8c7e27a7a3d14",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309111.tif": {
+  "sha256": "abf2567ec7baa68f295f64eed003024df2acbb78c6c6698697363424343787e0",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309112.tif": {
+  "sha256": "8d7e9852577a8a9589b4bc5c294ac3755a66b33d26b77aefb6da9dc3022610a3",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309113.tif": {
+  "sha256": "e1a3e15bff1033f371c1ef351d0f908250b225ca3bb2d5619fc398e227e88480",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309114.tif": {
+  "sha256": "9b663fc77b32cf6c4113f0335e523d6d514c4c975d231188b23aeb46861f4981",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309115.tif": {
+  "sha256": "758ee3b1c65f3a972fc3be639ad853491d9b19cb00020811d8b52221adb0850b",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309116.tif": {
+  "sha256": "02a0ca7c05ea202e657e6dedfb5207daa6165b9914758b1c6dbfa0d698f30c78",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309117.tif": {
+  "sha256": "fe616a7a860dd49872cb0c334d2e231549ca41d53bbd1a1f09615b867d5dfb7a",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309118.tif": {
+  "sha256": "72b37e6387c19d6f6594347d351ae191cc0ce584adc17ad1182f7dd55ba8d516",
+  "bytes": 7804740,
+  "width": 2365,
+  "height": 1100,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309119.tif": {
+  "sha256": "82d53a48fca7b39101c02dbc02fa53e7199f04fbd87f1b71147d2e8ea04df22a",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309121.tif": {
+  "sha256": "e0da57643cd77456a4190f56f0f8a2e43bcce910766ab456eec71712bc2399d3",
+  "bytes": 7556415,
+  "width": 2365,
+  "height": 1065,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309122.tif": {
+  "sha256": "b418a86848a08135e5d4ccaf45ea6a75ff30dff4edf5f7af2e55584c0cc94a57",
+  "bytes": 7556415,
+  "width": 2365,
+  "height": 1065,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309123.tif": {
+  "sha256": "26bc1848a873b0595b4ac7829955310da9c6288187b5380e215524b2f5834356",
+  "bytes": 7556415,
+  "width": 2365,
+  "height": 1065,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309124.tif": {
+  "sha256": "f4e968342fe26a59b7f4ecf28990dd2dcfbce819df5212b1803d5be09d8addbf",
+  "bytes": 7556415,
+  "width": 2365,
+  "height": 1065,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309125.tif": {
+  "sha256": "010f32dc9ee7e94971a7414a86bc4e39ebeb0837d04a6b053a7cbb6303a3d0e8",
+  "bytes": 7556415,
+  "width": 2365,
+  "height": 1065,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309126.tif": {
+  "sha256": "f82b6d40c97be9fab4368522268547b533d35cea85a3957f9b6fa331c1d69093",
+  "bytes": 7556415,
+  "width": 2365,
+  "height": 1065,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309127.tif": {
+  "sha256": "924192c8955e0c32bbc01491c036629356a1edb0fd02f15bcb712d592366ab76",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309128.tif": {
+  "sha256": "6566975b19137df62e2a143557d304038488bbdd245c121b671238206fc9ed6a",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309129.tif": {
+  "sha256": "a7b8c9ba4d3c5ca4a1f30f0265c8224da1e8934aee2f46ba7deea1cff0e7e7f0",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309130.tif": {
+  "sha256": "02a7ad764a8782aa09dd86d0771f1d5f736e628788d6ed1fc281df47961f5f3c",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309131.tif": {
+  "sha256": "267613e4d3ca61a00a4f5da820bcec75714213b9bb40b4f3950ca056f9ffa4cb",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309133.tif": {
+  "sha256": "05fa176738ba649e0e9eb34f2464ad6da54837da2de21123f3bae00f1baa465c",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309134.tif": {
+  "sha256": "3c94b675143ec040672c4f279eb75537abc5ccdbda119b79058a4b8c5b202817",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309135.tif": {
+  "sha256": "ba3fdd1d0b48e792c18c10dd41496d39ea923b0400b73d7116d66fe9114b7d66",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309136.tif": {
+  "sha256": "e16e9c01ee045d3cade74d4fb3b903cefb6969d58f7f970aedbd450779356be6",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309137.tif": {
+  "sha256": "769ea65ba80fda10cf97979283a19f33742a1249d5d151b21d3ea25f5bd8586d",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309138.tif": {
+  "sha256": "95279d9e0fb3aef3698eed87300e0f3c055823cd07ab61f8b4fbd1d60d3bcd50",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309139.tif": {
+  "sha256": "c88b4f4b7b261f162ae25bb5096eda2c56d7a5cafb0557e6251ed8d60cb92a50",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309141.tif": {
+  "sha256": "2101f679a4c30278990f0cd727acf31bbb05af08d3ae304c82af07bbb1133730",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309142.tif": {
+  "sha256": "9663ec89259c2d7cca598283241025b14b591a01833939e9c2e3e2600ea29dd1",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309144.tif": {
+  "sha256": "b4ca0f77d119972f6fd58b8b90385b03d80fdf8f369823904cf6d8d467bdaf7c",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309145.tif": {
+  "sha256": "bdc0c78c893b23af14a262b162b57ad19f7620a6faad075ddd9b53ffd6d176f9",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309147.tif": {
+  "sha256": "91ce9ee8fba565fe1b56d547d9a56cd133b9e085d334995ee44ebbaf55720f2c",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309148.tif": {
+  "sha256": "80575ee3f9822f2290e5b17f7ccda85c3c19737f98d544df14627ca73343a2eb",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309149.tif": {
+  "sha256": "0b4f025d41d7fe399e657a6403786a5ab87defc9fad0b1f92919358f81b1d042",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309150.tif": {
+  "sha256": "665244b583baec4a7265f23b2e144e9b9b56faa973134b89732682fcea5a4951",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309151.tif": {
+  "sha256": "9057bd1c83d5399ee3b63deacc6d34744b47194f14ef5427f349a3d705e4a4af",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309153.tif": {
+  "sha256": "5a0555865ad61da17701b29ba03224e9197ea53ac1c49426a59eed0b680048d2",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309155.tif": {
+  "sha256": "9b0c2deef9ebad6a2ff9e106f7eda42cd0652d9955e57f890753faa96b24898b",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309156.tif": {
+  "sha256": "5ad054067ca5756f0694c86d6eb2b58d98af87d43e077dbf3d12a6e1ae6ce2c8",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309157.tif": {
+  "sha256": "f86a8abdc552292e00e77dbbdab2ead6df04b2f8f77e2d0339236999c02a4346",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309158.tif": {
+  "sha256": "5da1ce24ec3c0415d5abe707f7779da9496637a5abdda6f2a739dae03de3b0b5",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309159.tif": {
+  "sha256": "e553137670a903edb97069f2a88d6b42d5b851dc9277e97a9e922db49d6b016e",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ },
+ "Cheque 309160.tif": {
+  "sha256": "cdf4f18f0f226d3a49ddf9c35a5c596151ee832022e3f24630ac13ec071555bc",
+  "bytes": 7655745,
+  "width": 2365,
+  "height": 1079,
+  "mode": "RGB",
+  "dpi": [
+   300,
+   300
+  ],
+  "compression": "raw",
+  "frames": 1
+ }
+}

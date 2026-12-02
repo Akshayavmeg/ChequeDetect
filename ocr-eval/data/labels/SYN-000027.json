@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000027",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000027.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 26,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.14,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "59138",
+  "accountNumber": "0893196476",
+  "routingNumber": "990078621",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Hannah Whitaker",
+  "amountNumeric": "9357.19",
+  "amountWords": "Nine thousand three hundred fifty-seven and 19/100",
+  "chequeDate": "2026-03-01"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    45.4,
+    42.3
+   ],
+   [
+    345.4,
+    41.6
+   ],
+   [
+    345.5,
+    69.6
+   ],
+   [
+    45.5,
+    70.3
+   ]
+  ],
+  "chequeNumber": [
+   [
+    924.4,
+    38.2
+   ],
+   [
+    997.4,
+    38.1
+   ],
+   [
+    997.5,
+    64.1
+   ],
+   [
+    924.5,
+    64.2
+   ]
+  ],
+  "chequeDate": [
+   [
+    174.7,
+    159.0
+   ],
+   [
+    307.7,
+    158.7
+   ],
+   [
+    307.8,
+    185.7
+   ],
+   [
+    174.8,
+    186.0
+   ]
+  ],
+  "payeeName": [
+   [
+    175.9,
+    218.0
+   ],
+   [
+    393.9,
+    217.5
+   ],
+   [
+    393.9,
+    241.5
+   ],
+   [
+    175.9,
+    242.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    206.0,
+    279.9
+   ],
+   [
+    335.0,
+    279.6
+   ],
+   [
+    335.1,
+    302.6
+   ],
+   [
+    206.1,
+    302.9
+   ]
+  ],
+  "amountWords": [
+   [
+    177.1,
+    337.0
+   ],
+   [
+    752.1,
+    335.6
+   ],
+   [
+    752.2,
+    362.6
+   ],
+   [
+    177.2,
+    364.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.5,
+    495.2
+   ],
+   [
+    260.5,
+    494.8
+   ],
+   [
+    260.6,
+    518.8
+   ],
+   [
+    86.6,
+    519.2
+   ]
+  ],
+  "accountNumber": [
+   [
+    327.5,
+    494.6
+   ],
+   [
+    526.5,
+    494.2
+   ],
+   [
+    526.6,
+    518.2
+   ],
+   [
+    327.6,
+    518.6
+   ]
+  ]
+ }
+}

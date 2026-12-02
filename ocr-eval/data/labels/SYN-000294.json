@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000294",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000294.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 293,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -3.18,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 52,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "031454",
+  "accountNumber": "622268936700",
+  "routingNumber": "996658870",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Sofia Kowalski",
+  "amountNumeric": "1139.69",
+  "amountWords": null,
+  "chequeDate": "2026-11-24"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "missing",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    87.3,
+    25.8
+   ],
+   [
+    291.8,
+    42.8
+   ],
+   [
+    290.3,
+    63.1
+   ],
+   [
+    85.9,
+    46.6
+   ]
+  ],
+  "chequeNumber": [
+   [
+    712.4,
+    76.3
+   ],
+   [
+    770.5,
+    81.1
+   ],
+   [
+    768.8,
+    99.0
+   ],
+   [
+    710.8,
+    94.3
+   ]
+  ],
+  "chequeDate": [
+   [
+    179.1,
+    119.4
+   ],
+   [
+    276.1,
+    126.6
+   ],
+   [
+    274.7,
+    146.0
+   ],
+   [
+    177.7,
+    139.0
+   ]
+  ],
+  "payeeName": [
+   [
+    176.1,
+    162.3
+   ],
+   [
+    307.0,
+    171.4
+   ],
+   [
+    305.8,
+    188.5
+   ],
+   [
+    174.9,
+    179.7
+   ]
+  ],
+  "amountNumeric": [
+   [
+    195.9,
+    208.7
+   ],
+   [
+    289.3,
+    214.7
+   ],
+   [
+    288.1,
+    231.1
+   ],
+   [
+    194.7,
+    225.3
+   ]
+  ],
+  "routingNumber": [
+   [
+    95.5,
+    358.5
+   ],
+   [
+    227.4,
+    364.9
+   ],
+   [
+    226.2,
+    381.9
+   ],
+   [
+    94.3,
+    375.8
+   ]
+  ],
+  "accountNumber": [
+   [
+    275.9,
+    367.2
+   ],
+   [
+    445.4,
+    375.4
+   ],
+   [
+    444.1,
+    392.0
+   ],
+   [
+    274.6,
+    384.2
+   ]
+  ]
+ }
+}

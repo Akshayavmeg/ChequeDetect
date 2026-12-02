@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000219",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000219.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 218,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -3.23,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 38,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "096176",
+  "accountNumber": "27783266521",
+  "routingNumber": "992453024",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Summit Auto Repair",
+  "amountNumeric": "21.13",
+  "amountWords": "Twenty-one and 13/100",
+  "chequeDate": "2026-08-24"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    56.1,
+    38.8
+   ],
+   [
+    261.8,
+    51.6
+   ],
+   [
+    260.5,
+    70.6
+   ],
+   [
+    54.8,
+    58.0
+   ]
+  ],
+  "chequeNumber": [
+   [
+    704.7,
+    77.6
+   ],
+   [
+    766.5,
+    81.4
+   ],
+   [
+    765.5,
+    98.8
+   ],
+   [
+    703.6,
+    95.0
+   ]
+  ],
+  "chequeDate": [
+   [
+    147.5,
+    124.8
+   ],
+   [
+    246.9,
+    130.7
+   ],
+   [
+    245.7,
+    149.1
+   ],
+   [
+    146.3,
+    143.3
+   ]
+  ],
+  "payeeName": [
+   [
+    145.5,
+    166.6
+   ],
+   [
+    334.0,
+    177.5
+   ],
+   [
+    332.7,
+    197.3
+   ],
+   [
+    144.1,
+    186.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    164.4,
+    209.0
+   ],
+   [
+    232.5,
+    212.8
+   ],
+   [
+    231.4,
+    228.6
+   ],
+   [
+    163.4,
+    224.8
+   ]
+  ],
+  "amountWords": [
+   [
+    139.3,
+    246.8
+   ],
+   [
+    334.0,
+    257.6
+   ],
+   [
+    332.8,
+    276.0
+   ],
+   [
+    138.1,
+    265.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    64.9,
+    352.1
+   ],
+   [
+    199.5,
+    359.0
+   ],
+   [
+    198.4,
+    375.5
+   ],
+   [
+    63.7,
+    368.7
+   ]
+  ],
+  "accountNumber": [
+   [
+    248.9,
+    361.6
+   ],
+   [
+    409.2,
+    369.8
+   ],
+   [
+    408.2,
+    386.2
+   ],
+   [
+    247.8,
+    378.0
+   ]
+  ]
+ }
+}

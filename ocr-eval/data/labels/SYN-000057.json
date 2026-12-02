@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000057",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000057.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 56,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.03,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "095177",
+  "accountNumber": "658687103840",
+  "routingNumber": "992345666",
+  "bankName": "Summit Ridge Bank",
+  "payeeName": "Avery Rivera",
+  "amountNumeric": "1550.28",
+  "amountWords": "One thousand five hundred fifty and 28/100",
+  "chequeDate": "2026-03-16"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    45.1,
+    40.7
+   ],
+   [
+    286.1,
+    40.8
+   ],
+   [
+    286.1,
+    74.8
+   ],
+   [
+    45.1,
+    74.7
+   ]
+  ],
+  "chequeNumber": [
+   [
+    926.1,
+    39.2
+   ],
+   [
+    1007.1,
+    39.2
+   ],
+   [
+    1007.1,
+    65.2
+   ],
+   [
+    926.1,
+    65.2
+   ]
+  ],
+  "chequeDate": [
+   [
+    175.1,
+    157.8
+   ],
+   [
+    308.1,
+    157.9
+   ],
+   [
+    308.0,
+    184.9
+   ],
+   [
+    175.0,
+    184.8
+   ]
+  ],
+  "payeeName": [
+   [
+    174.0,
+    218.8
+   ],
+   [
+    326.0,
+    218.9
+   ],
+   [
+    326.0,
+    247.9
+   ],
+   [
+    174.0,
+    247.8
+   ]
+  ],
+  "amountNumeric": [
+   [
+    207.0,
+    278.8
+   ],
+   [
+    337.0,
+    278.9
+   ],
+   [
+    337.0,
+    301.9
+   ],
+   [
+    207.0,
+    301.8
+   ]
+  ],
+  "amountWords": [
+   [
+    175.0,
+    335.8
+   ],
+   [
+    654.0,
+    336.0
+   ],
+   [
+    654.0,
+    363.0
+   ],
+   [
+    175.0,
+    362.8
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.9,
+    493.8
+   ],
+   [
+    263.9,
+    493.8
+   ],
+   [
+    263.9,
+    517.8
+   ],
+   [
+    85.9,
+    517.8
+   ]
+  ],
+  "accountNumber": [
+   [
+    330.9,
+    493.9
+   ],
+   [
+    570.9,
+    494.0
+   ],
+   [
+    570.9,
+    518.0
+   ],
+   [
+    330.9,
+    517.9
+   ]
+  ]
+ }
+}

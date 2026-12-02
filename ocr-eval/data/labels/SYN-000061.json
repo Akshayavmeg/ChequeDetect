@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000061",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000061.png",
+ "tier": "clean",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 60,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.22,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "73713",
+  "accountNumber": "056482315873",
+  "routingNumber": "996862653",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Jamie Okafor",
+  "amountNumeric": "1004.86",
+  "amountWords": "One thousand four and 86/100",
+  "chequeDate": "2026-03-06"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1070.1,
+    40.2
+   ],
+   [
+    1127.1,
+    39.9
+   ],
+   [
+    1127.2,
+    63.9
+   ],
+   [
+    1070.2,
+    64.2
+   ]
+  ],
+  "chequeDate": [
+   [
+    865.3,
+    107.0
+   ],
+   [
+    978.3,
+    106.5
+   ],
+   [
+    978.4,
+    125.5
+   ],
+   [
+    865.4,
+    126.0
+   ]
+  ],
+  "payeeName": [
+   [
+    251.6,
+    164.4
+   ],
+   [
+    445.6,
+    163.6
+   ],
+   [
+    445.7,
+    196.6
+   ],
+   [
+    251.7,
+    197.4
+   ]
+  ],
+  "amountNumeric": [
+   [
+    983.6,
+    183.5
+   ],
+   [
+    1061.6,
+    183.2
+   ],
+   [
+    1061.7,
+    203.2
+   ],
+   [
+    983.7,
+    203.5
+   ]
+  ],
+  "amountWords": [
+   [
+    55.9,
+    249.1
+   ],
+   [
+    400.9,
+    247.8
+   ],
+   [
+    401.0,
+    275.8
+   ],
+   [
+    56.0,
+    277.1
+   ]
+  ],
+  "bankName": [
+   [
+    46.6,
+    420.2
+   ],
+   [
+    320.6,
+    419.1
+   ],
+   [
+    320.7,
+    449.1
+   ],
+   [
+    46.7,
+    450.2
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.9,
+    496.0
+   ],
+   [
+    264.9,
+    495.3
+   ],
+   [
+    265.0,
+    519.3
+   ],
+   [
+    87.0,
+    520.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    331.9,
+    495.1
+   ],
+   [
+    570.9,
+    494.1
+   ],
+   [
+    571.0,
+    518.1
+   ],
+   [
+    332.0,
+    519.1
+   ]
+  ]
+ }
+}

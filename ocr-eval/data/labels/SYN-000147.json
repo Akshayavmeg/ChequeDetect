@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000147",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000147.jpg",
+ "tier": "moderate",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 146,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 1.29,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 76,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "38703",
+  "accountNumber": "053066800233",
+  "routingNumber": "996807113",
+  "bankName": "Summit Ridge Bank",
+  "payeeName": "Grace Bennett",
+  "amountNumeric": "13.82",
+  "amountWords": "Thirteen and 82/100",
+  "chequeDate": null
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "missing"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    74.6,
+    86.0
+   ],
+   [
+    290.3,
+    81.4
+   ],
+   [
+    290.8,
+    111.6
+   ],
+   [
+    74.9,
+    116.3
+   ]
+  ],
+  "chequeNumber": [
+   [
+    860.3,
+    67.3
+   ],
+   [
+    925.2,
+    65.9
+   ],
+   [
+    926.1,
+    89.0
+   ],
+   [
+    861.1,
+    90.4
+   ]
+  ],
+  "payeeName": [
+   [
+    193.2,
+    242.6
+   ],
+   [
+    354.1,
+    239.0
+   ],
+   [
+    354.5,
+    258.8
+   ],
+   [
+    193.5,
+    262.3
+   ]
+  ],
+  "amountNumeric": [
+   [
+    222.8,
+    295.9
+   ],
+   [
+    303.8,
+    294.1
+   ],
+   [
+    304.2,
+    314.8
+   ],
+   [
+    223.1,
+    316.7
+   ]
+  ],
+  "amountWords": [
+   [
+    194.7,
+    348.0
+   ],
+   [
+    394.9,
+    343.5
+   ],
+   [
+    395.4,
+    367.0
+   ],
+   [
+    195.0,
+    371.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    115.9,
+    493.5
+   ],
+   [
+    277.3,
+    489.7
+   ],
+   [
+    277.7,
+    511.6
+   ],
+   [
+    116.1,
+    515.4
+   ]
+  ],
+  "accountNumber": [
+   [
+    338.0,
+    488.3
+   ],
+   [
+    554.3,
+    483.3
+   ],
+   [
+    554.8,
+    505.2
+   ],
+   [
+    338.4,
+    510.2
+   ]
+  ]
+ }
+}

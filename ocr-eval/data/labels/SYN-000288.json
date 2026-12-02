@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000288",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000288.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 287,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -5.04,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 46,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "08634",
+  "accountNumber": "112594136733",
+  "routingNumber": "997041169",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Hannah Ivanov",
+  "amountNumeric": "127.13",
+  "amountWords": "One hundred twenty-seven and 13/100",
+  "chequeDate": "2026-08-16"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "present",
+  "chequeDate": "hard"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    111.0,
+    13.8
+   ],
+   [
+    348.1,
+    43.3
+   ],
+   [
+    343.8,
+    68.7
+   ],
+   [
+    107.3,
+    40.0
+   ]
+  ],
+  "chequeNumber": [
+   [
+    726.0,
+    88.7
+   ],
+   [
+    776.4,
+    95.0
+   ],
+   [
+    772.4,
+    113.5
+   ],
+   [
+    722.1,
+    107.4
+   ]
+  ],
+  "chequeDate": [
+   [
+    192.3,
+    113.9
+   ],
+   [
+    287.6,
+    124.9
+   ],
+   [
+    284.3,
+    144.9
+   ],
+   [
+    189.3,
+    134.1
+   ]
+  ],
+  "payeeName": [
+   [
+    186.4,
+    157.9
+   ],
+   [
+    320.6,
+    172.9
+   ],
+   [
+    317.7,
+    190.4
+   ],
+   [
+    183.6,
+    175.7
+   ]
+  ],
+  "amountNumeric": [
+   [
+    201.5,
+    206.0
+   ],
+   [
+    278.0,
+    214.2
+   ],
+   [
+    275.3,
+    230.8
+   ],
+   [
+    198.9,
+    222.8
+   ]
+  ],
+  "amountWords": [
+   [
+    172.3,
+    245.2
+   ],
+   [
+    471.1,
+    275.9
+   ],
+   [
+    467.6,
+    294.9
+   ],
+   [
+    169.3,
+    264.8
+   ]
+  ],
+  "routingNumber": [
+   [
+    91.8,
+    352.8
+   ],
+   [
+    217.5,
+    364.3
+   ],
+   [
+    214.8,
+    381.2
+   ],
+   [
+    89.3,
+    369.9
+   ]
+  ],
+  "accountNumber": [
+   [
+    264.7,
+    368.7
+   ],
+   [
+    426.7,
+    383.5
+   ],
+   [
+    423.6,
+    400.0
+   ],
+   [
+    261.9,
+    385.4
+   ]
+  ]
+ }
+}

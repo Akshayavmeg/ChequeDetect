@@ -1,0 +1,26 @@
+{
+ "protocol": "DUALOCR-2",
+ "revision": "hardening-2",
+ "frozen_on": "2026-11-30",
+ "files": {
+  "dualocr_run.py": "0cecefffcbed63662afbc0d10fb43ddda6b8550d1ffa770f169d2c8ccc06ca3f",
+  "dualocr_score.py": "2d3d690b87c157910ba7f5b7c3a67145bac100eac124e7ea897091a3ffcd0cac",
+  "run_dualocr.sh": "1ac3d5c849c22728bb082eb6fc5cd7e1e397397498cbd69ad4b409c88bef40e1",
+  "dualocr_stage.py": "c2dd8a0ce9e4d3bc4ec2845ac6c474e319822bbd385e4a1ef860883fb0efc965"
+ },
+ "inputs": {
+  "staging_manifest.json": "72669db757fa5685abe04f8cac5867fa8d91e5df8c341b7dc921f38a9b6afebc"
+ },
+ "supersedes_harness_files": {
+  "hardening-0 (v1)": {
+   "dualocr_run.py": "8a852fcf74917454686003500bffd94f04b2055253635deae51be7050ffd0a35",
+   "dualocr_score.py": "de8997b3bdd5cf5b237bee80e2a902100094d6555f747bb9df3f695085bd2c07",
+   "run_dualocr.sh": "5dd1e8c618adee7b9cb05c24e0e299af9184751985dec3342734acfd6b0e0ec6"
+  },
+  "hardening-1": {
+   "dualocr_score.py": "0c05cd031dce99f82d6633662aac610793b684b35562e5063ae2ef30b49c0f02",
+   "run_dualocr.sh": "c6fc4cab8682e6efbec53bf565fd78636bf41c140036333925a5b34331310d73"
+  }
+ },
+ "note": "Harness-only hardening: the OCR runner mounts only the staged input folder (82 development images, frozen crops, crops manifest, polygons); the scorer cross-checks all 82 image hashes individually against the frozen dataset manifest. Protocol, manifest and template are unchanged (see FREEZE.json). hardening-2 (scorer isolation): the annotation CSV is no longer mounted in any container (the scorer only hash-checked it, never parsed it); the scorer gets the single file dev40_ground_truth.csv instead of the whole ground-truth folder, and the four M3.8 reference files it hash-checks as single-file mounts instead of the whole M3.8 folder (which holds crop images). dualocr_run.py, dualocr_stage.py and the staging manifest are unchanged."
+}

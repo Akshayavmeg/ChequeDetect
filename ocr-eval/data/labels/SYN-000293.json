@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000293",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000293.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 292,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -0.14,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 54,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "81272",
+  "accountNumber": "5541992424",
+  "routingNumber": "999839447",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Quinn Whitaker",
+  "amountNumeric": null,
+  "amountWords": "Forty-six and 56/100",
+  "chequeDate": "2026-11-07"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "hard",
+  "amountNumeric": "missing",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    279.4,
+    52.8
+   ],
+   [
+    592.8,
+    55.3
+   ],
+   [
+    594.1,
+    77.8
+   ],
+   [
+    280.8,
+    75.4
+   ]
+  ],
+  "chequeNumber": [
+   [
+    90.1,
+    57.6
+   ],
+   [
+    128.9,
+    57.9
+   ],
+   [
+    129.9,
+    72.9
+   ],
+   [
+    91.2,
+    72.6
+   ]
+  ],
+  "chequeDate": [
+   [
+    638.3,
+    107.6
+   ],
+   [
+    767.3,
+    108.5
+   ],
+   [
+    768.4,
+    129.5
+   ],
+   [
+    639.4,
+    128.6
+   ]
+  ],
+  "payeeName": [
+   [
+    145.7,
+    163.7
+   ],
+   [
+    290.6,
+    164.5
+   ],
+   [
+    292.0,
+    185.6
+   ],
+   [
+    147.1,
+    184.9
+   ]
+  ],
+  "amountWords": [
+   [
+    300.4,
+    231.3
+   ],
+   [
+    443.3,
+    231.9
+   ],
+   [
+    444.6,
+    253.6
+   ],
+   [
+    301.8,
+    253.1
+   ]
+  ],
+  "routingNumber": [
+   [
+    104.4,
+    376.1
+   ],
+   [
+    227.1,
+    376.2
+   ],
+   [
+    228.2,
+    392.9
+   ],
+   [
+    105.6,
+    392.9
+   ]
+  ],
+  "accountNumber": [
+   [
+    273.5,
+    376.2
+   ],
+   [
+    408.7,
+    376.2
+   ],
+   [
+    409.7,
+    392.9
+   ],
+   [
+    274.6,
+    392.9
+   ]
+  ]
+ }
+}

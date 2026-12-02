@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000275",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000275.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 274,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -0.77,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 51,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "017621",
+  "accountNumber": "871988001770",
+  "routingNumber": "993503177",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Omar Patel",
+  "amountNumeric": "13717.82",
+  "amountWords": "Thirteen thousand seven hundred seventeen and 82/100",
+  "chequeDate": "2026-05-30"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    293.1,
+    39.9
+   ],
+   [
+    642.7,
+    47.1
+   ],
+   [
+    640.6,
+    77.0
+   ],
+   [
+    290.4,
+    69.9
+   ]
+  ],
+  "chequeNumber": [
+   [
+    124.1,
+    42.9
+   ],
+   [
+    167.1,
+    43.8
+   ],
+   [
+    165.7,
+    58.8
+   ],
+   [
+    122.7,
+    57.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    663.5,
+    109.7
+   ],
+   [
+    763.2,
+    111.8
+   ],
+   [
+    762.0,
+    131.1
+   ],
+   [
+    662.1,
+    129.1
+   ]
+  ],
+  "payeeName": [
+   [
+    160.5,
+    156.0
+   ],
+   [
+    294.2,
+    158.6
+   ],
+   [
+    291.9,
+    183.9
+   ],
+   [
+    158.1,
+    181.3
+   ]
+  ],
+  "amountNumeric": [
+   [
+    120.4,
+    228.7
+   ],
+   [
+    228.5,
+    230.8
+   ],
+   [
+    226.9,
+    248.3
+   ],
+   [
+    118.7,
+    246.2
+   ]
+  ],
+  "amountWords": [
+   [
+    304.5,
+    228.6
+   ],
+   [
+    726.6,
+    236.7
+   ],
+   [
+    725.2,
+    258.5
+   ],
+   [
+    302.6,
+    250.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    83.6,
+    370.8
+   ],
+   [
+    207.9,
+    373.1
+   ],
+   [
+    206.2,
+    390.8
+   ],
+   [
+    81.9,
+    388.6
+   ]
+  ],
+  "accountNumber": [
+   [
+    255.0,
+    373.9
+   ],
+   [
+    420.5,
+    376.9
+   ],
+   [
+    419.1,
+    394.7
+   ],
+   [
+    253.4,
+    391.7
+   ]
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000140",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000140.jpg",
+ "tier": "moderate",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 139,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 0.52,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 77,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "66157",
+  "accountNumber": "85306260733",
+  "routingNumber": "995819199",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": null,
+  "amountNumeric": "35.24",
+  "amountWords": "Thirty-five and 24/100",
+  "chequeDate": "2026-06-12"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "missing",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    366.3,
+    66.6
+   ],
+   [
+    780.3,
+    63.5
+   ],
+   [
+    780.9,
+    92.5
+   ],
+   [
+    366.8,
+    95.5
+   ]
+  ],
+  "chequeNumber": [
+   [
+    120.8,
+    76.6
+   ],
+   [
+    170.1,
+    76.2
+   ],
+   [
+    170.3,
+    95.1
+   ],
+   [
+    121.1,
+    95.5
+   ]
+  ],
+  "chequeDate": [
+   [
+    838.7,
+    141.9
+   ],
+   [
+    984.3,
+    140.9
+   ],
+   [
+    984.8,
+    163.6
+   ],
+   [
+    839.2,
+    164.6
+   ]
+  ],
+  "amountNumeric": [
+   [
+    141.9,
+    308.7
+   ],
+   [
+    229.8,
+    308.2
+   ],
+   [
+    230.1,
+    329.9
+   ],
+   [
+    142.2,
+    330.4
+   ]
+  ],
+  "amountWords": [
+   [
+    379.8,
+    296.4
+   ],
+   [
+    595.1,
+    295.0
+   ],
+   [
+    595.6,
+    323.2
+   ],
+   [
+    380.2,
+    324.5
+   ]
+  ],
+  "routingNumber": [
+   [
+    115.5,
+    484.8
+   ],
+   [
+    275.5,
+    484.0
+   ],
+   [
+    275.8,
+    505.8
+   ],
+   [
+    115.8,
+    506.6
+   ]
+  ],
+  "accountNumber": [
+   [
+    336.7,
+    483.7
+   ],
+   [
+    533.3,
+    482.7
+   ],
+   [
+    533.7,
+    504.5
+   ],
+   [
+    337.1,
+    505.5
+   ]
+  ]
+ }
+}

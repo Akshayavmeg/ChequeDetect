@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000029",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000029.png",
+ "tier": "clean",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 28,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.22,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "012215",
+  "accountNumber": "09869873505",
+  "routingNumber": "995686681",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Riverside Dental Group",
+  "amountNumeric": "10.03",
+  "amountWords": "Ten and 03/100",
+  "chequeDate": "2026-06-12"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    388.1,
+    34.8
+   ],
+   [
+    812.1,
+    33.2
+   ],
+   [
+    812.2,
+    65.2
+   ],
+   [
+    388.2,
+    66.8
+   ]
+  ],
+  "chequeNumber": [
+   [
+    97.1,
+    44.9
+   ],
+   [
+    164.1,
+    44.7
+   ],
+   [
+    164.2,
+    65.7
+   ],
+   [
+    97.2,
+    65.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    892.4,
+    114.9
+   ],
+   [
+    1058.4,
+    114.2
+   ],
+   [
+    1058.5,
+    145.2
+   ],
+   [
+    892.5,
+    145.9
+   ]
+  ],
+  "payeeName": [
+   [
+    167.7,
+    201.7
+   ],
+   [
+    489.7,
+    200.4
+   ],
+   [
+    489.9,
+    243.4
+   ],
+   [
+    167.9,
+    244.7
+   ]
+  ],
+  "amountNumeric": [
+   [
+    122.1,
+    304.8
+   ],
+   [
+    187.1,
+    304.6
+   ],
+   [
+    187.2,
+    324.6
+   ],
+   [
+    122.2,
+    324.8
+   ]
+  ],
+  "amountWords": [
+   [
+    390.1,
+    295.8
+   ],
+   [
+    561.1,
+    295.2
+   ],
+   [
+    561.2,
+    322.1
+   ],
+   [
+    390.2,
+    322.8
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.8,
+    496.0
+   ],
+   [
+    260.8,
+    495.3
+   ],
+   [
+    260.9,
+    519.3
+   ],
+   [
+    86.9,
+    520.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    327.8,
+    495.1
+   ],
+   [
+    547.8,
+    494.2
+   ],
+   [
+    547.9,
+    518.2
+   ],
+   [
+    327.9,
+    519.1
+   ]
+  ]
+ }
+}

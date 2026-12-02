@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000141",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000141.jpg",
+ "tier": "moderate",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 140,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 0.12,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 79,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "09090",
+  "accountNumber": "148773802708",
+  "routingNumber": "991871717",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Jordan Sullivan",
+  "amountNumeric": "116.31",
+  "amountWords": "One hundred sixteen and 31/100",
+  "chequeDate": "2026-11-02"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    88.3,
+    70.7
+   ],
+   [
+    391.8,
+    70.8
+   ],
+   [
+    391.3,
+    100.5
+   ],
+   [
+    87.6,
+    100.5
+   ]
+  ],
+  "chequeNumber": [
+   [
+    870.0,
+    69.3
+   ],
+   [
+    938.4,
+    69.3
+   ],
+   [
+    938.3,
+    92.4
+   ],
+   [
+    869.9,
+    92.4
+   ]
+  ],
+  "chequeDate": [
+   [
+    202.9,
+    176.3
+   ],
+   [
+    321.3,
+    176.2
+   ],
+   [
+    320.9,
+    200.6
+   ],
+   [
+    202.4,
+    200.8
+   ]
+  ],
+  "payeeName": [
+   [
+    201.8,
+    229.8
+   ],
+   [
+    375.0,
+    229.4
+   ],
+   [
+    374.7,
+    251.1
+   ],
+   [
+    201.4,
+    251.6
+   ]
+  ],
+  "amountNumeric": [
+   [
+    228.6,
+    286.0
+   ],
+   [
+    323.0,
+    285.7
+   ],
+   [
+    322.6,
+    306.6
+   ],
+   [
+    228.2,
+    306.9
+   ]
+  ],
+  "amountWords": [
+   [
+    198.7,
+    338.0
+   ],
+   [
+    521.9,
+    336.8
+   ],
+   [
+    521.6,
+    360.4
+   ],
+   [
+    198.3,
+    361.7
+   ]
+  ],
+  "routingNumber": [
+   [
+    115.1,
+    483.2
+   ],
+   [
+    277.2,
+    482.1
+   ],
+   [
+    276.8,
+    504.2
+   ],
+   [
+    114.6,
+    505.2
+   ]
+  ],
+  "accountNumber": [
+   [
+    338.6,
+    481.8
+   ],
+   [
+    553.3,
+    480.4
+   ],
+   [
+    553.1,
+    502.3
+   ],
+   [
+    338.3,
+    503.8
+   ]
+  ]
+ }
+}

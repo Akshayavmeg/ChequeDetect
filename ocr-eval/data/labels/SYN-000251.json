@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000251",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000251.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 250,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 1.09,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 38,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "42860",
+  "accountNumber": "073936089234",
+  "routingNumber": "997953723",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Hannah Haddad",
+  "amountNumeric": "63.56",
+  "amountWords": "Sixty-three and 56/100",
+  "chequeDate": "2026-11-11"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "hard",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    276.9,
+    62.0
+   ],
+   [
+    602.9,
+    55.2
+   ],
+   [
+    603.9,
+    77.3
+   ],
+   [
+    277.8,
+    83.9
+   ]
+  ],
+  "chequeNumber": [
+   [
+    84.7,
+    72.2
+   ],
+   [
+    128.6,
+    71.3
+   ],
+   [
+    129.2,
+    85.6
+   ],
+   [
+    85.3,
+    86.5
+   ]
+  ],
+  "chequeDate": [
+   [
+    651.9,
+    112.2
+   ],
+   [
+    813.6,
+    109.0
+   ],
+   [
+    814.4,
+    128.4
+   ],
+   [
+    652.7,
+    131.5
+   ]
+  ],
+  "payeeName": [
+   [
+    138.1,
+    176.1
+   ],
+   [
+    316.2,
+    172.9
+   ],
+   [
+    317.3,
+    199.6
+   ],
+   [
+    139.2,
+    202.7
+   ]
+  ],
+  "amountNumeric": [
+   [
+    107.0,
+    246.9
+   ],
+   [
+    174.7,
+    245.7
+   ],
+   [
+    175.4,
+    262.1
+   ],
+   [
+    107.7,
+    263.2
+   ]
+  ],
+  "amountWords": [
+   [
+    293.7,
+    239.7
+   ],
+   [
+    499.4,
+    236.2
+   ],
+   [
+    500.4,
+    258.9
+   ],
+   [
+    294.7,
+    262.2
+   ]
+  ],
+  "routingNumber": [
+   [
+    90.4,
+    379.1
+   ],
+   [
+    214.7,
+    377.5
+   ],
+   [
+    215.4,
+    393.8
+   ],
+   [
+    91.2,
+    395.4
+   ]
+  ],
+  "accountNumber": [
+   [
+    261.7,
+    376.8
+   ],
+   [
+    430.8,
+    374.6
+   ],
+   [
+    431.5,
+    391.0
+   ],
+   [
+    262.4,
+    393.2
+   ]
+  ]
+ }
+}

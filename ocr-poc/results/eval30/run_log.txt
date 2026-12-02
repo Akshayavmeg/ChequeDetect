@@ -1,0 +1,100 @@
+[32mCreating model: ('PP-OCRv5_mobile_det', '/base/PP-OCRv5_mobile_det', None)[0m
+/usr/local/lib/python3.11/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+WARNING: OMP_NUM_THREADS set to 2, not 1. The computation speed will not be optimized if you use data parallel. It will fail if this PaddlePaddle binary is compiled with OpenBlas since OpenBlas does not support multi-threads.
+PLEASE USE OMP_NUM_THREADS WISELY.
+[32mCreating model: ('PP-OCRv5_mobile_rec', '/base/PP-OCRv5_mobile_rec', None)[0m
+prod 5/30
+prod 10/30
+prod 15/30
+prod 20/30
+prod 25/30
+prod 30/30
+DONE {"system": "prod", "rec_model": "PP-OCRv5_mobile_rec", "images": 30, "failures": {}, "load_s": 4.4, "latency_s": {"mean": 16.17, "median": 14.34, "p95": 29.85, "max": 33.84}, "peak_rss_mb": 1565, "images_hash_ok_after": true}
+prod exit=0
+[32mCreating model: ('PP-OCRv5_mobile_det', '/base/PP-OCRv5_mobile_det', None)[0m
+/usr/local/lib/python3.11/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+WARNING: OMP_NUM_THREADS set to 2, not 1. The computation speed will not be optimized if you use data parallel. It will fail if this PaddlePaddle binary is compiled with OpenBlas since OpenBlas does not support multi-threads.
+PLEASE USE OMP_NUM_THREADS WISELY.
+[32mCreating model: ('en_PP-OCRv5_mobile_rec', '/models/en_PP-OCRv5_mobile_rec', None)[0m
+en_mobile 5/30
+en_mobile 10/30
+en_mobile 15/30
+en_mobile 20/30
+en_mobile 25/30
+en_mobile 30/30
+DONE {"system": "en_mobile", "rec_model": "en_PP-OCRv5_mobile_rec", "images": 30, "failures": {}, "load_s": 3.0, "latency_s": {"mean": 13.95, "median": 12.0, "p95": 23.86, "max": 28.8}, "peak_rss_mb": 1392, "images_hash_ok_after": true}
+en_mobile exit=0
+[32mCreating model: ('PP-OCRv5_mobile_det', '/base/PP-OCRv5_mobile_det', None)[0m
+/usr/local/lib/python3.11/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+WARNING: OMP_NUM_THREADS set to 2, not 1. The computation speed will not be optimized if you use data parallel. It will fail if this PaddlePaddle binary is compiled with OpenBlas since OpenBlas does not support multi-threads.
+PLEASE USE OMP_NUM_THREADS WISELY.
+[32mCreating model: ('PP-OCRv5_server_rec', '/models/PP-OCRv5_server_rec', None)[0m
+server 5/30
+server 10/30
+server 15/30
+server 20/30
+server 25/30
+server 30/30
+DONE {"system": "server", "rec_model": "PP-OCRv5_server_rec", "images": 30, "failures": {}, "load_s": 4.2, "latency_s": {"mean": 30.95, "median": 28.06, "p95": 46.86, "max": 71.66}, "peak_rss_mb": 1646, "images_hash_ok_after": true}
+server exit=0
+Config of the encoder: <class 'transformers.models.vit.modeling_vit.ViTModel'> is overwritten by shared encoder config: ViTConfig {
+  "attention_probs_dropout_prob": 0.0,
+  "encoder_stride": 16,
+  "hidden_act": "gelu",
+  "hidden_dropout_prob": 0.0,
+  "hidden_size": 768,
+  "image_size": 384,
+  "initializer_range": 0.02,
+  "intermediate_size": 3072,
+  "layer_norm_eps": 1e-12,
+  "model_type": "vit",
+  "num_attention_heads": 12,
+  "num_channels": 3,
+  "num_hidden_layers": 12,
+  "patch_size": 16,
+  "qkv_bias": false,
+  "transformers_version": "4.46.3"
+}
+
+Config of the decoder: <class 'transformers.models.trocr.modeling_trocr.TrOCRForCausalLM'> is overwritten by shared decoder config: TrOCRConfig {
+  "activation_dropout": 0.0,
+  "activation_function": "gelu",
+  "add_cross_attention": true,
+  "attention_dropout": 0.0,
+  "bos_token_id": 0,
+  "classifier_dropout": 0.0,
+  "cross_attention_hidden_size": 768,
+  "d_model": 1024,
+  "decoder_attention_heads": 16,
+  "decoder_ffn_dim": 4096,
+  "decoder_layerdrop": 0.0,
+  "decoder_layers": 12,
+  "decoder_start_token_id": 2,
+  "dropout": 0.1,
+  "eos_token_id": 2,
+  "init_std": 0.02,
+  "is_decoder": true,
+  "layernorm_embedding": true,
+  "max_position_embeddings": 512,
+  "model_type": "trocr",
+  "pad_token_id": 1,
+  "scale_embedding": false,
+  "transformers_version": "4.46.3",
+  "use_cache": false,
+  "use_learned_position_embeddings": true,
+  "vocab_size": 50265
+}
+
+Some weights of VisionEncoderDecoderModel were not initialized from the model checkpoint at /models/trocr-base-handwritten and are newly initialized: ['encoder.pooler.dense.bias', 'encoder.pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+trocr 5/30 crops=141
+trocr 10/30 crops=302
+trocr 15/30 crops=426
+trocr 20/30 crops=561
+trocr 25/30 crops=679
+trocr 30/30 crops=805
+DONE {"system": "trocr", "model": "microsoft/trocr-base-handwritten", "crops": 805, "failures": {}, "load_s": 112.4, "crop_latency_s": {"mean": 5.53, "p95": 13.15, "max": 50.21}, "peak_rss_mb": 2850}
+trocr exit=0

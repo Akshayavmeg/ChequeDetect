@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000283",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000283.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 282,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 3.87,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 54,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "61181",
+  "accountNumber": "1743514999",
+  "routingNumber": "997633849",
+  "bankName": "Ironwood Savings and Loan",
+  "payeeName": "Oakwood Property Management",
+  "amountNumeric": "34.51",
+  "amountWords": null,
+  "chequeDate": "2026-03-17"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "missing",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    790.4,
+    46.2
+   ],
+   [
+    828.1,
+    44.8
+   ],
+   [
+    827.4,
+    61.6
+   ],
+   [
+    789.7,
+    63.1
+   ]
+  ],
+  "chequeDate": [
+   [
+    646.4,
+    100.4
+   ],
+   [
+    731.4,
+    97.0
+   ],
+   [
+    730.5,
+    120.2
+   ],
+   [
+    645.5,
+    123.7
+   ]
+  ],
+  "payeeName": [
+   [
+    212.8,
+    165.8
+   ],
+   [
+    547.9,
+    151.7
+   ],
+   [
+    546.5,
+    194.9
+   ],
+   [
+    211.9,
+    209.6
+   ]
+  ],
+  "amountNumeric": [
+   [
+    725.1,
+    152.7
+   ],
+   [
+    766.3,
+    151.0
+   ],
+   [
+    765.4,
+    171.3
+   ],
+   [
+    724.3,
+    173.0
+   ]
+  ],
+  "bankName": [
+   [
+    58.2,
+    344.7
+   ],
+   [
+    265.5,
+    334.4
+   ],
+   [
+    265.0,
+    355.6
+   ],
+   [
+    57.9,
+    366.2
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.3,
+    397.4
+   ],
+   [
+    214.3,
+    390.7
+   ],
+   [
+    214.0,
+    407.7
+   ],
+   [
+    86.0,
+    414.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    262.8,
+    388.2
+   ],
+   [
+    402.9,
+    380.9
+   ],
+   [
+    402.4,
+    397.7
+   ],
+   [
+    262.4,
+    405.1
+   ]
+  ]
+ }
+}

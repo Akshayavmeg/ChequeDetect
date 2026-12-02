@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000247",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000247.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 246,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 3.92,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 40,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "052525",
+  "accountNumber": "9071910620",
+  "routingNumber": "998522852",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Harbor City Electric",
+  "amountNumeric": null,
+  "amountWords": "Two thousand seven hundred eighty-four and 62/100",
+  "chequeDate": "2026-11-10"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "hard",
+  "amountNumeric": "missing",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    791.8,
+    45.5
+   ],
+   [
+    848.4,
+    42.2
+   ],
+   [
+    847.0,
+    59.6
+   ],
+   [
+    790.5,
+    62.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    643.2,
+    100.7
+   ],
+   [
+    744.3,
+    94.9
+   ],
+   [
+    742.8,
+    114.9
+   ],
+   [
+    642.0,
+    120.6
+   ]
+  ],
+  "payeeName": [
+   [
+    210.7,
+    172.3
+   ],
+   [
+    412.2,
+    161.1
+   ],
+   [
+    411.1,
+    189.7
+   ],
+   [
+    210.2,
+    200.8
+   ]
+  ],
+  "amountWords": [
+   [
+    73.9,
+    237.8
+   ],
+   [
+    491.7,
+    215.1
+   ],
+   [
+    490.5,
+    240.1
+   ],
+   [
+    73.9,
+    262.4
+   ]
+  ],
+  "bankName": [
+   [
+    64.2,
+    346.5
+   ],
+   [
+    250.2,
+    337.0
+   ],
+   [
+    249.7,
+    357.1
+   ],
+   [
+    64.2,
+    366.5
+   ]
+  ],
+  "routingNumber": [
+   [
+    91.0,
+    395.6
+   ],
+   [
+    211.1,
+    389.7
+   ],
+   [
+    210.9,
+    405.6
+   ],
+   [
+    91.0,
+    411.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    256.6,
+    387.5
+   ],
+   [
+    392.9,
+    380.7
+   ],
+   [
+    392.3,
+    396.7
+   ],
+   [
+    256.2,
+    403.4
+   ]
+  ]
+ }
+}

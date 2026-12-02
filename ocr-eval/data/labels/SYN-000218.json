@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000218",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000218.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 217,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -2.65,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 46,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "0700",
+  "accountNumber": "38395236183",
+  "routingNumber": "996109345",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Marcus Ferrari",
+  "amountNumeric": "116.71",
+  "amountWords": "One hundred sixteen and 71/100",
+  "chequeDate": "2026-07-14"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "hard"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    301.8,
+    44.2
+   ],
+   [
+    648.8,
+    64.4
+   ],
+   [
+    645.8,
+    93.9
+   ],
+   [
+    299.7,
+    74.7
+   ]
+  ],
+  "chequeNumber": [
+   [
+    99.6,
+    39.2
+   ],
+   [
+    136.6,
+    41.3
+   ],
+   [
+    135.8,
+    56.8
+   ],
+   [
+    98.8,
+    54.7
+   ]
+  ],
+  "chequeDate": [
+   [
+    679.3,
+    123.0
+   ],
+   [
+    788.2,
+    128.8
+   ],
+   [
+    785.5,
+    152.0
+   ],
+   [
+    676.8,
+    146.5
+   ]
+  ],
+  "payeeName": [
+   [
+    145.7,
+    159.4
+   ],
+   [
+    314.1,
+    167.4
+   ],
+   [
+    312.4,
+    190.7
+   ],
+   [
+    144.4,
+    183.1
+   ]
+  ],
+  "amountNumeric": [
+   [
+    108.6,
+    228.8
+   ],
+   [
+    169.0,
+    231.3
+   ],
+   [
+    168.1,
+    246.9
+   ],
+   [
+    107.8,
+    244.4
+   ]
+  ],
+  "amountWords": [
+   [
+    307.4,
+    231.4
+   ],
+   [
+    562.0,
+    242.0
+   ],
+   [
+    560.2,
+    260.4
+   ],
+   [
+    306.0,
+    250.3
+   ]
+  ],
+  "routingNumber": [
+   [
+    74.8,
+    362.2
+   ],
+   [
+    207.9,
+    366.1
+   ],
+   [
+    206.9,
+    382.6
+   ],
+   [
+    74.0,
+    378.8
+   ]
+  ],
+  "accountNumber": [
+   [
+    257.0,
+    367.6
+   ],
+   [
+    414.5,
+    372.2
+   ],
+   [
+    413.2,
+    388.4
+   ],
+   [
+    255.9,
+    383.9
+   ]
+  ]
+ }
+}

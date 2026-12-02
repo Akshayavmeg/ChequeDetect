@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000255",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000255.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 254,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 4.5,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 38,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "15236",
+  "accountNumber": "80475411960",
+  "routingNumber": "990355946",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Casey Nguyen",
+  "amountNumeric": null,
+  "amountWords": "One thousand six hundred ninety-six and 50/100",
+  "chequeDate": "2026-10-18"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "missing",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    68.3,
+    103.7
+   ],
+   [
+    279.1,
+    82.4
+   ],
+   [
+    279.9,
+    106.1
+   ],
+   [
+    69.5,
+    127.0
+   ]
+  ],
+  "chequeNumber": [
+   [
+    677.4,
+    40.7
+   ],
+   [
+    730.0,
+    35.4
+   ],
+   [
+    730.0,
+    54.1
+   ],
+   [
+    677.4,
+    59.4
+   ]
+  ],
+  "chequeDate": [
+   [
+    159.3,
+    175.3
+   ],
+   [
+    248.5,
+    166.7
+   ],
+   [
+    249.2,
+    185.2
+   ],
+   [
+    160.2,
+    193.7
+   ]
+  ],
+  "payeeName": [
+   [
+    160.5,
+    216.8
+   ],
+   [
+    279.2,
+    205.7
+   ],
+   [
+    279.8,
+    225.5
+   ],
+   [
+    161.4,
+    236.5
+   ]
+  ],
+  "amountWords": [
+   [
+    164.0,
+    295.7
+   ],
+   [
+    527.6,
+    263.3
+   ],
+   [
+    527.8,
+    281.8
+   ],
+   [
+    164.8,
+    313.7
+   ]
+  ],
+  "routingNumber": [
+   [
+    110.2,
+    405.2
+   ],
+   [
+    227.5,
+    395.5
+   ],
+   [
+    228.2,
+    411.4
+   ],
+   [
+    110.9,
+    420.9
+   ]
+  ],
+  "accountNumber": [
+   [
+    272.8,
+    391.8
+   ],
+   [
+    420.3,
+    379.6
+   ],
+   [
+    420.6,
+    395.6
+   ],
+   [
+    273.4,
+    407.7
+   ]
+  ]
+ }
+}

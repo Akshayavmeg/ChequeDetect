@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000014",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000014.png",
+ "tier": "clean",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 13,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.15,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "46169",
+  "accountNumber": "468541780653",
+  "routingNumber": "994243465",
+  "bankName": "Cedar Valley Savings",
+  "payeeName": "Casey Santos",
+  "amountNumeric": "16.72",
+  "amountWords": "Sixteen and 72/100",
+  "chequeDate": "2026-11-30"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    412.6,
+    33.5
+   ],
+   [
+    790.6,
+    34.5
+   ],
+   [
+    790.5,
+    76.5
+   ],
+   [
+    412.5,
+    75.5
+   ]
+  ],
+  "chequeNumber": [
+   [
+    97.6,
+    41.7
+   ],
+   [
+    155.6,
+    41.9
+   ],
+   [
+    155.5,
+    62.9
+   ],
+   [
+    97.5,
+    62.7
+   ]
+  ],
+  "chequeDate": [
+   [
+    895.4,
+    108.8
+   ],
+   [
+    1099.4,
+    109.3
+   ],
+   [
+    1099.4,
+    137.3
+   ],
+   [
+    895.4,
+    136.8
+   ]
+  ],
+  "payeeName": [
+   [
+    167.2,
+    194.9
+   ],
+   [
+    355.2,
+    195.4
+   ],
+   [
+    355.1,
+    228.4
+   ],
+   [
+    167.1,
+    227.9
+   ]
+  ],
+  "amountNumeric": [
+   [
+    118.9,
+    298.8
+   ],
+   [
+    214.9,
+    299.0
+   ],
+   [
+    214.9,
+    323.0
+   ],
+   [
+    118.9,
+    322.8
+   ]
+  ],
+  "amountWords": [
+   [
+    386.0,
+    289.4
+   ],
+   [
+    591.0,
+    290.0
+   ],
+   [
+    590.9,
+    317.0
+   ],
+   [
+    385.9,
+    316.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.4,
+    492.7
+   ],
+   [
+    264.4,
+    493.1
+   ],
+   [
+    264.4,
+    517.1
+   ],
+   [
+    85.4,
+    516.7
+   ]
+  ],
+  "accountNumber": [
+   [
+    330.4,
+    493.3
+   ],
+   [
+    570.4,
+    493.9
+   ],
+   [
+    570.4,
+    517.9
+   ],
+   [
+    330.4,
+    517.3
+   ]
+  ]
+ }
+}

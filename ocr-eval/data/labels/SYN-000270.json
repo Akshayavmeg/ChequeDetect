@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000270",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000270.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 269,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 2.92,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 38,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "75878",
+  "accountNumber": "9411518363",
+  "routingNumber": "995010590",
+  "bankName": "Cedar Valley Savings",
+  "payeeName": "Oakwood Property Management",
+  "amountNumeric": "1209.30",
+  "amountWords": "One thousand two hundred nine and 30/100",
+  "chequeDate": "2026-03-22"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    39.9,
+    81.5
+   ],
+   [
+    205.3,
+    73.3
+   ],
+   [
+    208.1,
+    97.0
+   ],
+   [
+    43.1,
+    104.9
+   ]
+  ],
+  "chequeNumber": [
+   [
+    642.9,
+    50.0
+   ],
+   [
+    692.9,
+    47.5
+   ],
+   [
+    693.9,
+    66.5
+   ],
+   [
+    644.1,
+    68.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    134.7,
+    157.9
+   ],
+   [
+    222.6,
+    154.1
+   ],
+   [
+    224.7,
+    172.7
+   ],
+   [
+    137.0,
+    176.3
+   ]
+  ],
+  "payeeName": [
+   [
+    139.7,
+    198.0
+   ],
+   [
+    415.1,
+    187.1
+   ],
+   [
+    417.0,
+    208.5
+   ],
+   [
+    142.3,
+    218.9
+   ]
+  ],
+  "amountNumeric": [
+   [
+    165.7,
+    238.9
+   ],
+   [
+    250.5,
+    235.9
+   ],
+   [
+    252.2,
+    251.4
+   ],
+   [
+    167.6,
+    254.3
+   ]
+  ],
+  "amountWords": [
+   [
+    149.6,
+    277.6
+   ],
+   [
+    476.9,
+    266.9
+   ],
+   [
+    478.4,
+    284.6
+   ],
+   [
+    151.8,
+    294.8
+   ]
+  ],
+  "routingNumber": [
+   [
+    105.8,
+    382.4
+   ],
+   [
+    220.3,
+    379.6
+   ],
+   [
+    222.2,
+    395.2
+   ],
+   [
+    107.8,
+    397.8
+   ]
+  ],
+  "accountNumber": [
+   [
+    263.8,
+    378.6
+   ],
+   [
+    394.7,
+    375.4
+   ],
+   [
+    396.2,
+    391.2
+   ],
+   [
+    265.5,
+    394.2
+   ]
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000159",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000159.jpg",
+ "tier": "moderate",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 158,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 1.06,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 71,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "0616",
+  "accountNumber": "2903922957",
+  "routingNumber": "999297513",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Avery Kowalski",
+  "amountNumeric": "13858.37",
+  "amountWords": "Thirteen thousand eight hundred fifty-eight and 37/100",
+  "chequeDate": "2026-05-06"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    79.2,
+    80.0
+   ],
+   [
+    361.1,
+    74.4
+   ],
+   [
+    361.7,
+    105.4
+   ],
+   [
+    79.8,
+    111.1
+   ]
+  ],
+  "chequeNumber": [
+   [
+    873.4,
+    62.5
+   ],
+   [
+    925.3,
+    61.5
+   ],
+   [
+    925.7,
+    85.1
+   ],
+   [
+    873.7,
+    86.1
+   ]
+  ],
+  "chequeDate": [
+   [
+    198.3,
+    184.4
+   ],
+   [
+    318.7,
+    181.9
+   ],
+   [
+    319.2,
+    206.5
+   ],
+   [
+    198.8,
+    209.0
+   ]
+  ],
+  "payeeName": [
+   [
+    198.4,
+    238.2
+   ],
+   [
+    366.7,
+    234.7
+   ],
+   [
+    367.2,
+    262.9
+   ],
+   [
+    199.0,
+    266.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    229.4,
+    294.0
+   ],
+   [
+    363.2,
+    291.2
+   ],
+   [
+    363.5,
+    312.1
+   ],
+   [
+    229.8,
+    315.0
+   ]
+  ],
+  "amountWords": [
+   [
+    201.4,
+    346.5
+   ],
+   [
+    749.3,
+    334.5
+   ],
+   [
+    749.7,
+    358.9
+   ],
+   [
+    201.8,
+    371.1
+   ]
+  ],
+  "routingNumber": [
+   [
+    123.5,
+    492.1
+   ],
+   [
+    284.5,
+    488.3
+   ],
+   [
+    284.9,
+    510.1
+   ],
+   [
+    123.9,
+    513.9
+   ]
+  ],
+  "accountNumber": [
+   [
+    344.1,
+    487.0
+   ],
+   [
+    525.2,
+    482.7
+   ],
+   [
+    525.6,
+    504.5
+   ],
+   [
+    344.5,
+    508.7
+   ]
+  ]
+ }
+}

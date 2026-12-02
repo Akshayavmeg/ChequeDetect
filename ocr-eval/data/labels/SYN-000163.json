@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000163",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000163.jpg",
+ "tier": "moderate",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 162,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 1.13,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 72,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "27043",
+  "accountNumber": "34049263803",
+  "routingNumber": "999815348",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Hannah Hughes",
+  "amountNumeric": "302.83",
+  "amountWords": null,
+  "chequeDate": "2026-11-07"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "missing",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    994.2,
+    64.2
+   ],
+   [
+    1050.0,
+    63.3
+   ],
+   [
+    1050.9,
+    85.0
+   ],
+   [
+    995.0,
+    85.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    813.7,
+    129.7
+   ],
+   [
+    913.2,
+    128.0
+   ],
+   [
+    914.3,
+    156.2
+   ],
+   [
+    814.7,
+    157.9
+   ]
+  ],
+  "payeeName": [
+   [
+    271.0,
+    204.6
+   ],
+   [
+    480.2,
+    201.0
+   ],
+   [
+    481.8,
+    248.5
+   ],
+   [
+    272.5,
+    252.2
+   ]
+  ],
+  "amountNumeric": [
+   [
+    921.5,
+    201.5
+   ],
+   [
+    991.6,
+    200.3
+   ],
+   [
+    992.6,
+    224.8
+   ],
+   [
+    922.4,
+    226.0
+   ]
+  ],
+  "bankName": [
+   [
+    87.9,
+    423.7
+   ],
+   [
+    357.9,
+    418.5
+   ],
+   [
+    358.7,
+    445.1
+   ],
+   [
+    88.6,
+    450.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    126.1,
+    493.0
+   ],
+   [
+    287.9,
+    489.8
+   ],
+   [
+    288.6,
+    511.9
+   ],
+   [
+    126.7,
+    515.2
+   ]
+  ],
+  "accountNumber": [
+   [
+    348.4,
+    488.6
+   ],
+   [
+    545.5,
+    484.6
+   ],
+   [
+    546.2,
+    506.7
+   ],
+   [
+    349.1,
+    510.7
+   ]
+  ]
+ }
+}

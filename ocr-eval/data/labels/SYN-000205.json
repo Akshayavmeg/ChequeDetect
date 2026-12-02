@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000205",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000205.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 204,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -3.51,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 36,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "1087",
+  "accountNumber": "403377824186",
+  "routingNumber": "999139956",
+  "bankName": "Summit Ridge Bank",
+  "payeeName": "Riverside Dental Group",
+  "amountNumeric": "124.08",
+  "amountWords": null,
+  "chequeDate": "2026-02-24"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "missing",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    776.7,
+    74.5
+   ],
+   [
+    807.9,
+    76.8
+   ],
+   [
+    809.1,
+    92.3
+   ],
+   [
+    777.8,
+    90.0
+   ]
+  ],
+  "chequeDate": [
+   [
+    643.4,
+    109.7
+   ],
+   [
+    736.9,
+    116.3
+   ],
+   [
+    738.3,
+    136.8
+   ],
+   [
+    644.4,
+    130.3
+   ]
+  ],
+  "payeeName": [
+   [
+    215.8,
+    123.5
+   ],
+   [
+    468.5,
+    140.4
+   ],
+   [
+    469.3,
+    175.3
+   ],
+   [
+    215.3,
+    159.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    725.6,
+    167.7
+   ],
+   [
+    770.3,
+    170.7
+   ],
+   [
+    771.6,
+    190.0
+   ],
+   [
+    726.8,
+    187.1
+   ]
+  ],
+  "bankName": [
+   [
+    52.9,
+    288.1
+   ],
+   [
+    215.0,
+    296.5
+   ],
+   [
+    214.8,
+    318.5
+   ],
+   [
+    52.1,
+    310.3
+   ]
+  ],
+  "routingNumber": [
+   [
+    82.7,
+    346.2
+   ],
+   [
+    218.9,
+    352.7
+   ],
+   [
+    218.7,
+    370.5
+   ],
+   [
+    82.1,
+    364.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    268.6,
+    355.0
+   ],
+   [
+    445.7,
+    363.4
+   ],
+   [
+    446.1,
+    380.9
+   ],
+   [
+    268.5,
+    372.8
+   ]
+  ]
+ }
+}

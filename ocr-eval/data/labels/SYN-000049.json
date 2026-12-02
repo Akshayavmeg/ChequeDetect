@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000049",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000049.png",
+ "tier": "clean",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 48,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.13,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "41942",
+  "accountNumber": "8826468229",
+  "routingNumber": "991602397",
+  "bankName": "Ironwood Savings and Loan",
+  "payeeName": "Oakwood Property Management",
+  "amountNumeric": "9047.16",
+  "amountWords": "Nine thousand forty-seven and 16/100",
+  "chequeDate": "2026-11-01"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1070.5,
+    41.0
+   ],
+   [
+    1133.5,
+    40.8
+   ],
+   [
+    1133.5,
+    64.8
+   ],
+   [
+    1070.5,
+    65.0
+   ]
+  ],
+  "chequeDate": [
+   [
+    865.6,
+    107.4
+   ],
+   [
+    996.6,
+    107.1
+   ],
+   [
+    996.7,
+    135.1
+   ],
+   [
+    865.7,
+    135.4
+   ]
+  ],
+  "payeeName": [
+   [
+    256.8,
+    174.8
+   ],
+   [
+    802.8,
+    173.5
+   ],
+   [
+    802.9,
+    226.5
+   ],
+   [
+    256.9,
+    227.8
+   ]
+  ],
+  "amountNumeric": [
+   [
+    982.8,
+    187.2
+   ],
+   [
+    1072.8,
+    187.0
+   ],
+   [
+    1072.9,
+    210.0
+   ],
+   [
+    982.9,
+    210.2
+   ]
+  ],
+  "amountWords": [
+   [
+    57.0,
+    260.2
+   ],
+   [
+    580.0,
+    259.0
+   ],
+   [
+    580.1,
+    304.0
+   ],
+   [
+    57.1,
+    305.2
+   ]
+  ],
+  "bankName": [
+   [
+    46.3,
+    419.2
+   ],
+   [
+    334.3,
+    418.6
+   ],
+   [
+    334.4,
+    448.6
+   ],
+   [
+    46.4,
+    449.2
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.5,
+    495.1
+   ],
+   [
+    265.5,
+    494.7
+   ],
+   [
+    265.5,
+    518.7
+   ],
+   [
+    86.5,
+    519.1
+   ]
+  ],
+  "accountNumber": [
+   [
+    333.5,
+    494.6
+   ],
+   [
+    531.5,
+    494.2
+   ],
+   [
+    531.5,
+    518.2
+   ],
+   [
+    333.5,
+    518.6
+   ]
+  ]
+ }
+}

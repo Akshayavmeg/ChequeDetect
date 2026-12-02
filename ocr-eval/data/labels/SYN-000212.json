@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000212",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000212.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 211,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -2.11,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 36,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "090239",
+  "accountNumber": "163937607444",
+  "routingNumber": "998877879",
+  "bankName": "Ironwood Savings and Loan",
+  "payeeName": "Sam Kowalski",
+  "amountNumeric": "254.02",
+  "amountWords": null,
+  "chequeDate": "2026-10-11"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "missing",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    286.8,
+    43.5
+   ],
+   [
+    619.3,
+    56.4
+   ],
+   [
+    617.6,
+    85.5
+   ],
+   [
+    284.4,
+    72.6
+   ]
+  ],
+  "chequeNumber": [
+   [
+    123.0,
+    43.4
+   ],
+   [
+    171.5,
+    45.3
+   ],
+   [
+    170.2,
+    59.8
+   ],
+   [
+    121.6,
+    57.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    642.9,
+    115.7
+   ],
+   [
+    766.7,
+    120.5
+   ],
+   [
+    765.5,
+    145.0
+   ],
+   [
+    641.5,
+    140.2
+   ]
+  ],
+  "payeeName": [
+   [
+    156.6,
+    157.9
+   ],
+   [
+    286.8,
+    163.0
+   ],
+   [
+    284.6,
+    189.7
+   ],
+   [
+    154.1,
+    184.7
+   ]
+  ],
+  "amountNumeric": [
+   [
+    118.4,
+    225.1
+   ],
+   [
+    173.5,
+    227.3
+   ],
+   [
+    171.7,
+    247.1
+   ],
+   [
+    116.5,
+    245.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    84.7,
+    361.8
+   ],
+   [
+    204.1,
+    366.4
+   ],
+   [
+    202.6,
+    383.8
+   ],
+   [
+    83.0,
+    379.1
+   ]
+  ],
+  "accountNumber": [
+   [
+    249.7,
+    368.2
+   ],
+   [
+    410.1,
+    374.4
+   ],
+   [
+    408.8,
+    391.8
+   ],
+   [
+    248.3,
+    385.6
+   ]
+  ]
+ }
+}

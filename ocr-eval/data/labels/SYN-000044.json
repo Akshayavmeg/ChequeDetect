@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000044",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000044.png",
+ "tier": "clean",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 43,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.11,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "65065",
+  "accountNumber": "80855650336",
+  "routingNumber": "997161845",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Parker Brooks",
+  "amountNumeric": "5468.73",
+  "amountWords": "Five thousand four hundred sixty-eight and 73/100",
+  "chequeDate": "2026-08-03"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    343.5,
+    33.5
+   ],
+   [
+    861.5,
+    34.5
+   ],
+   [
+    861.4,
+    76.5
+   ],
+   [
+    343.4,
+    75.5
+   ]
+  ],
+  "chequeNumber": [
+   [
+    98.5,
+    42.0
+   ],
+   [
+    159.5,
+    42.1
+   ],
+   [
+    159.4,
+    63.1
+   ],
+   [
+    98.4,
+    63.0
+   ]
+  ],
+  "chequeDate": [
+   [
+    894.3,
+    121.6
+   ],
+   [
+    1063.3,
+    121.9
+   ],
+   [
+    1063.2,
+    148.9
+   ],
+   [
+    894.2,
+    148.6
+   ]
+  ],
+  "payeeName": [
+   [
+    166.1,
+    204.2
+   ],
+   [
+    386.1,
+    204.6
+   ],
+   [
+    386.1,
+    240.6
+   ],
+   [
+    166.1,
+    240.2
+   ]
+  ],
+  "amountNumeric": [
+   [
+    119.0,
+    299.1
+   ],
+   [
+    255.0,
+    299.3
+   ],
+   [
+    254.9,
+    323.3
+   ],
+   [
+    118.9,
+    323.1
+   ]
+  ],
+  "amountWords": [
+   [
+    385.0,
+    296.6
+   ],
+   [
+    963.0,
+    297.7
+   ],
+   [
+    962.9,
+    341.7
+   ],
+   [
+    384.9,
+    340.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.6,
+    493.0
+   ],
+   [
+    264.6,
+    493.4
+   ],
+   [
+    264.5,
+    517.4
+   ],
+   [
+    85.5,
+    517.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    332.6,
+    493.5
+   ],
+   [
+    550.6,
+    493.9
+   ],
+   [
+    550.5,
+    517.9
+   ],
+   [
+    332.5,
+    517.5
+   ]
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+/usr/local/lib/python3.11/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+WARNING: OMP_NUM_THREADS set to 2, not 1. The computation speed will not be optimized if you use data parallel. It will fail if this PaddlePaddle binary is compiled with OpenBlas since OpenBlas does not support multi-threads.
+PLEASE USE OMP_NUM_THREADS WISELY.
+DONE {"protocol": "M3.8-1", "run": "B_v6_medium", "failures": {}, "load_s": 8.9, "latency_s": {"n": 82, "mean": 8.155, "median": 6.888, "p95": 18.66, "max": 23.761}, "peak_rss_mb": 770}
+B v6_medium exit=0

@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000273",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000273.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 272,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -0.65,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 48,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "016613",
+  "accountNumber": "8432343307",
+  "routingNumber": "991784684",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Summit Auto Repair",
+  "amountNumeric": "8188.09",
+  "amountWords": "Eight thousand one hundred eighty-eight and 09/100",
+  "chequeDate": null
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "missing"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    80.5,
+    57.6
+   ],
+   [
+    315.4,
+    57.6
+   ],
+   [
+    314.2,
+    81.1
+   ],
+   [
+    79.7,
+    81.0
+   ]
+  ],
+  "chequeNumber": [
+   [
+    692.5,
+    56.3
+   ],
+   [
+    752.0,
+    56.3
+   ],
+   [
+    750.6,
+    74.9
+   ],
+   [
+    691.2,
+    74.9
+   ]
+  ],
+  "payeeName": [
+   [
+    165.2,
+    183.4
+   ],
+   [
+    339.4,
+    183.7
+   ],
+   [
+    338.3,
+    204.0
+   ],
+   [
+    164.3,
+    203.7
+   ]
+  ],
+  "amountNumeric": [
+   [
+    184.7,
+    225.5
+   ],
+   [
+    272.6,
+    225.6
+   ],
+   [
+    271.8,
+    241.7
+   ],
+   [
+    184.0,
+    241.5
+   ]
+  ],
+  "amountWords": [
+   [
+    162.5,
+    265.1
+   ],
+   [
+    564.1,
+    266.0
+   ],
+   [
+    562.8,
+    284.9
+   ],
+   [
+    161.7,
+    283.9
+   ]
+  ],
+  "routingNumber": [
+   [
+    96.1,
+    374.0
+   ],
+   [
+    217.7,
+    374.4
+   ],
+   [
+    216.9,
+    390.9
+   ],
+   [
+    95.5,
+    390.4
+   ]
+  ],
+  "accountNumber": [
+   [
+    264.0,
+    374.6
+   ],
+   [
+    399.6,
+    375.0
+   ],
+   [
+    398.7,
+    391.5
+   ],
+   [
+    263.2,
+    391.0
+   ]
+  ]
+ }
+}

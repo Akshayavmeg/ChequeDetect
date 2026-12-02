@@ -1,0 +1,13 @@
+{
+ "system": "trocr",
+ "model": "microsoft/trocr-base-handwritten",
+ "crops": 805,
+ "failures": {},
+ "load_s": 112.4,
+ "crop_latency_s": {
+  "mean": 5.53,
+  "p95": 13.15,
+  "max": 50.21
+ },
+ "peak_rss_mb": 2850
+}

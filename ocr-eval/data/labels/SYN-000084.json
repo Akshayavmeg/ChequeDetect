@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000084",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000084.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 83,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.2,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "5790",
+  "accountNumber": "250414103611",
+  "routingNumber": "993199154",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Elena Bennett",
+  "amountNumeric": "11.48",
+  "amountWords": "Eleven and 48/100",
+  "chequeDate": "2026-01-02"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    46.8,
+    39.0
+   ],
+   [
+    373.8,
+    40.2
+   ],
+   [
+    373.7,
+    74.2
+   ],
+   [
+    46.7,
+    73.0
+   ]
+  ],
+  "chequeNumber": [
+   [
+    925.8,
+    40.2
+   ],
+   [
+    982.8,
+    40.4
+   ],
+   [
+    982.7,
+    66.4
+   ],
+   [
+    925.7,
+    66.2
+   ]
+  ],
+  "chequeDate": [
+   [
+    175.4,
+    156.5
+   ],
+   [
+    308.4,
+    157.0
+   ],
+   [
+    308.3,
+    184.0
+   ],
+   [
+    175.3,
+    183.5
+   ]
+  ],
+  "payeeName": [
+   [
+    176.2,
+    215.5
+   ],
+   [
+    352.2,
+    216.1
+   ],
+   [
+    352.1,
+    240.1
+   ],
+   [
+    176.1,
+    239.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    207.0,
+    277.6
+   ],
+   [
+    299.0,
+    277.9
+   ],
+   [
+    298.9,
+    300.9
+   ],
+   [
+    206.9,
+    300.6
+   ]
+  ],
+  "amountWords": [
+   [
+    176.8,
+    334.5
+   ],
+   [
+    377.8,
+    335.2
+   ],
+   [
+    377.7,
+    361.2
+   ],
+   [
+    176.7,
+    360.5
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.2,
+    492.2
+   ],
+   [
+    264.2,
+    492.8
+   ],
+   [
+    264.1,
+    516.8
+   ],
+   [
+    85.1,
+    516.2
+   ]
+  ],
+  "accountNumber": [
+   [
+    330.2,
+    493.0
+   ],
+   [
+    566.2,
+    493.9
+   ],
+   [
+    566.1,
+    517.9
+   ],
+   [
+    330.1,
+    517.0
+   ]
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "protocol": "DUALOCR-2",
+ "run": "RA_S1",
+ "failures": {},
+ "load_s": 4.26,
+ "wall_s": {
+  "n": 246,
+  "mean": 0.2095,
+  "median": 0.1642,
+  "p95": 0.4197,
+  "max": 0.6239
+ },
+ "cpu_s": {
+  "n": 246,
+  "mean": 0.3601,
+  "median": 0.289,
+  "p95": 0.6594,
+  "max": 0.8088
+ },
+ "peak_rss_mb": 481,
+ "cgroup_peak_mb": 267,
+ "items": 246
+}

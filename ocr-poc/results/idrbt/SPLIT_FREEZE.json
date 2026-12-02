@@ -1,0 +1,11 @@
+{
+ "freeze_record_for": "results/idrbt/proposed_split.json",
+ "sha256": "d1d5a49e521e057b782987aa3307908604077db1dbcebfbdc41fe9d3185fb986",
+ "dev_n": 82,
+ "test_n": 30,
+ "seed": 20261128,
+ "membership_changed": false,
+ "original_status_field": "PROPOSED - NOT FROZEN",
+ "frozen_on": "2026-11-29",
+ "note": "The split file is unchanged byte for byte (its hash is referenced by M3.7, eval30 and M3.8). This record formally freezes it; the file is set read-only. Any change to membership requires a new version and your approval."
+}

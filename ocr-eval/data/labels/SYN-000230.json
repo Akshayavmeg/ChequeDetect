@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000230",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000230.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 229,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 1.6,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 38,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "008882",
+  "accountNumber": "7731432344",
+  "routingNumber": "999965670",
+  "bankName": "Cedar Valley Savings",
+  "payeeName": "Summit Auto Repair",
+  "amountNumeric": "3362.76",
+  "amountWords": "Three thousand three hundred sixty-two and 76/100",
+  "chequeDate": "2026-05-07"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    306.9,
+    47.2
+   ],
+   [
+    576.5,
+    41.4
+   ],
+   [
+    579.7,
+    71.3
+   ],
+   [
+    310.5,
+    77.1
+   ]
+  ],
+  "chequeNumber": [
+   [
+    83.5,
+    58.5
+   ],
+   [
+    137.8,
+    57.3
+   ],
+   [
+    139.7,
+    72.2
+   ],
+   [
+    85.5,
+    73.4
+   ]
+  ],
+  "chequeDate": [
+   [
+    658.6,
+    95.2
+   ],
+   [
+    754.5,
+    93.1
+   ],
+   [
+    756.5,
+    112.9
+   ],
+   [
+    660.6,
+    115.0
+   ]
+  ],
+  "payeeName": [
+   [
+    146.3,
+    163.7
+   ],
+   [
+    345.2,
+    159.4
+   ],
+   [
+    348.6,
+    187.6
+   ],
+   [
+    149.9,
+    191.9
+   ]
+  ],
+  "amountNumeric": [
+   [
+    121.9,
+    239.7
+   ],
+   [
+    173.6,
+    238.6
+   ],
+   [
+    175.0,
+    249.8
+   ],
+   [
+    123.3,
+    250.9
+   ]
+  ],
+  "amountWords": [
+   [
+    307.8,
+    227.2
+   ],
+   [
+    699.9,
+    218.6
+   ],
+   [
+    702.1,
+    240.3
+   ],
+   [
+    310.4,
+    248.9
+   ]
+  ],
+  "routingNumber": [
+   [
+    116.0,
+    375.5
+   ],
+   [
+    242.1,
+    372.7
+   ],
+   [
+    244.1,
+    389.3
+   ],
+   [
+    118.2,
+    392.1
+   ]
+  ],
+  "accountNumber": [
+   [
+    289.2,
+    371.6
+   ],
+   [
+    430.0,
+    368.5
+   ],
+   [
+    431.9,
+    385.1
+   ],
+   [
+    291.2,
+    388.3
+   ]
+  ]
+ }
+}

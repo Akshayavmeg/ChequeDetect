@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000090",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000090.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 89,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.25,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "36745",
+  "accountNumber": "04747708453",
+  "routingNumber": "998588184",
+  "bankName": "Cedar Valley Savings",
+  "payeeName": "Priya Sullivan",
+  "amountNumeric": "2748.96",
+  "amountWords": "Two thousand seven hundred forty-eight and 96/100",
+  "chequeDate": "2026-03-09"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    45.0,
+    43.4
+   ],
+   [
+    295.0,
+    42.3
+   ],
+   [
+    295.1,
+    76.3
+   ],
+   [
+    45.1,
+    77.4
+   ]
+  ],
+  "chequeNumber": [
+   [
+    924.0,
+    37.6
+   ],
+   [
+    995.0,
+    37.3
+   ],
+   [
+    995.1,
+    63.3
+   ],
+   [
+    924.1,
+    63.6
+   ]
+  ],
+  "chequeDate": [
+   [
+    174.5,
+    159.8
+   ],
+   [
+    307.5,
+    159.3
+   ],
+   [
+    307.6,
+    186.3
+   ],
+   [
+    174.6,
+    186.8
+   ]
+  ],
+  "payeeName": [
+   [
+    175.8,
+    218.8
+   ],
+   [
+    340.8,
+    218.1
+   ],
+   [
+    340.9,
+    249.1
+   ],
+   [
+    175.9,
+    249.8
+   ]
+  ],
+  "amountNumeric": [
+   [
+    205.0,
+    281.7
+   ],
+   [
+    335.0,
+    281.2
+   ],
+   [
+    335.1,
+    303.2
+   ],
+   [
+    205.1,
+    303.7
+   ]
+  ],
+  "amountWords": [
+   [
+    175.3,
+    337.8
+   ],
+   [
+    756.3,
+    335.3
+   ],
+   [
+    756.4,
+    362.3
+   ],
+   [
+    175.4,
+    364.8
+   ]
+  ],
+  "routingNumber": [
+   [
+    87.0,
+    496.2
+   ],
+   [
+    266.0,
+    495.5
+   ],
+   [
+    266.1,
+    519.5
+   ],
+   [
+    87.1,
+    520.2
+   ]
+  ],
+  "accountNumber": [
+   [
+    333.0,
+    495.2
+   ],
+   [
+    552.0,
+    494.2
+   ],
+   [
+    552.1,
+    518.2
+   ],
+   [
+    333.1,
+    519.2
+   ]
+  ]
+ }
+}

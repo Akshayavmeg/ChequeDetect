@@ -1,0 +1,200 @@
+{
+ "pilot": "YOLO annotation pilot, schema v1.0",
+ "rule": "exactly 20 of the 82 approved development images; seed and bank quotas fixed before selection; no sealed image touched",
+ "seed": "YOLO-PILOT-1",
+ "per_bank_quota": {
+  "AXIS BANK": 8,
+  "CANARA BANK": 4,
+  "ICICI BANK": 4,
+  "SYNDICATE BANK": 4
+ },
+ "available_per_bank": {
+  "SYNDICATE BANK": 5,
+  "ICICI BANK": 6,
+  "CANARA BANK": 7,
+  "AXIS BANK": 64
+ },
+ "images": [
+  {
+   "file": "Cheque 083655.tif",
+   "bank": "SYNDICATE BANK",
+   "in_dev40_labelled": true,
+   "width": 2372,
+   "height": 1093,
+   "sha256": "552f167a35157f6bd76745ac58f141f1eab80ceba08518c449fe9add9e205322",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 083655.tif"
+  },
+  {
+   "file": "Cheque 083656.tif",
+   "bank": "SYNDICATE BANK",
+   "in_dev40_labelled": true,
+   "width": 2365,
+   "height": 1100,
+   "sha256": "75e3a3a5a13615e657e99226553e057a54e41cf8623b9028bbb5d8d173aaf71c",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 083656.tif"
+  },
+  {
+   "file": "Cheque 083658.tif",
+   "bank": "SYNDICATE BANK",
+   "in_dev40_labelled": true,
+   "width": 2365,
+   "height": 1100,
+   "sha256": "96a118f01701cd05acee0b37a015567dacfcd77b12cdc3007932498ad3698d7f",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 083658.tif"
+  },
+  {
+   "file": "Cheque 083659.tif",
+   "bank": "SYNDICATE BANK",
+   "in_dev40_labelled": true,
+   "width": 2372,
+   "height": 1093,
+   "sha256": "d5a319b38cfe372e2ecfb652ef3fe1673e66984cdd7019c0c99896eef9ad172d",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 083659.tif"
+  },
+  {
+   "file": "Cheque 100828.tif",
+   "bank": "ICICI BANK",
+   "in_dev40_labelled": true,
+   "width": 2387,
+   "height": 1093,
+   "sha256": "14d18af6d8ae68a625ec7f4246a7f15d451b813e6be73b99cd869e40eea6419a",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 100828.tif"
+  },
+  {
+   "file": "Cheque 100829.tif",
+   "bank": "ICICI BANK",
+   "in_dev40_labelled": true,
+   "width": 2387,
+   "height": 1093,
+   "sha256": "8a3b5559de57178fea4e2cf455350b7f09af977f9aa87f37c2731338f3780c81",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 100829.tif"
+  },
+  {
+   "file": "Cheque 100832.tif",
+   "bank": "ICICI BANK",
+   "in_dev40_labelled": false,
+   "width": 2387,
+   "height": 1093,
+   "sha256": "95423455a3a00bf2664e879335a61705098abf1ed2a8e3384a98e31321a04900",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 100832.tif"
+  },
+  {
+   "file": "Cheque 100835.tif",
+   "bank": "ICICI BANK",
+   "in_dev40_labelled": true,
+   "width": 2372,
+   "height": 1093,
+   "sha256": "eee04c4d7588a00a4d1841fd052a205e5611fd1dac1f565021c2b15d93982910",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 100835.tif"
+  },
+  {
+   "file": "Cheque 120611.tif",
+   "bank": "CANARA BANK",
+   "in_dev40_labelled": true,
+   "width": 2365,
+   "height": 1100,
+   "sha256": "fc206cf5ee8040fb3099bc908abcb1d1ab6787d1615f3d215dda190c51d78922",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 120611.tif"
+  },
+  {
+   "file": "Cheque 120614.tif",
+   "bank": "CANARA BANK",
+   "in_dev40_labelled": false,
+   "width": 2365,
+   "height": 1100,
+   "sha256": "e414553e30654d28bac2d2f9731874bfda40d79c8be2f29f27d348b085510292",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 120614.tif"
+  },
+  {
+   "file": "Cheque 120615.tif",
+   "bank": "CANARA BANK",
+   "in_dev40_labelled": false,
+   "width": 2365,
+   "height": 1100,
+   "sha256": "eadef150eb66d184f0e0655b2e8f63411cf9de19a0ecd2350e707e4c79ad5522",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 120615.tif"
+  },
+  {
+   "file": "Cheque 120616.tif",
+   "bank": "CANARA BANK",
+   "in_dev40_labelled": true,
+   "width": 2365,
+   "height": 1100,
+   "sha256": "de882fa4c92b62f2826e26f3b6ef8a9d218564059da6447dee69706b2038c1e6",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 120616.tif"
+  },
+  {
+   "file": "Cheque 309091.tif",
+   "bank": "AXIS BANK",
+   "in_dev40_labelled": true,
+   "width": 2365,
+   "height": 1100,
+   "sha256": "8a9b1c200a51eaf0d7e0f1beb60035d893eb23367fc653cd857b6cd3bebb9e3b",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309091.tif"
+  },
+  {
+   "file": "Cheque 309094.tif",
+   "bank": "AXIS BANK",
+   "in_dev40_labelled": false,
+   "width": 2365,
+   "height": 1100,
+   "sha256": "6a6060c5720d23fb2ac97e30caace87e977dc18eb7fc5acaf0a09fb58578a9b2",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309094.tif"
+  },
+  {
+   "file": "Cheque 309101.tif",
+   "bank": "AXIS BANK",
+   "in_dev40_labelled": true,
+   "width": 2365,
+   "height": 1079,
+   "sha256": "4c5f8e5c129b45e1d4effa64d9a61eb59ddbaf4a5eca4ec2b76552d0408aaa97",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309101.tif"
+  },
+  {
+   "file": "Cheque 309102.tif",
+   "bank": "AXIS BANK",
+   "in_dev40_labelled": false,
+   "width": 2365,
+   "height": 1079,
+   "sha256": "0859f2a93089ae6e1ca6ed263a048c331715bafbdbb5a65c3a5c632274793bb6",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309102.tif"
+  },
+  {
+   "file": "Cheque 309107.tif",
+   "bank": "AXIS BANK",
+   "in_dev40_labelled": false,
+   "width": 2365,
+   "height": 1079,
+   "sha256": "dc922ae9bb74e2c7edae94f294cded6d1c0bdfef3851a25c545e000b9c657bb4",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309107.tif"
+  },
+  {
+   "file": "Cheque 309112.tif",
+   "bank": "AXIS BANK",
+   "in_dev40_labelled": true,
+   "width": 2365,
+   "height": 1100,
+   "sha256": "8d7e9852577a8a9589b4bc5c294ac3755a66b33d26b77aefb6da9dc3022610a3",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309112.tif"
+  },
+  {
+   "file": "Cheque 309119.tif",
+   "bank": "AXIS BANK",
+   "in_dev40_labelled": true,
+   "width": 2365,
+   "height": 1079,
+   "sha256": "82d53a48fca7b39101c02dbc02fa53e7199f04fbd87f1b71147d2e8ea04df22a",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309119.tif"
+  },
+  {
+   "file": "Cheque 309129.tif",
+   "bank": "AXIS BANK",
+   "in_dev40_labelled": true,
+   "width": 2365,
+   "height": 1079,
+   "sha256": "a7b8c9ba4d3c5ca4a1f30f0265c8224da1e8934aee2f46ba7deea1cff0e7e7f0",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309129.tif"
+  }
+ ],
+ "note": "Images stay in the read-only staging folder (outside OneDrive). They are not copied into this package."
+}

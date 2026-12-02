@@ -1,0 +1,14 @@
+{
+ "protocol": "M3.8-1",
+ "run": "B_en_mobile",
+ "failures": {},
+ "load_s": 1.8,
+ "latency_s": {
+  "n": 82,
+  "mean": 6.16,
+  "median": 5.466,
+  "p95": 13.309,
+  "max": 15.132
+ },
+ "peak_rss_mb": 541
+}

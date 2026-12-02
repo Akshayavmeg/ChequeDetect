@@ -1,0 +1,31 @@
+{
+ "protocol": "M3.8-1",
+ "frozen_on": "2026-11-29",
+ "scripts": {
+  "m38_common.py": "4f012c775bd0fd19857e2529507a4e0bc9080fac6d9773d7d5af0cb2df16c388",
+  "m38_run.py": "4c8429ccbf9e0ff595ee80cdef567a730151faa23162127b2ae3c2ff74fc0542",
+  "m38_score.py": "6cd3ff8d21cd3614c0bbb8c8ecae3b18798d1a669652778af491062c6f64b500",
+  "run_m38.sh": "e86650f4a733ec47e7b3dce85bb8e7bb22023e0fb9afab8477629c2cbf9fff08"
+ },
+ "eval30_reference_scripts": {
+  "eval30_common.py": "fa03e30dd5d6cdf2c9324676b7e0c58679b6a62a1e7bab605d48abe22c52212a",
+  "eval30_score.py": "b43a1e8e8e93fff4f1f9b4dbbc013a660f2453971bfa43426254830564f05f39",
+  "idrbt_text_lib.py": "87b2998adcb5ea6e6933388cda204b274e1a77d8a42e0be03020340766028647",
+  "hybrid_ocr.py": "d4a68656b49ee5a6435e9736c67c3a9da585e2bb50dfc26397b7714f0fe57d3f"
+ },
+ "config": {
+  "m38_config.json": "f635966270099de4f9adc484831426b132b6c7232677dda64a823898cef6b61f"
+ },
+ "data": {
+  "dev40_ground_truth.csv": "db6acfcd97607b8f64bd1e423041e263b8a91fea134d1ea89d08cb19b7d022eb",
+  "proposed_split.json": "d1d5a49e521e057b782987aa3307908604077db1dbcebfbdc41fe9d3185fb986",
+  "dataset_manifest.json": "44f298d7e93467e314725034a080b0c9de3d4542eaf05db855a732970f455af4",
+  "cheque_annotations.csv": "3ca819a5c8622aae258efa2de0d1609fb7e49d2edd5676e2fb1734d20e92a494"
+ },
+ "models": {
+  "ppocrv6_MANIFEST.sha256": "c82c4fc19cb8f7f84be5394a990138f481dc2da6d821ce94106ae9f141a7ae95"
+ },
+ "protocol_document": {
+  "M3.8-1_PROTOCOL.md": "259fd0e2e1b7e28f526d77abca3394b73bded541bf9cefd7761f4ed2f27c0672"
+ }
+}

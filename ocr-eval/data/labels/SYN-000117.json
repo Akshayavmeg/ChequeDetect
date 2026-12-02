@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000117",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000117.jpg",
+ "tier": "moderate",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 116,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 1.36,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 83,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "024249",
+  "accountNumber": "0536180262",
+  "routingNumber": "999496262",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Victor Hughes",
+  "amountNumeric": "30.55",
+  "amountWords": "Thirty and 55/100",
+  "chequeDate": "2026-02-20"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    72.2,
+    85.2
+   ],
+   [
+    318.5,
+    79.5
+   ],
+   [
+    319.6,
+    105.1
+   ],
+   [
+    73.5,
+    110.9
+   ]
+  ],
+  "chequeNumber": [
+   [
+    856.6,
+    65.2
+   ],
+   [
+    936.2,
+    63.4
+   ],
+   [
+    936.9,
+    87.0
+   ],
+   [
+    857.3,
+    88.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    192.8,
+    189.5
+   ],
+   [
+    311.5,
+    186.6
+   ],
+   [
+    312.6,
+    211.2
+   ],
+   [
+    193.9,
+    214.1
+   ]
+  ],
+  "payeeName": [
+   [
+    194.4,
+    243.2
+   ],
+   [
+    350.4,
+    239.4
+   ],
+   [
+    351.6,
+    267.5
+   ],
+   [
+    195.7,
+    271.4
+   ]
+  ],
+  "amountNumeric": [
+   [
+    224.7,
+    299.8
+   ],
+   [
+    307.5,
+    297.7
+   ],
+   [
+    308.3,
+    317.7
+   ],
+   [
+    225.6,
+    319.8
+   ]
+  ],
+  "amountWords": [
+   [
+    200.3,
+    351.2
+   ],
+   [
+    371.9,
+    346.9
+   ],
+   [
+    372.9,
+    371.3
+   ],
+   [
+    201.4,
+    375.7
+   ]
+  ],
+  "routingNumber": [
+   [
+    127.7,
+    496.1
+   ],
+   [
+    285.8,
+    491.8
+   ],
+   [
+    286.8,
+    513.4
+   ],
+   [
+    128.8,
+    517.7
+   ]
+  ],
+  "accountNumber": [
+   [
+    345.2,
+    490.3
+   ],
+   [
+    521.2,
+    485.5
+   ],
+   [
+    522.1,
+    507.1
+   ],
+   [
+    346.1,
+    511.8
+   ]
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+pytesseract==0.3.13
+numpy
+pillow
+opencv-python-headless
+psutil

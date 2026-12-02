@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000033",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000033.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 32,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.27,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "93454",
+  "accountNumber": "1497414068",
+  "routingNumber": "996715043",
+  "bankName": "Cedar Valley Savings",
+  "payeeName": "Riley Whitaker",
+  "amountNumeric": "8918.34",
+  "amountWords": "Eight thousand nine hundred eighteen and 34/100",
+  "chequeDate": "2026-05-12"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    44.9,
+    43.6
+   ],
+   [
+    294.9,
+    42.4
+   ],
+   [
+    295.1,
+    76.4
+   ],
+   [
+    45.1,
+    77.6
+   ]
+  ],
+  "chequeNumber": [
+   [
+    923.9,
+    37.5
+   ],
+   [
+    999.9,
+    37.1
+   ],
+   [
+    1000.0,
+    63.1
+   ],
+   [
+    924.0,
+    63.5
+   ]
+  ],
+  "chequeDate": [
+   [
+    174.5,
+    160.0
+   ],
+   [
+    307.5,
+    159.4
+   ],
+   [
+    307.6,
+    186.4
+   ],
+   [
+    174.6,
+    187.0
+   ]
+  ],
+  "payeeName": [
+   [
+    175.7,
+    219.0
+   ],
+   [
+    353.7,
+    218.2
+   ],
+   [
+    353.9,
+    249.2
+   ],
+   [
+    175.9,
+    250.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    207.0,
+    280.8
+   ],
+   [
+    336.0,
+    280.2
+   ],
+   [
+    336.1,
+    303.2
+   ],
+   [
+    207.1,
+    303.8
+   ]
+  ],
+  "amountWords": [
+   [
+    177.3,
+    338.0
+   ],
+   [
+    733.3,
+    335.4
+   ],
+   [
+    733.4,
+    362.4
+   ],
+   [
+    177.4,
+    365.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    87.0,
+    496.4
+   ],
+   [
+    265.0,
+    495.6
+   ],
+   [
+    265.1,
+    519.6
+   ],
+   [
+    87.1,
+    520.4
+   ]
+  ],
+  "accountNumber": [
+   [
+    333.0,
+    495.3
+   ],
+   [
+    532.0,
+    494.3
+   ],
+   [
+    532.1,
+    518.3
+   ],
+   [
+    333.1,
+    519.3
+   ]
+  ]
+ }
+}

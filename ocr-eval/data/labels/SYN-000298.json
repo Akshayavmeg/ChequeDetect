@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000298",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000298.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 297,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -3.09,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 42,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "044997",
+  "accountNumber": "8628493162",
+  "routingNumber": "997969432",
+  "bankName": "Ironwood Savings and Loan",
+  "payeeName": "Summit Auto Repair",
+  "amountNumeric": "967.59",
+  "amountWords": "Nine hundred sixty-seven and 59/100",
+  "chequeDate": "2026-11-01"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    790.4,
+    74.2
+   ],
+   [
+    845.4,
+    77.1
+   ],
+   [
+    842.9,
+    94.8
+   ],
+   [
+    788.0,
+    91.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    638.5,
+    115.0
+   ],
+   [
+    714.4,
+    119.1
+   ],
+   [
+    712.5,
+    133.7
+   ],
+   [
+    636.7,
+    129.6
+   ]
+  ],
+  "payeeName": [
+   [
+    216.4,
+    134.7
+   ],
+   [
+    406.0,
+    145.2
+   ],
+   [
+    403.2,
+    171.7
+   ],
+   [
+    214.0,
+    160.9
+   ]
+  ],
+  "amountNumeric": [
+   [
+    714.8,
+    175.6
+   ],
+   [
+    762.6,
+    178.3
+   ],
+   [
+    760.7,
+    192.8
+   ],
+   [
+    712.9,
+    190.1
+   ]
+  ],
+  "amountWords": [
+   [
+    76.4,
+    184.9
+   ],
+   [
+    350.3,
+    200.9
+   ],
+   [
+    348.0,
+    223.5
+   ],
+   [
+    74.6,
+    207.3
+   ]
+  ],
+  "bankName": [
+   [
+    61.9,
+    301.8
+   ],
+   [
+    251.5,
+    314.0
+   ],
+   [
+    249.6,
+    334.7
+   ],
+   [
+    60.3,
+    322.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    83.9,
+    355.6
+   ],
+   [
+    200.4,
+    363.3
+   ],
+   [
+    198.9,
+    379.7
+   ],
+   [
+    82.5,
+    371.9
+   ]
+  ],
+  "accountNumber": [
+   [
+    245.3,
+    366.3
+   ],
+   [
+    377.0,
+    375.0
+   ],
+   [
+    375.2,
+    391.6
+   ],
+   [
+    243.7,
+    382.8
+   ]
+  ]
+ }
+}

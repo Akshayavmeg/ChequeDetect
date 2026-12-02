@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000217",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000217.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 216,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 5.71,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 39,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "058711",
+  "accountNumber": "2307545395",
+  "routingNumber": "993564307",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Omar Kowalski",
+  "amountNumeric": "22.98",
+  "amountWords": "Twenty-two and 98/100",
+  "chequeDate": "2026-06-28"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "hard",
+  "chequeDate": "hard"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    780.5,
+    27.2
+   ],
+   [
+    828.6,
+    23.1
+   ],
+   [
+    829.9,
+    40.7
+   ],
+   [
+    781.9,
+    44.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    640.5,
+    88.1
+   ],
+   [
+    720.9,
+    81.1
+   ],
+   [
+    722.1,
+    95.6
+   ],
+   [
+    641.8,
+    102.7
+   ]
+  ],
+  "payeeName": [
+   [
+    214.9,
+    170.6
+   ],
+   [
+    357.8,
+    157.9
+   ],
+   [
+    360.2,
+    177.5
+   ],
+   [
+    217.6,
+    190.2
+   ]
+  ],
+  "amountNumeric": [
+   [
+    728.4,
+    137.3
+   ],
+   [
+    769.3,
+    133.7
+   ],
+   [
+    770.3,
+    146.6
+   ],
+   [
+    729.5,
+    150.3
+   ]
+  ],
+  "amountWords": [
+   [
+    77.6,
+    241.7
+   ],
+   [
+    259.7,
+    225.2
+   ],
+   [
+    262.6,
+    247.5
+   ],
+   [
+    81.0,
+    264.0
+   ]
+  ],
+  "bankName": [
+   [
+    91.0,
+    362.6
+   ],
+   [
+    261.0,
+    346.7
+   ],
+   [
+    263.4,
+    364.2
+   ],
+   [
+    93.6,
+    380.2
+   ]
+  ],
+  "routingNumber": [
+   [
+    127.1,
+    413.2
+   ],
+   [
+    252.2,
+    401.3
+   ],
+   [
+    254.4,
+    417.9
+   ],
+   [
+    129.6,
+    429.9
+   ]
+  ],
+  "accountNumber": [
+   [
+    298.0,
+    396.9
+   ],
+   [
+    437.1,
+    383.7
+   ],
+   [
+    439.0,
+    400.3
+   ],
+   [
+    300.2,
+    413.6
+   ]
+  ]
+ }
+}

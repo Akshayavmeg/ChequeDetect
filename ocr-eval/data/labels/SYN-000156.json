@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000156",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000156.jpg",
+ "tier": "moderate",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 155,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": -1.49,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 76,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "083352",
+  "accountNumber": "54070490127",
+  "routingNumber": "997185135",
+  "bankName": "Ironwood Savings and Loan",
+  "payeeName": "Sam Nguyen",
+  "amountNumeric": "458.59",
+  "amountWords": "Four hundred fifty-eight and 59/100",
+  "chequeDate": null
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "missing"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    87.8,
+    56.0
+   ],
+   [
+    386.3,
+    65.0
+   ],
+   [
+    385.5,
+    96.1
+   ],
+   [
+    87.1,
+    87.2
+   ]
+  ],
+  "chequeNumber": [
+   [
+    884.9,
+    78.2
+   ],
+   [
+    965.4,
+    80.6
+   ],
+   [
+    964.6,
+    104.2
+   ],
+   [
+    884.2,
+    101.8
+   ]
+  ],
+  "payeeName": [
+   [
+    202.9,
+    222.5
+   ],
+   [
+    345.7,
+    226.5
+   ],
+   [
+    345.1,
+    252.9
+   ],
+   [
+    202.2,
+    249.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    228.0,
+    278.9
+   ],
+   [
+    328.9,
+    281.6
+   ],
+   [
+    328.4,
+    301.7
+   ],
+   [
+    227.5,
+    299.0
+   ]
+  ],
+  "amountWords": [
+   [
+    201.2,
+    329.3
+   ],
+   [
+    553.7,
+    338.5
+   ],
+   [
+    553.0,
+    363.0
+   ],
+   [
+    200.6,
+    353.9
+   ]
+  ],
+  "routingNumber": [
+   [
+    114.9,
+    471.2
+   ],
+   [
+    277.7,
+    475.0
+   ],
+   [
+    277.2,
+    496.8
+   ],
+   [
+    114.4,
+    493.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    339.4,
+    476.5
+   ],
+   [
+    537.1,
+    481.2
+   ],
+   [
+    536.5,
+    502.9
+   ],
+   [
+    338.8,
+    498.3
+   ]
+  ]
+ }
+}

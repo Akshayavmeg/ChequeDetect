@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000089",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000089.png",
+ "tier": "clean",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 88,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.13,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "83040",
+  "accountNumber": "4803722000",
+  "routingNumber": "992921763",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Grace Ferrari",
+  "amountNumeric": "54.68",
+  "amountWords": "Fifty-four and 68/100",
+  "chequeDate": "2026-11-19"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    371.5,
+    34.5
+   ],
+   [
+    831.5,
+    33.5
+   ],
+   [
+    831.5,
+    65.5
+   ],
+   [
+    371.5,
+    66.5
+   ]
+  ],
+  "chequeNumber": [
+   [
+    96.5,
+    44.1
+   ],
+   [
+    159.5,
+    44.0
+   ],
+   [
+    159.5,
+    65.0
+   ],
+   [
+    96.5,
+    65.1
+   ]
+  ],
+  "chequeDate": [
+   [
+    896.6,
+    117.3
+   ],
+   [
+    1121.6,
+    116.8
+   ],
+   [
+    1121.7,
+    144.8
+   ],
+   [
+    896.7,
+    145.3
+   ]
+  ],
+  "payeeName": [
+   [
+    165.8,
+    198.0
+   ],
+   [
+    365.8,
+    197.5
+   ],
+   [
+    365.9,
+    233.5
+   ],
+   [
+    165.9,
+    234.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    116.0,
+    296.1
+   ],
+   [
+    193.0,
+    295.9
+   ],
+   [
+    193.1,
+    325.9
+   ],
+   [
+    116.1,
+    326.1
+   ]
+  ],
+  "amountWords": [
+   [
+    387.0,
+    294.5
+   ],
+   [
+    661.0,
+    293.9
+   ],
+   [
+    661.1,
+    326.9
+   ],
+   [
+    387.1,
+    327.5
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.5,
+    495.1
+   ],
+   [
+    264.5,
+    494.7
+   ],
+   [
+    264.5,
+    518.7
+   ],
+   [
+    86.5,
+    519.1
+   ]
+  ],
+  "accountNumber": [
+   [
+    330.5,
+    494.6
+   ],
+   [
+    531.5,
+    494.2
+   ],
+   [
+    531.5,
+    518.2
+   ],
+   [
+    330.5,
+    518.6
+   ]
+  ]
+ }
+}

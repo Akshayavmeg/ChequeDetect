@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000221",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000221.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 220,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -1.71,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 54,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "65708",
+  "accountNumber": "73278064478",
+  "routingNumber": "998495471",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Summit Auto Repair",
+  "amountNumeric": "7329.12",
+  "amountWords": null,
+  "chequeDate": "2026-08-31"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "missing",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    297.8,
+    55.5
+   ],
+   [
+    625.5,
+    65.5
+   ],
+   [
+    623.5,
+    89.3
+   ],
+   [
+    297.1,
+    79.3
+   ]
+  ],
+  "chequeNumber": [
+   [
+    103.2,
+    56.2
+   ],
+   [
+    145.0,
+    57.5
+   ],
+   [
+    144.9,
+    73.1
+   ],
+   [
+    103.2,
+    71.8
+   ]
+  ],
+  "chequeDate": [
+   [
+    664.2,
+    126.0
+   ],
+   [
+    816.3,
+    130.7
+   ],
+   [
+    812.9,
+    159.0
+   ],
+   [
+    661.6,
+    154.3
+   ]
+  ],
+  "payeeName": [
+   [
+    149.8,
+    170.8
+   ],
+   [
+    362.4,
+    177.5
+   ],
+   [
+    361.1,
+    208.1
+   ],
+   [
+    149.6,
+    201.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    117.0,
+    242.0
+   ],
+   [
+    211.2,
+    244.9
+   ],
+   [
+    210.9,
+    261.7
+   ],
+   [
+    117.0,
+    258.7
+   ]
+  ],
+  "routingNumber": [
+   [
+    95.2,
+    373.8
+   ],
+   [
+    212.2,
+    377.6
+   ],
+   [
+    211.9,
+    393.6
+   ],
+   [
+    95.3,
+    389.8
+   ]
+  ],
+  "accountNumber": [
+   [
+    257.3,
+    379.0
+   ],
+   [
+    405.4,
+    383.8
+   ],
+   [
+    404.6,
+    399.8
+   ],
+   [
+    256.9,
+    395.0
+   ]
+  ]
+ }
+}

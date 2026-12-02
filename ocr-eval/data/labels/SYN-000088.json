@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000088",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000088.png",
+ "tier": "clean",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 87,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.05,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "47441",
+  "accountNumber": "45365997524",
+  "routingNumber": "999437755",
+  "bankName": "Summit Ridge Bank",
+  "payeeName": "Grace Nguyen",
+  "amountNumeric": "194.30",
+  "amountWords": "One hundred ninety-four and 30/100",
+  "chequeDate": "2026-04-30"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1071.2,
+    42.4
+   ],
+   [
+    1128.2,
+    42.5
+   ],
+   [
+    1128.2,
+    66.5
+   ],
+   [
+    1071.2,
+    66.4
+   ]
+  ],
+  "chequeDate": [
+   [
+    866.2,
+    109.3
+   ],
+   [
+    1035.2,
+    109.4
+   ],
+   [
+    1035.1,
+    140.4
+   ],
+   [
+    866.1,
+    140.3
+   ]
+  ],
+  "payeeName": [
+   [
+    256.1,
+    175.7
+   ],
+   [
+    497.1,
+    175.9
+   ],
+   [
+    497.1,
+    220.9
+   ],
+   [
+    256.1,
+    220.7
+   ]
+  ],
+  "amountNumeric": [
+   [
+    985.1,
+    186.4
+   ],
+   [
+    1078.1,
+    186.5
+   ],
+   [
+    1078.1,
+    215.5
+   ],
+   [
+    985.1,
+    215.4
+   ]
+  ],
+  "amountWords": [
+   [
+    56.0,
+    256.5
+   ],
+   [
+    581.0,
+    257.0
+   ],
+   [
+    581.0,
+    300.0
+   ],
+   [
+    56.0,
+    299.5
+   ]
+  ],
+  "bankName": [
+   [
+    44.9,
+    417.5
+   ],
+   [
+    257.9,
+    417.7
+   ],
+   [
+    257.8,
+    447.7
+   ],
+   [
+    44.8,
+    447.5
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.8,
+    493.5
+   ],
+   [
+    264.8,
+    493.7
+   ],
+   [
+    264.8,
+    517.7
+   ],
+   [
+    85.8,
+    517.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    330.8,
+    493.7
+   ],
+   [
+    551.8,
+    494.0
+   ],
+   [
+    551.8,
+    518.0
+   ],
+   [
+    330.8,
+    517.7
+   ]
+  ]
+ }
+}

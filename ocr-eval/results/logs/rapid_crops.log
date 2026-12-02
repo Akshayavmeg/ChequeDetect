@@ -1,0 +1,14 @@
+[32m[INFO] 2026-11-27 14:46:28,326 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-11-27 14:46:29,215 [RapidOCR] download_file.py:60: File exists and is valid: /opt/rapid/lib/python3.11/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-11-27 14:46:29,215 [RapidOCR] main.py:63: Using /opt/rapid/lib/python3.11/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+rapid/crops: 25/300
+rapid/crops: 50/300
+rapid/crops: 75/300
+rapid/crops: 100/300
+rapid/crops: 125/300
+rapid/crops: 150/300
+rapid/crops: 175/300
+rapid/crops: 200/300
+rapid/crops: 225/300
+rapid/crops: 250/300
+rapid/crops: 275/300

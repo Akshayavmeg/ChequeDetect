@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000252",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000252.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 251,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 0.63,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 43,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "38932",
+  "accountNumber": "85892705147",
+  "routingNumber": "994294508",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Victor Brooks",
+  "amountNumeric": null,
+  "amountWords": "Sixty and 20/100",
+  "chequeDate": "2026-09-08"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "missing",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    66.8,
+    46.4
+   ],
+   [
+    293.0,
+    46.0
+   ],
+   [
+    294.5,
+    69.5
+   ],
+   [
+    68.3,
+    69.6
+   ]
+  ],
+  "chequeNumber": [
+   [
+    668.2,
+    43.9
+   ],
+   [
+    722.6,
+    43.8
+   ],
+   [
+    723.9,
+    62.8
+   ],
+   [
+    669.5,
+    62.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    157.3,
+    128.8
+   ],
+   [
+    246.3,
+    129.2
+   ],
+   [
+    247.5,
+    148.4
+   ],
+   [
+    158.5,
+    147.9
+   ]
+  ],
+  "payeeName": [
+   [
+    159.2,
+    170.5
+   ],
+   [
+    271.2,
+    171.3
+   ],
+   [
+    272.3,
+    188.4
+   ],
+   [
+    160.3,
+    187.5
+   ]
+  ],
+  "amountWords": [
+   [
+    165.2,
+    254.6
+   ],
+   [
+    286.1,
+    256.2
+   ],
+   [
+    287.3,
+    275.4
+   ],
+   [
+    166.4,
+    273.7
+   ]
+  ],
+  "routingNumber": [
+   [
+    113.0,
+    365.3
+   ],
+   [
+    232.5,
+    367.7
+   ],
+   [
+    233.5,
+    384.8
+   ],
+   [
+    114.1,
+    382.2
+   ]
+  ],
+  "accountNumber": [
+   [
+    278.4,
+    368.6
+   ],
+   [
+    428.1,
+    371.6
+   ],
+   [
+    429.2,
+    388.9
+   ],
+   [
+    279.4,
+    385.8
+   ]
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000214",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000214.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 213,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -5.1,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 38,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "003202",
+  "accountNumber": "3642897515",
+  "routingNumber": "998004642",
+  "bankName": "Cedar Valley Savings",
+  "payeeName": "Marcus Sullivan",
+  "amountNumeric": "535.65",
+  "amountWords": null,
+  "chequeDate": "2026-12-28"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "hard",
+  "amountNumeric": "present",
+  "amountWords": "missing",
+  "chequeDate": "hard"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    820.1,
+    85.4
+   ],
+   [
+    877.2,
+    89.9
+   ],
+   [
+    875.5,
+    106.3
+   ],
+   [
+    818.3,
+    101.8
+   ]
+  ],
+  "chequeDate": [
+   [
+    668.8,
+    120.3
+   ],
+   [
+    787.2,
+    129.7
+   ],
+   [
+    784.8,
+    151.0
+   ],
+   [
+    666.3,
+    141.5
+   ]
+  ],
+  "payeeName": [
+   [
+    229.8,
+    130.1
+   ],
+   [
+    421.6,
+    145.5
+   ],
+   [
+    418.5,
+    169.5
+   ],
+   [
+    226.5,
+    154.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    745.6,
+    179.1
+   ],
+   [
+    824.3,
+    185.4
+   ],
+   [
+    822.2,
+    205.4
+   ],
+   [
+    743.3,
+    199.0
+   ]
+  ],
+  "bankName": [
+   [
+    56.7,
+    285.0
+   ],
+   [
+    213.8,
+    297.9
+   ],
+   [
+    210.9,
+    318.7
+   ],
+   [
+    53.7,
+    305.8
+   ]
+  ],
+  "routingNumber": [
+   [
+    78.2,
+    340.1
+   ],
+   [
+    205.0,
+    350.6
+   ],
+   [
+    202.7,
+    367.4
+   ],
+   [
+    75.8,
+    356.9
+   ]
+  ],
+  "accountNumber": [
+   [
+    252.9,
+    354.6
+   ],
+   [
+    396.0,
+    366.5
+   ],
+   [
+    393.8,
+    383.3
+   ],
+   [
+    250.6,
+    371.4
+   ]
+  ]
+ }
+}

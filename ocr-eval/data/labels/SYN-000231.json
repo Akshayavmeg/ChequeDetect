@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000231",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000231.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 230,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -3.4,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 36,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "8682",
+  "accountNumber": "8044479996",
+  "routingNumber": "996400413",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Morgan Okafor",
+  "amountNumeric": "3837.19",
+  "amountWords": "Three thousand eight hundred thirty-seven and 19/100",
+  "chequeDate": "2026-01-29"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    44.6,
+    31.0
+   ],
+   [
+    289.0,
+    43.0
+   ],
+   [
+    290.3,
+    67.3
+   ],
+   [
+    46.2,
+    55.4
+   ]
+  ],
+  "chequeNumber": [
+   [
+    674.4,
+    60.6
+   ],
+   [
+    716.9,
+    62.7
+   ],
+   [
+    717.4,
+    81.6
+   ],
+   [
+    675.0,
+    79.5
+   ]
+  ],
+  "chequeDate": [
+   [
+    143.1,
+    121.6
+   ],
+   [
+    238.4,
+    126.1
+   ],
+   [
+    239.5,
+    145.8
+   ],
+   [
+    144.2,
+    141.3
+   ]
+  ],
+  "payeeName": [
+   [
+    146.4,
+    164.7
+   ],
+   [
+    279.3,
+    170.9
+   ],
+   [
+    280.5,
+    193.4
+   ],
+   [
+    147.7,
+    187.2
+   ]
+  ],
+  "amountNumeric": [
+   [
+    169.8,
+    210.7
+   ],
+   [
+    262.4,
+    214.9
+   ],
+   [
+    263.3,
+    231.5
+   ],
+   [
+    170.8,
+    227.3
+   ]
+  ],
+  "amountWords": [
+   [
+    150.8,
+    250.9
+   ],
+   [
+    579.4,
+    270.2
+   ],
+   [
+    580.0,
+    289.5
+   ],
+   [
+    152.0,
+    270.3
+   ]
+  ],
+  "routingNumber": [
+   [
+    94.5,
+    361.3
+   ],
+   [
+    220.6,
+    366.8
+   ],
+   [
+    221.5,
+    383.8
+   ],
+   [
+    95.6,
+    378.4
+   ]
+  ],
+  "accountNumber": [
+   [
+    268.6,
+    368.8
+   ],
+   [
+    407.8,
+    374.8
+   ],
+   [
+    408.6,
+    391.8
+   ],
+   [
+    269.5,
+    385.9
+   ]
+  ]
+ }
+}

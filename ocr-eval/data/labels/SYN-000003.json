@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000003",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000003.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 2,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.17,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "48202",
+  "accountNumber": "5341718658",
+  "routingNumber": "997556845",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Harbor City Electric",
+  "amountNumeric": "1696.53",
+  "amountWords": "One thousand six hundred ninety-six and 53/100",
+  "chequeDate": "2026-05-15"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    46.7,
+    39.4
+   ],
+   [
+    357.7,
+    40.3
+   ],
+   [
+    357.6,
+    74.3
+   ],
+   [
+    46.6,
+    73.4
+   ]
+  ],
+  "chequeNumber": [
+   [
+    925.7,
+    40.0
+   ],
+   [
+    1001.7,
+    40.2
+   ],
+   [
+    1001.6,
+    66.2
+   ],
+   [
+    925.6,
+    66.0
+   ]
+  ],
+  "chequeDate": [
+   [
+    175.3,
+    156.7
+   ],
+   [
+    308.3,
+    157.1
+   ],
+   [
+    308.3,
+    184.1
+   ],
+   [
+    175.3,
+    183.7
+   ]
+  ],
+  "payeeName": [
+   [
+    176.2,
+    215.7
+   ],
+   [
+    418.2,
+    216.5
+   ],
+   [
+    418.1,
+    247.5
+   ],
+   [
+    176.1,
+    246.7
+   ]
+  ],
+  "amountNumeric": [
+   [
+    207.0,
+    277.8
+   ],
+   [
+    334.0,
+    278.2
+   ],
+   [
+    333.9,
+    301.2
+   ],
+   [
+    206.9,
+    300.8
+   ]
+  ],
+  "amountWords": [
+   [
+    174.8,
+    334.7
+   ],
+   [
+    709.8,
+    336.3
+   ],
+   [
+    709.7,
+    363.3
+   ],
+   [
+    174.7,
+    361.7
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.4,
+    492.5
+   ],
+   [
+    264.4,
+    493.0
+   ],
+   [
+    264.3,
+    517.0
+   ],
+   [
+    85.3,
+    516.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    332.4,
+    493.2
+   ],
+   [
+    531.4,
+    493.8
+   ],
+   [
+    531.3,
+    517.8
+   ],
+   [
+    332.3,
+    517.2
+   ]
+  ]
+ }
+}

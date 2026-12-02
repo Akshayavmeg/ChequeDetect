@@ -1,0 +1,15 @@
+{
+ "system": "server",
+ "rec_model": "PP-OCRv5_server_rec",
+ "images": 30,
+ "failures": {},
+ "load_s": 4.2,
+ "latency_s": {
+  "mean": 30.95,
+  "median": 28.06,
+  "p95": 46.86,
+  "max": 71.66
+ },
+ "peak_rss_mb": 1646,
+ "images_hash_ok_after": true
+}

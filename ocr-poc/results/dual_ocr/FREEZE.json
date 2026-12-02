@@ -1,0 +1,10 @@
+{
+ "protocol": "DUALOCR-1",
+ "frozen_on": "2026-11-30",
+ "files": {
+  "PROTOCOL.md": "9e237b8fec6a2feeca6576209995b694839583b41d0286dbedc7f767233d659b",
+  "MANIFEST.json": "eb0cb32ef3e862b4bca59ef0a7f85cf05b3b8a3bf093469124e47d311b1993d8",
+  "RESULTS_TEMPLATE.md": "b28bf277cdded00dd59f927db1e26bb1631ec198ed46cfbe14642384e3ef9849"
+ },
+ "note": "Any change to these files is a new protocol version (DUALOCR-2). Frozen before any harness or run exists."
+}

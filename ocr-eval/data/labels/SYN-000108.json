@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000108",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000108.jpg",
+ "tier": "moderate",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 107,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": -1.92,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 78,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "51326",
+  "accountNumber": "30257540677",
+  "routingNumber": "996810951",
+  "bankName": "Summit Ridge Bank",
+  "payeeName": "Jordan Whitaker",
+  "amountNumeric": "81.32",
+  "amountWords": "Eighty-one and 32/100",
+  "chequeDate": "2026-01-06"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    75.1,
+    57.1
+   ],
+   [
+    293.8,
+    63.7
+   ],
+   [
+    292.7,
+    94.6
+   ],
+   [
+    74.0,
+    88.0
+   ]
+  ],
+  "chequeNumber": [
+   [
+    875.0,
+    79.4
+   ],
+   [
+    940.6,
+    81.4
+   ],
+   [
+    939.6,
+    105.1
+   ],
+   [
+    874.0,
+    103.1
+   ]
+  ],
+  "chequeDate": [
+   [
+    189.2,
+    166.9
+   ],
+   [
+    309.8,
+    170.6
+   ],
+   [
+    308.9,
+    195.1
+   ],
+   [
+    188.3,
+    191.4
+   ]
+  ],
+  "payeeName": [
+   [
+    188.2,
+    220.4
+   ],
+   [
+    375.9,
+    226.2
+   ],
+   [
+    375.0,
+    248.0
+   ],
+   [
+    187.4,
+    242.2
+   ]
+  ],
+  "amountNumeric": [
+   [
+    214.2,
+    277.5
+   ],
+   [
+    295.8,
+    280.0
+   ],
+   [
+    295.0,
+    300.8
+   ],
+   [
+    213.4,
+    298.3
+   ]
+  ],
+  "amountWords": [
+   [
+    185.1,
+    328.3
+   ],
+   [
+    408.9,
+    335.2
+   ],
+   [
+    408.0,
+    359.7
+   ],
+   [
+    184.3,
+    352.7
+   ]
+  ],
+  "routingNumber": [
+   [
+    97.6,
+    468.6
+   ],
+   [
+    255.0,
+    473.5
+   ],
+   [
+    254.2,
+    495.2
+   ],
+   [
+    96.9,
+    490.2
+   ]
+  ],
+  "accountNumber": [
+   [
+    315.7,
+    475.4
+   ],
+   [
+    514.9,
+    481.7
+   ],
+   [
+    514.1,
+    503.3
+   ],
+   [
+    314.9,
+    497.1
+   ]
+  ]
+ }
+}

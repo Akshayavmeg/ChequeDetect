@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000179",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000179.jpg",
+ "tier": "moderate",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 178,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": -1.72,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 79,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "36167",
+  "accountNumber": "763721549503",
+  "routingNumber": "996800204",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Quinn Nguyen",
+  "amountNumeric": "18146.16",
+  "amountWords": "Eighteen thousand one hundred forty-six and 16/100",
+  "chequeDate": "2026-10-16"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    354.0,
+    64.5
+   ],
+   [
+    818.1,
+    78.9
+   ],
+   [
+    816.5,
+    116.7
+   ],
+   [
+    352.6,
+    102.1
+   ]
+  ],
+  "chequeNumber": [
+   [
+    131.9,
+    65.6
+   ],
+   [
+    181.9,
+    67.2
+   ],
+   [
+    181.2,
+    86.0
+   ],
+   [
+    131.2,
+    84.4
+   ]
+  ],
+  "chequeDate": [
+   [
+    847.4,
+    155.5
+   ],
+   [
+    1026.1,
+    161.1
+   ],
+   [
+    1025.0,
+    186.4
+   ],
+   [
+    846.3,
+    180.6
+   ]
+  ],
+  "payeeName": [
+   [
+    187.1,
+    212.2
+   ],
+   [
+    404.5,
+    219.3
+   ],
+   [
+    402.8,
+    262.2
+   ],
+   [
+    185.5,
+    255.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    141.9,
+    297.2
+   ],
+   [
+    226.7,
+    300.1
+   ],
+   [
+    225.9,
+    320.5
+   ],
+   [
+    141.2,
+    317.7
+   ]
+  ],
+  "amountWords": [
+   [
+    383.4,
+    299.1
+   ],
+   [
+    955.5,
+    318.2
+   ],
+   [
+    953.8,
+    356.8
+   ],
+   [
+    381.9,
+    337.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    107.0,
+    466.9
+   ],
+   [
+    266.5,
+    472.5
+   ],
+   [
+    265.7,
+    493.9
+   ],
+   [
+    106.2,
+    488.2
+   ]
+  ],
+  "accountNumber": [
+   [
+    326.3,
+    474.7
+   ],
+   [
+    540.3,
+    482.2
+   ],
+   [
+    539.4,
+    503.6
+   ],
+   [
+    325.5,
+    496.0
+   ]
+  ]
+ }
+}

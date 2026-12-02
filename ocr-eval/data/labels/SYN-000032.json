@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000032",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000032.png",
+ "tier": "clean",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 31,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.01,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "7924",
+  "accountNumber": "4880627458",
+  "routingNumber": "991614165",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Summit Auto Repair",
+  "amountNumeric": "39.03",
+  "amountWords": "Thirty-nine and 03/100",
+  "chequeDate": "2026-04-26"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    363.0,
+    34.0
+   ],
+   [
+    841.0,
+    34.0
+   ],
+   [
+    841.0,
+    76.0
+   ],
+   [
+    363.0,
+    76.0
+   ]
+  ],
+  "chequeNumber": [
+   [
+    97.0,
+    42.9
+   ],
+   [
+    143.0,
+    42.9
+   ],
+   [
+    143.0,
+    63.9
+   ],
+   [
+    97.0,
+    63.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    897.0,
+    117.1
+   ],
+   [
+    1065.0,
+    117.1
+   ],
+   [
+    1065.0,
+    148.1
+   ],
+   [
+    897.0,
+    148.1
+   ]
+  ],
+  "payeeName": [
+   [
+    171.0,
+    199.9
+   ],
+   [
+    452.0,
+    200.0
+   ],
+   [
+    452.0,
+    237.0
+   ],
+   [
+    171.0,
+    236.9
+   ]
+  ],
+  "amountNumeric": [
+   [
+    121.0,
+    301.9
+   ],
+   [
+    188.0,
+    301.9
+   ],
+   [
+    188.0,
+    322.9
+   ],
+   [
+    121.0,
+    322.9
+   ]
+  ],
+  "amountWords": [
+   [
+    390.0,
+    295.0
+   ],
+   [
+    650.0,
+    295.0
+   ],
+   [
+    650.0,
+    327.0
+   ],
+   [
+    390.0,
+    327.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.0,
+    493.9
+   ],
+   [
+    265.0,
+    493.9
+   ],
+   [
+    265.0,
+    517.9
+   ],
+   [
+    86.0,
+    517.9
+   ]
+  ],
+  "accountNumber": [
+   [
+    331.0,
+    494.0
+   ],
+   [
+    532.0,
+    494.0
+   ],
+   [
+    532.0,
+    518.0
+   ],
+   [
+    331.0,
+    518.0
+   ]
+  ]
+ }
+}

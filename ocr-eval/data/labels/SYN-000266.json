@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000266",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000266.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 265,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -1.06,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 49,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "30835",
+  "accountNumber": "92698264937",
+  "routingNumber": "991027749",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Greenfield Landscaping",
+  "amountNumeric": "7428.16",
+  "amountWords": "Seven thousand four hundred twenty-eight and 16/100",
+  "chequeDate": null
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "hard",
+  "amountNumeric": "hard",
+  "amountWords": "present",
+  "chequeDate": "missing"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    291.5,
+    58.6
+   ],
+   [
+    601.9,
+    64.4
+   ],
+   [
+    601.4,
+    85.0
+   ],
+   [
+    289.9,
+    79.3
+   ]
+  ],
+  "chequeNumber": [
+   [
+    103.0,
+    61.0
+   ],
+   [
+    144.9,
+    61.7
+   ],
+   [
+    143.5,
+    75.4
+   ],
+   [
+    101.5,
+    74.6
+   ]
+  ],
+  "payeeName": [
+   [
+    141.6,
+    157.2
+   ],
+   [
+    363.9,
+    160.8
+   ],
+   [
+    362.0,
+    190.9
+   ],
+   [
+    138.6,
+    187.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    98.9,
+    231.8
+   ],
+   [
+    153.2,
+    232.6
+   ],
+   [
+    151.9,
+    246.3
+   ],
+   [
+    97.5,
+    245.5
+   ]
+  ],
+  "amountWords": [
+   [
+    288.4,
+    227.7
+   ],
+   [
+    683.5,
+    233.4
+   ],
+   [
+    683.2,
+    258.5
+   ],
+   [
+    286.6,
+    253.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    62.2,
+    368.1
+   ],
+   [
+    190.4,
+    369.5
+   ],
+   [
+    188.9,
+    386.6
+   ],
+   [
+    60.4,
+    385.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    238.5,
+    370.0
+   ],
+   [
+    395.4,
+    371.7
+   ],
+   [
+    394.5,
+    388.8
+   ],
+   [
+    237.1,
+    387.1
+   ]
+  ]
+ }
+}

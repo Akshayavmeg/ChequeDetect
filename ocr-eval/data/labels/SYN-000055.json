@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000055",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000055.png",
+ "tier": "clean",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 54,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.25,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "079380",
+  "accountNumber": "37390399280",
+  "routingNumber": "997906505",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Bright Path Tutoring",
+  "amountNumeric": "2833.56",
+  "amountWords": "Two thousand eight hundred thirty-three and 56/100",
+  "chequeDate": "2026-09-22"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1071.0,
+    39.9
+   ],
+   [
+    1148.0,
+    39.6
+   ],
+   [
+    1148.1,
+    63.6
+   ],
+   [
+    1071.1,
+    63.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    865.3,
+    109.8
+   ],
+   [
+    1004.3,
+    109.2
+   ],
+   [
+    1004.4,
+    140.2
+   ],
+   [
+    865.4,
+    140.8
+   ]
+  ],
+  "payeeName": [
+   [
+    254.6,
+    181.5
+   ],
+   [
+    578.6,
+    180.1
+   ],
+   [
+    578.8,
+    233.1
+   ],
+   [
+    254.8,
+    234.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    982.6,
+    186.3
+   ],
+   [
+    1081.6,
+    185.9
+   ],
+   [
+    1081.7,
+    215.9
+   ],
+   [
+    982.7,
+    216.3
+   ]
+  ],
+  "amountWords": [
+   [
+    54.9,
+    259.4
+   ],
+   [
+    701.9,
+    256.6
+   ],
+   [
+    702.1,
+    301.6
+   ],
+   [
+    55.1,
+    304.4
+   ]
+  ],
+  "bankName": [
+   [
+    46.6,
+    420.4
+   ],
+   [
+    345.6,
+    419.1
+   ],
+   [
+    345.8,
+    448.1
+   ],
+   [
+    46.8,
+    449.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    87.0,
+    496.3
+   ],
+   [
+    266.0,
+    495.5
+   ],
+   [
+    266.1,
+    519.5
+   ],
+   [
+    87.1,
+    520.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    333.0,
+    495.2
+   ],
+   [
+    553.0,
+    494.2
+   ],
+   [
+    553.1,
+    518.2
+   ],
+   [
+    333.1,
+    519.2
+   ]
+  ]
+ }
+}

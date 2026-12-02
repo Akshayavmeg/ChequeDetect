@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000254",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000254.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 253,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 3.79,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 40,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "91833",
+  "accountNumber": "2181017094",
+  "routingNumber": "994751711",
+  "bankName": "Ironwood Savings and Loan",
+  "payeeName": "Apex Plumbing LLC",
+  "amountNumeric": "4016.79",
+  "amountWords": "Four thousand sixteen and 79/100",
+  "chequeDate": "2026-10-28"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "hard",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    279.7,
+    56.9
+   ],
+   [
+    623.5,
+    37.8
+   ],
+   [
+    624.1,
+    68.3
+   ],
+   [
+    280.5,
+    87.5
+   ]
+  ],
+  "chequeNumber": [
+   [
+    109.6,
+    72.9
+   ],
+   [
+    149.2,
+    70.7
+   ],
+   [
+    149.6,
+    86.0
+   ],
+   [
+    110.1,
+    88.2
+   ]
+  ],
+  "chequeDate": [
+   [
+    653.2,
+    97.2
+   ],
+   [
+    786.0,
+    89.7
+   ],
+   [
+    786.4,
+    110.0
+   ],
+   [
+    653.6,
+    117.5
+   ]
+  ],
+  "payeeName": [
+   [
+    157.9,
+    181.8
+   ],
+   [
+    365.0,
+    170.1
+   ],
+   [
+    365.8,
+    203.5
+   ],
+   [
+    158.9,
+    215.2
+   ]
+  ],
+  "amountNumeric": [
+   [
+    128.9,
+    259.1
+   ],
+   [
+    222.6,
+    253.7
+   ],
+   [
+    223.1,
+    271.1
+   ],
+   [
+    129.4,
+    276.5
+   ]
+  ],
+  "amountWords": [
+   [
+    312.0,
+    244.3
+   ],
+   [
+    583.7,
+    228.7
+   ],
+   [
+    584.2,
+    250.4
+   ],
+   [
+    312.6,
+    266.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    112.1,
+    400.6
+   ],
+   [
+    230.0,
+    393.7
+   ],
+   [
+    230.5,
+    411.0
+   ],
+   [
+    112.7,
+    417.9
+   ]
+  ],
+  "accountNumber": [
+   [
+    274.6,
+    391.1
+   ],
+   [
+    410.4,
+    383.2
+   ],
+   [
+    410.9,
+    400.5
+   ],
+   [
+    275.1,
+    408.4
+   ]
+  ]
+ }
+}

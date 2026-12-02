@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000031",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000031.png",
+ "tier": "clean",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 30,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.23,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "025277",
+  "accountNumber": "808882082934",
+  "routingNumber": "993352182",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Priya Murphy",
+  "amountNumeric": "60.10",
+  "amountWords": "Sixty and 10/100",
+  "chequeDate": "2026-10-19"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1071.1,
+    40.1
+   ],
+   [
+    1144.1,
+    39.8
+   ],
+   [
+    1144.2,
+    63.8
+   ],
+   [
+    1071.2,
+    64.1
+   ]
+  ],
+  "chequeDate": [
+   [
+    864.4,
+    111.9
+   ],
+   [
+    977.4,
+    111.5
+   ],
+   [
+    977.5,
+    141.5
+   ],
+   [
+    864.5,
+    141.9
+   ]
+  ],
+  "payeeName": [
+   [
+    255.6,
+    180.4
+   ],
+   [
+    464.6,
+    179.5
+   ],
+   [
+    464.8,
+    233.5
+   ],
+   [
+    255.8,
+    234.4
+   ]
+  ],
+  "amountNumeric": [
+   [
+    983.7,
+    187.5
+   ],
+   [
+    1026.7,
+    187.3
+   ],
+   [
+    1026.8,
+    217.3
+   ],
+   [
+    983.8,
+    217.5
+   ]
+  ],
+  "amountWords": [
+   [
+    54.9,
+    259.2
+   ],
+   [
+    233.9,
+    258.5
+   ],
+   [
+    234.1,
+    301.5
+   ],
+   [
+    55.1,
+    302.2
+   ]
+  ],
+  "bankName": [
+   [
+    46.6,
+    420.2
+   ],
+   [
+    310.6,
+    419.2
+   ],
+   [
+    310.7,
+    444.2
+   ],
+   [
+    46.7,
+    445.2
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.9,
+    496.0
+   ],
+   [
+    264.9,
+    495.3
+   ],
+   [
+    265.0,
+    519.3
+   ],
+   [
+    87.0,
+    520.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    332.9,
+    495.1
+   ],
+   [
+    571.9,
+    494.1
+   ],
+   [
+    572.0,
+    518.1
+   ],
+   [
+    333.0,
+    519.1
+   ]
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000035",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000035.png",
+ "tier": "clean",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 34,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.22,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "07328",
+  "accountNumber": "045967791388",
+  "routingNumber": "998588993",
+  "bankName": "Ironwood Savings and Loan",
+  "payeeName": "Harbor City Electric",
+  "amountNumeric": "3581.07",
+  "amountWords": "Three thousand five hundred eighty-one and 07/100",
+  "chequeDate": "2026-08-30"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    347.9,
+    33.0
+   ],
+   [
+    854.9,
+    35.0
+   ],
+   [
+    854.8,
+    77.0
+   ],
+   [
+    347.8,
+    75.0
+   ]
+  ],
+  "chequeNumber": [
+   [
+    98.9,
+    41.0
+   ],
+   [
+    156.9,
+    41.3
+   ],
+   [
+    156.8,
+    62.3
+   ],
+   [
+    98.8,
+    62.0
+   ]
+  ],
+  "chequeDate": [
+   [
+    894.6,
+    114.2
+   ],
+   [
+    1118.6,
+    115.0
+   ],
+   [
+    1118.5,
+    152.0
+   ],
+   [
+    894.5,
+    151.2
+   ]
+  ],
+  "payeeName": [
+   [
+    167.3,
+    195.3
+   ],
+   [
+    460.3,
+    196.5
+   ],
+   [
+    460.1,
+    242.5
+   ],
+   [
+    167.1,
+    241.3
+   ]
+  ],
+  "amountNumeric": [
+   [
+    117.9,
+    298.1
+   ],
+   [
+    255.9,
+    298.6
+   ],
+   [
+    255.8,
+    322.6
+   ],
+   [
+    117.8,
+    322.1
+   ]
+  ],
+  "amountWords": [
+   [
+    385.9,
+    293.2
+   ],
+   [
+    1000.9,
+    295.6
+   ],
+   [
+    1000.8,
+    337.6
+   ],
+   [
+    385.8,
+    335.2
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.1,
+    492.0
+   ],
+   [
+    263.1,
+    492.7
+   ],
+   [
+    263.0,
+    516.7
+   ],
+   [
+    85.1,
+    516.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    330.1,
+    492.9
+   ],
+   [
+    570.1,
+    493.9
+   ],
+   [
+    570.0,
+    517.9
+   ],
+   [
+    330.0,
+    516.9
+   ]
+  ]
+ }
+}

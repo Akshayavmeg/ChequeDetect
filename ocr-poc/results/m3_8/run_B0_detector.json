@@ -1,0 +1,14 @@
+{
+ "protocol": "M3.8-1",
+ "run": "B0_detector",
+ "failures": {},
+ "load_s": 2.8,
+ "latency_s": {
+  "n": 82,
+  "mean": 3.478,
+  "median": 3.269,
+  "p95": 4.879,
+  "max": 9.188
+ },
+ "peak_rss_mb": 1321
+}

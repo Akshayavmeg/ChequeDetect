@@ -1,0 +1,175 @@
+{
+ "protocol": "DUALOCR-1",
+ "frozen_on": "2026-11-30",
+ "environment": {
+  "experimental_container_image": "massmutual-ocr-poc (image id 97d10802113d)",
+  "production_image_not_used": "docker-ai-service (15591686bdb0)",
+  "python": "3.11.18",
+  "paddleocr": "3.7.0",
+  "paddlepaddle": "3.3.1",
+  "paddlex": "3.7.2",
+  "numpy": "2.3.5",
+  "pillow": "13.0.0",
+  "opencv-contrib-python": "4.10.0.84",
+  "container_limits": "--network none --memory 3g --memory-swap 3g, 2 threads, oneDNN off"
+ },
+ "models": {
+  "prod_det": {
+   "config.json": "7ac1c33f377ba58561f4b89d3180b6add2b7c5c60a4edac90fa4e0ceccdc6665",
+   "inference.json": "05feef1acb00aa4cd7362b15f7f501fc4f99d7b1fa73c1c871e0c7b1504b0f5c",
+   "inference.pdiparams": "afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b",
+   "inference.yml": "98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699"
+  },
+  "prod_rec": {
+   "config.json": "6df1587ae056f0b987125fc894b17f62ae3a12644fa2488d108f19377da9c1a8",
+   "inference.json": "24587345250c7332d0fc6f9a44e794d078cdaeb64c302fef906f325619de2569",
+   "inference.pdiparams": "2460da90875937c94db97eba74ae3d9e5d4c4c57c42f1f41531c09a26bcc771a",
+   "inference.yml": "5dfeb2777f6d0db8177d8128a8acfcf6e6276dc4ac73ea3bf0dc06d6a5e85d8e"
+  },
+  "en_rec": {
+   "config.json": "16103ac291a82fca50f0bb000d62a4b8168f6042f03c89c44cf32f241d1eb1f2",
+   "inference.json": "fd1b6ec722ea841a72d3ba43e527df1d1066d5d7808e0503ee3eec7265188753",
+   "inference.pdiparams": "3ec8a97ed6cefe8568d3e2ee90bb193299b566a7661aa4fd52d224b96b59f66b",
+   "inference.yml": "27e91d0582f40168aa218303c76e184bc78fa7a5d105aad0cfbad8458b441067"
+  },
+  "PP-OCRv6_small_rec": {
+   "commit": "bd619643acac4b9650c040234da8d944476ee3f1",
+   "inference.json": "f0bf53c853937a917affdd74467472167727f8ab0f0f7bded01c4a16c27e46e6",
+   "inference.pdiparams": "406e1e689c9a7fbb04178007a3fe10cf852afe7bf8bb3bc6dbb9d532b13bd907",
+   "inference.yml": "ab078671bb49f06228eadccd34f1bb501e157f7a047095ffb943ba81512c77d1"
+  },
+  "PP-OCRv6_small_det": {
+   "commit": "106c97591b235f607453300d9fc8c1cad1b25488",
+   "inference.json": "89240f689a4a77aad75ef55a8df0a15c8e1d4980a327d17e58f24bbadde5aeab",
+   "inference.pdiparams": "5043d4ccc8d63402ccea8feefcee4db57077431a873e78d2191836a178a492da",
+   "inference.yml": "193f435274bf9f0b5f71a929bbfbcf148282df7e633b34e7c373e8f44741b516"
+  },
+  "production_baked_in_image_verified_identical": {
+   "image": "docker-ai-service 15591686bdb0",
+   "checked": "2026-11-30",
+   "PP-OCRv5_mobile_rec/inference.pdiparams": "2460da90875937c94db97eba74ae3d9e5d4c4c57c42f1f41531c09a26bcc771a",
+   "PP-OCRv5_mobile_det/inference.pdiparams": "afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b"
+  },
+  "licenses": {
+   "PP-OCRv5 and PP-OCRv6": "Apache-2.0 (v6 per Hugging Face model metadata)"
+  }
+ },
+ "scripts_pinned": {
+  "ai-service/app/ocr/extract.py": "ebef9fabd1eb44a3fd9948bf27223e2f0566c056e72445c39decfc19462da7b7",
+  "ai-service/app/ocr/rules.py": "65db07d63458d98905b0bf50ad5d7eddbac2e265011f888ef6c67eacdd82faf2",
+  "ai-service/app/ocr/engine.py": "989c0d95b2f0c51d8db36fb519d28a570050b5acb996c2bcdbd9f0394a9e9767",
+  "ocr-poc/scripts/m38_common.py": "4f012c775bd0fd19857e2529507a4e0bc9080fac6d9773d7d5af0cb2df16c388",
+  "ocr-poc/scripts/m38_run.py": "4c8429ccbf9e0ff595ee80cdef567a730151faa23162127b2ae3c2ff74fc0542",
+  "ocr-poc/scripts/m38_score.py": "6cd3ff8d21cd3614c0bbb8c8ecae3b18798d1a669652778af491062c6f64b500",
+  "ocr-poc/scripts/eval30_score.py": "b43a1e8e8e93fff4f1f9b4dbbc013a660f2453971bfa43426254830564f05f39",
+  "ocr-poc/scripts/eval30_common.py": "fa03e30dd5d6cdf2c9324676b7e0c58679b6a62a1e7bab605d48abe22c52212a",
+  "ocr-poc/scripts/hybrid_ocr.py": "d4a68656b49ee5a6435e9736c67c3a9da585e2bb50dfc26397b7714f0fe57d3f",
+  "ocr-poc/scripts/idrbt_text_lib.py": "87b2998adcb5ea6e6933388cda204b274e1a77d8a42e0be03020340766028647",
+  "ocr-poc/scripts/run_m38.sh": "e86650f4a733ec47e7b3dce85bb8e7bb22023e0fb9afab8477629c2cbf9fff08"
+ },
+ "data": {
+  "split_file": {
+   "path": "ocr-poc/results/idrbt/proposed_split.json",
+   "sha256": "d1d5a49e521e057b782987aa3307908604077db1dbcebfbdc41fe9d3185fb986",
+   "dev_n": 82,
+   "sealed_n": 30,
+   "freeze_record": "SPLIT_FREEZE.json"
+  },
+  "ground_truth": {
+   "path": "C:/Users/aksha/datasets/idrbt-groundtruth-dev40/dev40_ground_truth.csv",
+   "sha256": "db6acfcd97607b8f64bd1e423041e263b8a91fea134d1ea89d08cb19b7d022eb",
+   "rows": 40
+  },
+  "selection": {
+   "path": "dev40_selection.json",
+   "sha256": "34c4750235ec4468b93394a3c1ed3d9b48bb36e5b7f2b711a558f302a01433e1"
+  },
+  "annotation_csv": {
+   "path": "C:/Users/aksha/datasets/idrbt/cheque_annotations.csv",
+   "sha256": "3ca819a5c8622aae258efa2de0d1609fb7e49d2edd5676e2fb1734d20e92a494",
+   "use": "box coordinates only; its own train/validation/test column is ignored"
+  },
+  "dataset_manifest": {
+   "path": "ocr-poc/results/idrbt/dataset_manifest.json",
+   "sha256": "44f298d7e93467e314725034a080b0c9de3d4542eaf05db855a732970f455af4"
+  },
+  "m38_crops_manifest": {
+   "path": "ocr-poc/results/m3_8/crops_manifest.json",
+   "sha256": "060e430ed1a45ba2744b6cfd2f64252ea04704b37d16ea9304aed2bbda00ae22",
+   "crops": 246
+  },
+  "m38_b0_polygons": {
+   "path": "C:/Users/aksha/datasets/idrbt-m38/B_polygons.jsonl",
+   "sha256": "6db8d37a6f10f3c1609bd7f212e9aaacbdc2e2f0210131309dd0ab962ac4afcd",
+   "images": 82,
+   "regions": 2937
+  },
+  "m38_reference_outputs_for_determinism_check": {
+   "A_en_mobile.jsonl": "359f2bc0afe62a309e860b8b5b9aff0207d2fe33a79734317a668693f2c3dca8",
+   "A_v6_small.jsonl": "9921d6747045a9f31449c6fa1d117ebdb6027ba8a2b342893de89ee0eeed16b3",
+   "B_en_mobile.jsonl": "7a1e78baa171210e5a73b12b0ef7890ca2d81f7320cc2638e3aff20cd652dba8",
+   "B_v6_small.jsonl": "812e5a94614f24d9255843e3181b7acc75479a0d024288c54235f258a6cf459f"
+  },
+  "warmup_image": {
+   "file": "Cheque 083660.tif",
+   "sha256": "9a21c80b65964338975b2bf754351da25750769c1e741995d51395edc6d9bead",
+   "note": "dev image outside the 40; output discarded"
+  },
+  "labelled_dev_images": {
+   "Cheque 083655.tif": "552f167a35157f6bd76745ac58f141f1eab80ceba08518c449fe9add9e205322",
+   "Cheque 083656.tif": "75e3a3a5a13615e657e99226553e057a54e41cf8623b9028bbb5d8d173aaf71c",
+   "Cheque 083658.tif": "96a118f01701cd05acee0b37a015567dacfcd77b12cdc3007932498ad3698d7f",
+   "Cheque 083659.tif": "d5a319b38cfe372e2ecfb652ef3fe1673e66984cdd7019c0c99896eef9ad172d",
+   "Cheque 100828.tif": "14d18af6d8ae68a625ec7f4246a7f15d451b813e6be73b99cd869e40eea6419a",
+   "Cheque 100829.tif": "8a3b5559de57178fea4e2cf455350b7f09af977f9aa87f37c2731338f3780c81",
+   "Cheque 100835.tif": "eee04c4d7588a00a4d1841fd052a205e5611fd1dac1f565021c2b15d93982910",
+   "Cheque 120611.tif": "fc206cf5ee8040fb3099bc908abcb1d1ab6787d1615f3d215dda190c51d78922",
+   "Cheque 120616.tif": "de882fa4c92b62f2826e26f3b6ef8a9d218564059da6447dee69706b2038c1e6",
+   "Cheque 309061.tif": "7fc8678498022edf330a3917809b0fca949086885deb4e173b77dbc1c5abce1e",
+   "Cheque 309063.tif": "d90bfb6886cce08debffe0628f4eaabcc8a98c60a469371e0efde5f56f07a1a8",
+   "Cheque 309073.tif": "48c79423471412f94f222a0c6e4eb1586fa2a82a69f87f9f01b86baaf512bc11",
+   "Cheque 309076.tif": "3c9736f8603e17f3a7209d138411c8dd5e699e19fcf9135c45f7140ec4805bae",
+   "Cheque 309079.tif": "7243a07d3362e7f3b1d6129684da011cc22c362dd16600a1abe847aa7680dca6",
+   "Cheque 309080.tif": "7103b51dc08d4d12130e9213c703146d4f30e790f73d754644d999b951089be0",
+   "Cheque 309086.tif": "8609f074b8a5b6df6e32e65e51a0b6b98de26b24e9510c3e4ce34dcdc837a6c0",
+   "Cheque 309089.tif": "832fbe0c3bae332f74f3dcc3d8f33084484c8e019b6d3033ff65813afcf4b9f9",
+   "Cheque 309091.tif": "8a9b1c200a51eaf0d7e0f1beb60035d893eb23367fc653cd857b6cd3bebb9e3b",
+   "Cheque 309095.tif": "6a26cbc87a941dfe2491d136d5e8f7a62dc4ae101385dd3aa9963bc04f3e4ff0",
+   "Cheque 309098.tif": "c5696d7a71e4d4cdce8d876b0fbb0b3bdc6c48a5a35b0b60b33240ae94b8fb16",
+   "Cheque 309100.tif": "c65f7b4b7c5e812fa7481db633e3ff34843ab152573dd7609d154bdaef906c32",
+   "Cheque 309101.tif": "4c5f8e5c129b45e1d4effa64d9a61eb59ddbaf4a5eca4ec2b76552d0408aaa97",
+   "Cheque 309109.tif": "9f9d7ddc4c602ff56dc663522fcc10fa1c1979b1ed113204040495691ff4a32f",
+   "Cheque 309112.tif": "8d7e9852577a8a9589b4bc5c294ac3755a66b33d26b77aefb6da9dc3022610a3",
+   "Cheque 309114.tif": "9b663fc77b32cf6c4113f0335e523d6d514c4c975d231188b23aeb46861f4981",
+   "Cheque 309117.tif": "fe616a7a860dd49872cb0c334d2e231549ca41d53bbd1a1f09615b867d5dfb7a",
+   "Cheque 309119.tif": "82d53a48fca7b39101c02dbc02fa53e7199f04fbd87f1b71147d2e8ea04df22a",
+   "Cheque 309121.tif": "e0da57643cd77456a4190f56f0f8a2e43bcce910766ab456eec71712bc2399d3",
+   "Cheque 309122.tif": "b418a86848a08135e5d4ccaf45ea6a75ff30dff4edf5f7af2e55584c0cc94a57",
+   "Cheque 309128.tif": "6566975b19137df62e2a143557d304038488bbdd245c121b671238206fc9ed6a",
+   "Cheque 309129.tif": "a7b8c9ba4d3c5ca4a1f30f0265c8224da1e8934aee2f46ba7deea1cff0e7e7f0",
+   "Cheque 309130.tif": "02a7ad764a8782aa09dd86d0771f1d5f736e628788d6ed1fc281df47961f5f3c",
+   "Cheque 309131.tif": "267613e4d3ca61a00a4f5da820bcec75714213b9bb40b4f3950ca056f9ffa4cb",
+   "Cheque 309137.tif": "769ea65ba80fda10cf97979283a19f33742a1249d5d151b21d3ea25f5bd8586d",
+   "Cheque 309144.tif": "b4ca0f77d119972f6fd58b8b90385b03d80fdf8f369823904cf6d8d467bdaf7c",
+   "Cheque 309148.tif": "80575ee3f9822f2290e5b17f7ccda85c3c19737f98d544df14627ca73343a2eb",
+   "Cheque 309151.tif": "9057bd1c83d5399ee3b63deacc6d34744b47194f14ef5427f349a3d705e4a4af",
+   "Cheque 309153.tif": "5a0555865ad61da17701b29ba03224e9197ea53ac1c49426a59eed0b680048d2",
+   "Cheque 309157.tif": "f86a8abdc552292e00e77dbbdab2ead6df04b2f8f77e2d0339236999c02a4346",
+   "Cheque 309159.tif": "e553137670a903edb97069f2a88d6b42d5b851dc9277e97a9e922db49d6b016e"
+  },
+  "dev_images_not_in_the_40_for_regression_only": 42
+ },
+ "excluded": "The sealed 30 test images (listed in proposed_split.json under \"test\") are never accessed.",
+ "expected_scorable_n": {
+  "payee": 35,
+  "amount_figures": 38,
+  "amount_words": 32,
+  "date": 40,
+  "cheque_number": 82
+ },
+ "bootstrap": {
+  "seed": 20261202,
+  "resamples": 10000
+ },
+ "raw_output_folder": "C:/Users/aksha/datasets/idrbt-dualocr (outside OneDrive; must not exist or must be empty before the first run)"
+}
