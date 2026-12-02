@@ -2,7 +2,8 @@ import { useCallback, useEffect, useState } from 'react'
 import { ShieldAlert } from 'lucide-react'
 import { useAuth } from '../auth/AuthContext'
 import { DecisionPanel } from '../components/DecisionPanel'
-import { FraudEvidencePanel } from '../components/FraudEvidencePanel'
+import { FraudWorkspace } from '../components/FraudWorkspace'
+import { useSearchParams } from 'react-router-dom'
 import { Button } from '../components/ui/Button'
 import { Card, CardHeader } from '../components/ui/Card'
 import { EmptyState } from '../components/ui/EmptyState'
@@ -19,6 +20,9 @@ export function FraudAnalysisPage() {
   const [error, setError] = useState<string | null>(null)
   const [loading, setLoading] = useState(true)
   const [selected, setSelected] = useState<ChequeRecord | null>(null)
+  const [params] = useSearchParams()
+  const wanted = params.get('cheque')
+  const caseId = params.get('case')
 
   const load = useCallback(async () => {
     if (!token) return
@@ -39,11 +43,14 @@ export function FraudAnalysisPage() {
   }, [load])
 
   const analysable = records?.content.filter((c) => c.status === 'OCR_COMPLETED') ?? []
+  useEffect(() => { // arriving from Validation: open the cheque named in the link
+    if (wanted && records && !selected) { const c = records.content.find((x) => x.chequeId === wanted); if (c) setSelected(c) }
+  }, [wanted, records, selected])
   const canRun = canRunFraudAnalysis(user?.role)
 
   return (
     <div className="space-y-6">
-      <PageHeader icon={ShieldAlert} title="Fraud Analysis" subtitle="An investigation aid. Findings are facts, uncalibrated indicators and inconclusive results. They are not proof of fraud and they are not a decision." />
+      <PageHeader icon={ShieldAlert} title="Fraud Detection" subtitle="Tampering, duplicate cheque, signature mismatch and unusual patterns. An investigation aid. Findings are facts, uncalibrated indicators and inconclusive results. They are not proof of fraud and they are not a decision." />
 
       <Card>
         <CardHeader title="Cheques ready for analysis" />
@@ -73,7 +80,7 @@ export function FraudAnalysisPage() {
       {selected && token && (
         <Card>
           <CardHeader title={`Analysis: ${selected.originalFilename}`} />
-          <FraudEvidencePanel key={selected.chequeId} chequeId={selected.chequeId} token={token} canRun={canRun} />
+          <FraudWorkspace key={selected.chequeId} chequeId={selected.chequeId} token={token} canRun={canRun} caseId={caseId} />
         </Card>
       )}
 

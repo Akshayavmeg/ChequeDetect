@@ -569,7 +569,7 @@ export async function selectEnhancePayee(token: string, chequeId: string, body: 
 // A review outcome records the reviewer's assessment only: nothing is approved, rejected or paid. 'Not detected, needs review' is never proof that a field is absent.
 
 export type ReviewStatus = 'PENDING' | 'IN_REVIEW' | 'COMPLETED'
-export type ReviewOutcome = 'REVIEWED_NO_CONCERN' | 'CONCERN_RECORDED' | 'ESCALATED' | 'UNRESOLVED_DISPUTED' | 'APPROVED' | 'REJECTED'
+export type ReviewOutcome = 'REVIEWED_NO_CONCERN' | 'CONCERN_RECORDED' | 'ESCALATED' | 'UNRESOLVED_DISPUTED' | 'APPROVED' | 'REJECTED' | 'RETURNED_FOR_CORRECTION'
 
 export interface ReviewCaseSummary {
   caseId: string
@@ -817,5 +817,58 @@ export interface SignatureAnalysis {
 export async function runSignatureAnalysis(token: string, chequeId: string): Promise<SignatureAnalysis> {
   const res = await fetch(`${API_BASE}/cheques/${chequeId}/signature-analysis`, { method: 'POST', headers: { Authorization: `Bearer ${token}` } })
   if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Signature analysis could not be completed.'))
+  return res.json()
+}
+
+// ---- funds availability, deletion, assessment reports ---------------------------------------------------------------------
+export interface FundsAvailability {
+  chequeId: string
+  status: 'SUFFICIENT_FUNDS' | 'INSUFFICIENT_FUNDS' | 'NOT_AVAILABLE' | 'INCONCLUSIVE'
+  chequeNumber: string | null
+  referenceChequeNumber: string | null
+  chequeAmount: number | null
+  amountBasis: string
+  amountLowConfidence: boolean | null
+  availableBalance: number | null
+  difference: number | null
+  shortfall: number | null
+  referenceSource: string | null
+  balanceImportedAt: string | null
+  reasons: string[]
+  notice: string
+}
+
+/** Cheque amount against the MOCK reference balance of the same cheque number. Read-only; never a fraud signal. */
+export async function getFundsAvailability(token: string, chequeId: string): Promise<FundsAvailability> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/funds-availability`, { headers: { Authorization: `Bearer ${token}` } })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not load funds availability.'))
+  return res.json()
+}
+
+/** Global soft delete by the operator who uploaded the cheque. */
+export async function deleteCheque(token: string, chequeId: string, reason?: string): Promise<void> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}`, { method: 'DELETE', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ reason: reason?.trim() || null }) })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not delete the cheque.'))
+}
+
+export interface ReportSummary { reportId: string; chequeId: string; caseId: string | null; version: number; submittedBy: string; submittedAt: string; operatorComment: string | null }
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export interface AssessmentReportFull { summary: ReportSummary; report: any }
+
+export async function submitAssessmentReport(token: string, chequeId: string, comment?: string): Promise<ReportSummary> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/assessment-reports`, { method: 'POST', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ comment: comment?.trim() || null }) })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not submit the report.'))
+  return res.json()
+}
+
+export async function listAssessmentReports(token: string, chequeId: string): Promise<ReportSummary[]> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/assessment-reports`, { headers: { Authorization: `Bearer ${token}` } })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not load the reports.'))
+  return res.json()
+}
+
+export async function getAssessmentReport(token: string, chequeId: string, version: number): Promise<AssessmentReportFull> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/assessment-reports/${version}`, { headers: { Authorization: `Bearer ${token}` } })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not load the report.'))
   return res.json()
 }

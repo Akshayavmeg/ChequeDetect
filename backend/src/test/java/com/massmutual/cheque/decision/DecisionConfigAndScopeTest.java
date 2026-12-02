@@ -59,7 +59,7 @@ class DecisionConfigAndScopeTest {
         assertThat(p.getProperty("app.decision.required-confirmations[0]")).isEqualTo("ACCOUNT_NUMBER");
         assertThat(p.getProperty("app.decision.required-confirmations[3]")).isEqualTo("AMOUNT");
         assertThat(p.getProperty("app.decision.required-fraud-modules[0]")).isNull();
-        for (String module : List.of("TAMPERING", "DUPLICATE", "SIGNATURE", "PATTERNS", "ANOMALY")) assertThat(p.getProperty("app.fraud.modules." + module)).as("no unapproved module is enabled: " + module).isEqualTo("false");
+        for (String module : List.of("TAMPERING", "DUPLICATE", "SIGNATURE", "PATTERNS", "ANOMALY")) assertThat(p.getProperty("app.fraud.modules." + module)).as("no unapproved module is enabled: " + module).isEqualTo(List.of("TAMPERING", "DUPLICATE", "SIGNATURE").contains(module) ? "true" : "false"); // those three were enabled on the owner's explicit instruction (2026-12-03); PATTERNS and ANOMALY stay off
         for (String rule : List.of("CHEQUE_DATE", "CHEQUE_SERIES", "ACCOUNT_STATUS", "DUPLICATE")) assertThat(p.getProperty("app.validation.policy-confirmed." + rule)).as(rule).isEqualTo("false");
     }
 

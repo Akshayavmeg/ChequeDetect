@@ -62,9 +62,15 @@ public class ReferenceDataImporter {
             if ("DEVELOPMENT".equals(split)) dev++;
             if ("SEALED_TEST".equals(split)) sealed++;
             String acctStatus = accountStatus(text(r, m.accountStatus()));
+            java.math.BigDecimal balance = balance(text(r, m.balance()));
             if (repo.existsBySourceDatasetAndSourceFilename(dataset, file)) {
-                // already imported: only the account status may be filled in / refreshed (nothing else of a historical record is ever changed)
-                repo.findBySourceDatasetAndSourceFilename(dataset, file).ifPresent(e -> { if (acctStatus != null && !acctStatus.equals(e.getAccountStatus())) { e.setAccountStatus(acctStatus); repo.save(e); } });
+                // already imported: only the account status and the mock balance may be filled in / refreshed (nothing else of a historical record is ever changed); repeating the import adds no rows
+                repo.findBySourceDatasetAndSourceFilename(dataset, file).ifPresent(e -> {
+                    boolean changed = false;
+                    if (acctStatus != null && !acctStatus.equals(e.getAccountStatus())) { e.setAccountStatus(acctStatus); changed = true; }
+                    if (balance != null && (e.getBalance() == null || e.getBalance().compareTo(balance) != 0)) { e.setBalance(balance); changed = true; }
+                    if (changed) repo.save(e);
+                });
                 present++;
                 continue;
             }
@@ -75,6 +81,7 @@ public class ReferenceDataImporter {
                     clean(r, m.words(), unc, nv), date, clean(r, m.chequeNumber(), unc, nv), clean(r, m.bank(), unc, nv), upper(clean(r, m.ifsc(), unc, nv)),
                     text(r, m.status()), flags(unc, nv), mapper.writeValueAsString(new LinkedHashMap<>(r)));
             rec.setAccountStatus(acctStatus);
+            rec.setBalance(balance);
             repo.save(rec);
             inserted++;
         }
@@ -117,6 +124,15 @@ public class ReferenceDataImporter {
         if (v == null) return null;
         String u = v.trim().toUpperCase(java.util.Locale.ROOT);
         return u.equals("ACTIVE") || u.equals("CLOSED") || u.equals("BLOCKED") || u.equals("INACTIVE") ? u : null;
+    }
+
+    /** A plain non-negative rupee amount (thousands separators tolerated); anything else is not a usable balance. */
+    private static java.math.BigDecimal balance(String v) {
+        if (v == null) return null;
+        try {
+            java.math.BigDecimal b = new java.math.BigDecimal(v.trim().replace(",", ""));
+            return b.signum() < 0 ? null : b.setScale(2, java.math.RoundingMode.HALF_UP);
+        } catch (NumberFormatException e) { return null; }
     }
 
     private static String upper(String v) { return v == null ? null : v.toUpperCase(java.util.Locale.ROOT); }

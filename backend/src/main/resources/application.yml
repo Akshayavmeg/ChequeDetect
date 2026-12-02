@@ -104,10 +104,12 @@ app:
   fraud:
     # M6 fraud analysis. EVERY module ships DISABLED: enabling one needs evaluation evidence and explicit approval (design F-12).
     # All thresholds are unvalidated assumptions: there is no labelled data and no base rate behind them.
+    # Enabled on the project owner's explicit instruction (2026-12-03): TAMPERING (a labelled image-forensics BASELINE, not a trained model; strength stays capped at WEAK), DUPLICATE (shows the M5 duplicate
+    # facts) and SIGNATURE (locate + quality; the comparison itself is the separate signature-analysis service). PATTERNS and ANOMALY stay OFF: Unusual Patterns is intentionally idle.
     modules:
-      TAMPERING: false
-      DUPLICATE: false
-      SIGNATURE: false
+      TAMPERING: true
+      DUPLICATE: true
+      SIGNATURE: true
       PATTERNS: false
       # M7 anomaly module (detectors A1/A2/A4/A5 exist but are unevaluated). Ships DISABLED; enabling needs evaluation evidence and explicit approval.
       ANOMALY: false

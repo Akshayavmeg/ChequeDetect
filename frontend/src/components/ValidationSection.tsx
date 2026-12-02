@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { SixRuleCards } from './SixRuleCards'
-import { AlertCircle } from 'lucide-react'
+import { AlertCircle, ArrowRight } from 'lucide-react'
+import { Link, useInRouterContext } from 'react-router-dom'
 import { Button } from './ui/Button'
 import { getValidation, runValidation, type ValidationRun } from '../lib/api'
 
@@ -10,6 +11,14 @@ interface Props {
   canRun: boolean
   /** Changes whenever a confirmation changed, so the stale marker is re-read. */
   refreshKey: number
+}
+
+/** The button is a plain link (works with or without a router context) to the Fraud Detection workspace for this cheque. */
+function ProceedToFraud({ chequeId }: { chequeId: string }) {
+  const inRouter = useInRouterContext()
+  const to = `/fraud-analysis?cheque=${encodeURIComponent(chequeId)}`
+  const cls = 'inline-flex items-center gap-2 rounded-md bg-primary px-5 py-2.5 text-sm font-semibold text-white hover:opacity-90'
+  return inRouter ? <Link to={to} className={cls}>Proceed to Fraud Detection <ArrowRight className="h-4 w-4" aria-hidden="true" /></Link> : <a href={to} className={cls}>Proceed to Fraud Detection</a>
 }
 
 export function ValidationSection({ chequeId, token, canRun, refreshKey }: Props) {
@@ -73,6 +82,7 @@ export function ValidationSection({ chequeId, token, canRun, refreshKey }: Props
       )}
       <SixRuleCards key={chequeId} chequeId={chequeId} token={token} run={run} refreshKey={refreshKey * 1000 + (run?.runNumber ?? 0)} />
       <p className="text-xs text-text-secondary">Validation results are not a fraud assessment or an approval decision.</p>
+      <div className="mt-3 flex justify-end"><ProceedToFraud chequeId={chequeId} /></div>
     </section>
   )
 }

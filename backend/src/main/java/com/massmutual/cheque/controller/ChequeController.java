@@ -45,6 +45,16 @@ public class ChequeController {
         return chequeService.list(page, size);
     }
 
+    public record DeleteRequest(String reason) {}
+
+    /** Global soft delete by the uploading Operator. The cheque disappears for every user and module; the audit trail is kept. */
+    @org.springframework.web.bind.annotation.DeleteMapping("/{id}")
+    @PreAuthorize("hasRole('OPERATOR')")
+    public ResponseEntity<Void> delete(@PathVariable UUID id, @org.springframework.web.bind.annotation.RequestBody(required = false) DeleteRequest body, Authentication authentication, HttpServletRequest request) {
+        chequeService.delete(id, body == null ? null : body.reason(), authentication.getName(), request.getRemoteAddr());
+        return ResponseEntity.noContent().build();
+    }
+
     @GetMapping("/{id}")
     public ChequeResponse get(@PathVariable UUID id) {
         return chequeService.get(id);

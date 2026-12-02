@@ -134,6 +134,7 @@ def test_pipeline_not_available_without_cheque_number_or_reference_or_model(lib)
 def test_pipeline_found_reference_without_model_gives_no_score(lib):
     out = analyze(np.full((1100, 2365, 3), 255, np.uint8), "083655", "30002010108841", lib, None)
     assert out["reference"]["status"] == "FOUND" and out["reference"]["chequeNumber"] == "083655" and out["comparison"]["status"] == "NOT_AVAILABLE" and out["comparison"]["similarityPercent"] is None
+    assert out["reference"]["image"].startswith("data:image/png;base64,")  # both signatures stay visible without a model
 
 
 MODELS = Path(__file__).resolve().parents[1] / "app" / "signature_analysis" / "models"

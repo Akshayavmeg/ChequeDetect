@@ -42,6 +42,13 @@ def analyze(image_bgr: np.ndarray, cheque_number: str | None, account_number: st
     rec = lib.records[names[0]] if status == "FOUND" else None
     out["reference"] = {"status": status, "chequeNumber": rec["chequeNumber"] if rec else None, "accountNumber": rec["accountNumber"] if rec else None, "count": len(names), "image": None, "specimen": None}
     out["comparison"] = {"status": "NOT_AVAILABLE", "similarityPercent": None, "similarity": None, "thresholds": None}
+    ref = None
+    if status == "FOUND":  # the reference is shown whether or not a trained model exists: a reviewer can still see both signatures
+        ref = cv2.imread(str(lib.path(names[0])))
+        if ref is None:
+            out["reference"]["status"] = "NOT_FOUND"; out["warnings"].append("REFERENCE_UNREADABLE")
+        else:
+            out["reference"].update({"image": _png_b64(ref), "specimen": names[0]})
     if status != "FOUND":
         out["warnings"].append({"NOT_AVAILABLE": "NO_CHEQUE_NUMBER", "NOT_FOUND": "NO_REFERENCE_FOR_CHEQUE", "AMBIGUOUS": "AMBIGUOUS_REFERENCE"}[status])
     if scorer is None:
@@ -53,9 +60,7 @@ def analyze(image_bgr: np.ndarray, cheque_number: str | None, account_number: st
     if ext.status != "EXTRACTED":
         out["warnings"].append("SIGNATURE_NOT_EXTRACTED")
         return out
-    ref = cv2.imread(str(lib.path(names[0])))
     if ref is None:
-        out["reference"]["status"] = "NOT_FOUND"; out["warnings"].append("REFERENCE_UNREADABLE")
         return out
     sim = scorer.similarity(scorer.embed(to_input(ext.crop_bgr)), scorer.embed(to_input(ref)))
     verdict = scorer.verdict(sim)
@@ -63,6 +68,5 @@ def analyze(image_bgr: np.ndarray, cheque_number: str | None, account_number: st
         verdict = "INCONCLUSIVE"; out["warnings"].append("POOR_QUALITY_SIGNATURE")
     if "OVERLAPS_PRINTED_TEXT_OR_BARCODE" in ext.warnings and verdict == "MATCH":
         verdict = "INCONCLUSIVE"; out["warnings"].append("CROP_OVERLAPS_PRINTED_TEXT")
-    out["reference"].update({"image": _png_b64(ref), "specimen": names[0]})
     out["comparison"].update({"status": verdict, "similarity": round(sim, 4), "similarityPercent": round(scorer.percent(sim), 1)})
     return out

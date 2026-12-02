@@ -40,6 +40,8 @@ public class ReferenceChequeRecord {
     @Column(name = "source_row", nullable = false, updatable = false, columnDefinition = "TEXT") private String sourceRow;
     /** ACTIVE / CLOSED / BLOCKED from the dataset's Account Status column (the only column that may be filled in after import). */
     @Column(name = "account_status") private String accountStatus;
+    /** MOCK reference balance from the dataset workbook (rupees). Not a bank-confirmed balance. */
+    @Column(name = "balance", precision = 18, scale = 2) private java.math.BigDecimal balance;
     @Column(name = "imported_at", nullable = false, updatable = false) private OffsetDateTime importedAt = OffsetDateTime.now();
 
     protected ReferenceChequeRecord() {}
@@ -64,11 +66,14 @@ public class ReferenceChequeRecord {
     public String getAmountWords() { return amountWords; }
     public String getChequeDate() { return chequeDate; }
     public String getChequeNumber() { return chequeNumber; }
+    public OffsetDateTime getImportedAt() { return importedAt; }
     public String getBankName() { return bankName; }
     public String getIfsc() { return ifsc; }
     public String getExtractionStatus() { return extractionStatus; }
     public String getUncertainFields() { return uncertainFields; }
     public String getAccountStatus() { return accountStatus; }
     public void setAccountStatus(String s) { this.accountStatus = s; }
+    public java.math.BigDecimal getBalance() { return balance; }
+    public void setBalance(java.math.BigDecimal b) { this.balance = b; }
     public String getSourceRow() { return sourceRow; }
 }

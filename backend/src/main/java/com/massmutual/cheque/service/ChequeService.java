@@ -110,6 +110,25 @@ public class ChequeService {
         return chequeRepository.findById(id).map(ChequeService::toResponse).orElseThrow(() -> new NotFoundException("Cheque not found."));
     }
 
+    /**
+     * Global soft delete. Only the Operator who uploaded the cheque may do it (the controller also requires the OPERATOR role). After this the cheque is "not found" for every user and every module;
+     * the stored file, the results and the audit trail are kept, and the deletion is audited with who, when and why.
+     */
+    @Transactional
+    public void delete(UUID id, String reason, String username, String ipAddress) {
+        Cheque c = chequeRepository.findById(id).orElseThrow(() -> new NotFoundException("Cheque not found."));
+        User u = userRepository.findByUsernameIgnoreCaseOrEmailIgnoreCase(username, username).orElseThrow(() -> new NotFoundException("User not found."));
+        if (!c.getUploadedBy().getId().equals(u.getId())) {
+            auditLogRepository.save(new AuditLog("CHEQUE", id, "CHEQUE_DELETE_DENIED", u.getId(), null, ipAddress));
+            throw new com.massmutual.cheque.exception.ApiException(org.springframework.http.HttpStatus.FORBIDDEN, "NOT_UPLOADER", "Only the operator who uploaded this cheque can delete it.");
+        }
+        String why = reason == null || reason.isBlank() ? null : reason.trim().replaceAll("\\p{Cntrl}", " ");
+        if (why != null && why.length() > 500) why = why.substring(0, 500);
+        if (chequeRepository.softDelete(id, java.time.OffsetDateTime.now(), u.getId(), why) != 1) throw new NotFoundException("Cheque not found.");
+        String detail = "{\"reason\":" + (why == null ? "null" : "\"" + why.replace("\\", "\\\\").replace("\"", "\\\"") + "\"") + ",\"filename\":\"" + sanitizeName(c.getOriginalFilename()).replace("\\", "\\\\").replace("\"", "\\\"") + "\"}";
+        auditLogRepository.save(new AuditLog("CHEQUE", id, "CHEQUE_DELETED", u.getId(), detail, ipAddress));
+    }
+
     private static ChequeResponse toResponse(Cheque c) {
         return new ChequeResponse(
                 c.getId(), c.getStatus(), c.getOriginalFilename(), c.getContentType(), c.getFileSizeBytes(), c.getUploadedBy().getUsername(), c.getUploadedAt());

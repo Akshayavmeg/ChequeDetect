@@ -17,6 +17,7 @@ export const ROUTE_ROLES = {
   manualReview: ['ADMIN', 'REVIEWER'],
   fraud: ALL_ROLES,
   signature: ALL_ROLES,
+  funds: ALL_ROLES,
   reports: ['ADMIN'],
   auditLogs: ['ADMIN'],
   users: ['ADMIN'],

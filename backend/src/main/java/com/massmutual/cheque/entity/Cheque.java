@@ -12,10 +12,13 @@ import jakarta.persistence.Table;
 import java.time.OffsetDateTime;
 import java.util.UUID;
 import org.hibernate.annotations.CreationTimestamp;
+import org.hibernate.annotations.SQLRestriction;
 
 /** Maps what upload (M2) and OCR processing state (M4) need. Validation columns are mapped by their own milestones. */
+/** A deleted cheque (deleted_at set by its uploader) is invisible to every query on this entity: lists, lookups, OCR, validation, fraud, funds and reports all behave as "not found". The row and its audit trail are kept. */
 @Entity
 @Table(name = "cheques")
+@SQLRestriction("deleted_at IS NULL")
 public class Cheque {
 
     @Id
@@ -83,4 +86,11 @@ public class Cheque {
     public String getStatus() { return status; }
     public OffsetDateTime getUploadedAt() { return uploadedAt; }
     public OffsetDateTime getOcrStartedAt() { return ocrStartedAt; }
+
+    @Column(name = "deleted_at", insertable = false, updatable = false) private OffsetDateTime deletedAt;
+    public OffsetDateTime getDeletedAt() { return deletedAt; }
+    @Column(name = "deleted_by", insertable = false, updatable = false) private UUID deletedBy;
+    @Column(name = "deletion_reason", insertable = false, updatable = false, length = 500) private String deletionReason;
+    public UUID getDeletedBy() { return deletedBy; }
+    public String getDeletionReason() { return deletionReason; }
 }

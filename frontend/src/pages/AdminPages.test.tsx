@@ -153,7 +153,7 @@ describe('Navigation and route access', () => {
   it('admin sidebar has its eight items in order (no Upload Cheque: an administrator does not process cheques) and each link navigates', async () => {
     m('listAuditLogs').mockResolvedValue({ content: [], page: 0, size: 25, totalElements: 0, totalPages: 0, actions: [] })
     renderAt('/', 'ADMIN')
-    const names = ['Overview', 'Cheque Processing', 'Manual Review', 'Fraud Analysis', 'Signature Analysis', 'Reports', 'Audit Logs', 'Users & Roles', 'Settings']
+    const names = ['Overview', 'Cheque Processing', 'Manual Review', 'Fraud Detection', 'Funds Availability', 'Signature Analysis', 'Reports', 'Audit Logs', 'Users & Roles', 'Settings']
     const links = within(await screen.findByLabelText('Primary')).getAllByRole('link').map((l) => l.textContent)
     expect(links).toEqual(names)
     await userEvent.click(screen.getByRole('link', { name: 'Audit Logs' }))

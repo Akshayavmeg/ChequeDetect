@@ -55,7 +55,7 @@ import tools.jackson.databind.ObjectMapper;
  */
 @Service
 public class ManualReviewService {
-    public static final Set<String> OUTCOMES = Set.of("REVIEWED_NO_CONCERN", "CONCERN_RECORDED", "ESCALATED", "UNRESOLVED_DISPUTED", "APPROVED", "REJECTED");
+    public static final Set<String> OUTCOMES = Set.of("REVIEWED_NO_CONCERN", "CONCERN_RECORDED", "ESCALATED", "UNRESOLVED_DISPUTED", "APPROVED", "REJECTED", "RETURNED_FOR_CORRECTION");
     static final Set<String> REASONS = Set.of("OPERATOR_REFERRAL", "REVIEWER_OPENED", "VALIDATION_FLAG", "DECISION_RECOMMENDATION", "OCR_REVIEW_RECOMMENDED", "OTHER");
     static final Set<String> DISPUTE_REASONS = Set.of("OCR_DISAGREEMENT", "DETECTION_MISSED", "ILLEGIBLE", "VALUE_MISMATCH", "OTHER");
     static final Set<String> RESOLUTIONS = Set.of("RESOLVED_BY_CONFIRMATION", "ACCEPTED_AS_UNREADABLE", "ESCALATED");
@@ -96,7 +96,7 @@ public class ManualReviewService {
         if (status == null || status.isBlank()) p = cases.findAllByOrderByOpenedAtDesc(pr);
         else if (!Set.of(ManualReviewCase.PENDING, ManualReviewCase.IN_REVIEW, ManualReviewCase.COMPLETED).contains(status)) throw bad("REVIEW_STATUS_INVALID", "Unknown status.");
         else p = mine ? cases.findByStatusAndAssignedToOrderByOpenedAtAsc(status, u.getId(), pr) : cases.findByStatusOrderByOpenedAtAsc(status, pr);
-        return p.stream().map(this::summary).toList();
+        return p.stream().filter(k -> cheques.existsById(k.getChequeId())).map(this::summary).toList(); // a deleted cheque's case leaves the queue
     }
 
     /** Cheques with finished OCR and no open case, with the reasons a person might want to look (read-only suggestions; nothing is opened automatically). */
@@ -115,6 +115,12 @@ public class ManualReviewService {
             if (!why.isEmpty()) out.add(new Suggested(c.getId(), c.getOriginalFilename(), c.getUploadedAt(), why));
         }
         return out;
+    }
+
+    /** The id of the open (not completed) case of a cheque, if any. */
+    @Transactional(readOnly = true)
+    public java.util.Optional<UUID> openCaseId(UUID chequeId) {
+        return cases.findFirstByChequeIdAndStatusNot(chequeId, ManualReviewCase.COMPLETED).map(ManualReviewCase::getId);
     }
 
     // ---- case lifecycle ------------------------------------------------------------------------------------------------------------------------
@@ -222,6 +228,7 @@ public class ManualReviewService {
             throw new ApiException(HttpStatus.CONFLICT, "REVIEW_PRECONDITIONS_NOT_MET", ("APPROVED".equals(outcome) ? "Approval" : "No-concern") + " cannot be recorded: " + String.join(", ", f.blockers()));
         }
         if ("REJECTED".equals(outcome) && (comment == null || comment.isBlank())) throw bad("REJECTION_REASON_REQUIRED", "A reason is required to reject a cheque.");
+        if ("RETURNED_FOR_CORRECTION".equals(outcome) && (comment == null || comment.isBlank())) throw bad("RETURN_REASON_REQUIRED", "Say what the operator must correct.");
         if ("UNRESOLVED_DISPUTED".equals(outcome) && f.openDisputes().isEmpty()) throw new ApiException(HttpStatus.CONFLICT, "NO_OPEN_DISPUTE", "UNRESOLVED_DISPUTED needs at least one open dispute.");
         String snapshot = mapper.writeValueAsString(evidenceSnapshot(f));
         return new TransactionTemplate(tx).execute(st -> {

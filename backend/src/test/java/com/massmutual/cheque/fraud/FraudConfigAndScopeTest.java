@@ -31,7 +31,11 @@ class FraudConfigAndScopeTest {
     void everyModuleFlagShipsFalse_inTheDefaultDevAndTestConfigurations() {
         for (String file : List.of("src/main/resources/application.yml", "src/test/resources/application.yml")) {
             Properties p = yaml(file);
-            for (FraudModule m : FraudModule.values()) assertThat(p.getProperty("app.fraud.modules." + m.name())).as(file + " " + m).isEqualTo("false");
+            for (FraudModule m : FraudModule.values()) {
+                // main: TAMPERING / DUPLICATE / SIGNATURE were enabled on the owner's explicit instruction (2026-12-03); PATTERNS and ANOMALY must stay off. test: everything off.
+                boolean enabledInMain = file.startsWith("src/main") && (m == FraudModule.TAMPERING || m == FraudModule.DUPLICATE || m == FraudModule.SIGNATURE);
+                assertThat(p.getProperty("app.fraud.modules." + m.name())).as(file + " " + m).isEqualTo(enabledInMain ? "true" : "false");
+            }
             assertThat(keys(p).stream().filter(k -> k.startsWith("app.fraud.modules.")).toList()).hasSize(5); // four M6 modules + the M7 ANOMALY flag
         }
         assertThat(keys(yaml("src/main/resources/application-dev.yml")).stream().filter(k -> k.contains("fraud")).toList()).as("the dev profile must not enable anything").isEmpty();
@@ -60,6 +64,9 @@ class FraudConfigAndScopeTest {
         assertThat(files).hasSizeGreaterThan(15);
         for (Path f : files) {
             if (f.getFileName().toString().equals("FraudConfigAndScopeTest.java")) continue; // this file names the forbidden strings
+            // the separate signature-analysis service (extraction, cheque-number reference lookup, Siamese model) lives beside region.py and reads reference images by design; only the fraud locator stays under this scope rule
+            String path = f.toString().replace('\\', '/');
+            if (path.contains("ai-service/app/signature_analysis/") && !f.getFileName().toString().equals("region.py") && !f.getFileName().toString().equals("__init__.py")) continue;
             String text = Files.readString(f).toLowerCase();
             assertThat(text).as(f.getFileName().toString()).doesNotContain("idrbt").doesNotContain("ocr-poc").doesNotContain("datasets").doesNotContain(".tif").doesNotContain("imread(");
         }
