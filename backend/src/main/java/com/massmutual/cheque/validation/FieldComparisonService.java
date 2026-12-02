@@ -154,7 +154,12 @@ public class FieldComparisonService {
         rows.add(hrow(hist.get("ACCOUNT_STATUS_DATASET"), Group.ACCOUNT, "CRITICAL", account));
         rows.add(hrow(hist.get("DATE_WINDOW_DATASET"), Group.CHEQUE_INFO, "HIGH", new Val(date.value(), date.basis(), date.unreadable(), false))); // the requested rule is exact: applied to the reading as given (basis still shown)
         rows.add(duplicateAccountRow(account, chequeId, l.cheque().getUploadedAt()));
-        rows.add(hrow(hist.get("PAYEE_DATASET"), Group.TRANSACTION, "HIGH", new Val(payee.value(), payee.basis(), payee.unreadable(), false)));
+        HistoricalComparison.Outcome pd = hist.get("PAYEE_DATASET");
+        if (payee.uncertain() && payee.value() != null && (pd.result() == Result.MATCH || pd.result() == Result.MISMATCH)) { // shown, never presented as confirmed
+            pd = new HistoricalComparison.Outcome(pd.code(), pd.label(), pd.result(), pd.reference(), pd.source(), pd.provenance(), pd.matchType(), pd.normalized(),
+                    "The extracted payee is a low-confidence OCR reading (unconfirmed): this comparison is shown as given, but a person should confirm the payee. " + pd.explanation());
+        }
+        rows.add(hrow(pd, Group.TRANSACTION, "HIGH", new Val(payee.value(), payee.basis(), payee.unreadable(), false)));
         rows.add(accountRow);
         rows.add(chequeNumber(number, acct, bank, src));
         rows.add(hrow(hist.get("CHEQUE_NUMBER_HISTORICAL"), Group.CHEQUE_INFO, "HIGH", number));

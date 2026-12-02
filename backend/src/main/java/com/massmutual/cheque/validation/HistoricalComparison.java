@@ -65,25 +65,30 @@ public class HistoricalComparison {
                 "NOT_VALID: " + (c.account() == null ? "the account number is missing or unreadable." : "the account number does not exist in the supplied dataset.") + note);
     }
 
-    // ---- payee: compared with the payee of the dataset records of the SAME account number ----------------------------------------------
+    // ---- payee: the reference payee is the one recorded for the SAME CHEQUE NUMBER (exact, spaces/hyphens removed, leading zeros kept; never the account number) ------
     /** Trim, collapse repeated spaces, case-insensitive; nothing else is changed. */
     static String payeeNorm(String s) { return s.trim().replaceAll("\\s+", " ").toLowerCase(Locale.ROOT); }
 
+    private static String chequeKey(String s) { return s == null ? null : s.replaceAll("[\\s-]", ""); }
+
     private Outcome payeeDataset(Cur c, List<ReferenceChequeRecord> all) {
-        String code = "PAYEE_DATASET", label = "Payee: supplied dataset";
-        String note = " A historical payee match does not establish beneficiary authorization, and a mismatch is not evidence of fraud.";
+        String code = "PAYEE_DATASET", label = "Payee: supplied dataset (by cheque number)";
+        String note = " A match means the extracted name agrees with the supplied cheque-specific reference; it does not establish beneficiary authorization or bank confirmation, and a mismatch is not evidence of fraud.";
         if (c.payee() == null || c.payee().isBlank()) return none(code, label, Result.NOT_AVAILABLE, "NOT_AVAILABLE", "The payee is missing or unreadable.");
-        if (c.account() == null) return none(code, label, Result.NOT_AVAILABLE, "NOT_AVAILABLE", "The account number is missing or unreadable, so no reference record can be found.");
-        List<ReferenceChequeRecord> recs = filter(all, r -> c.account().equals(r.getAccountNumber()) && r.getPayeeName() != null && !r.getPayeeName().isBlank());
-        if (recs.isEmpty()) return none(code, label, Result.NOT_AVAILABLE, "NOT_AVAILABLE", "No usable reference payee exists in the supplied dataset for this account number.", payeeNorm(c.payee()));
+        String key = chequeKey(c.seriesNumber());
+        if (key == null || key.isEmpty()) return none(code, label, Result.NOT_AVAILABLE, "NOT_AVAILABLE", "The cheque number is missing or unreadable, so no reference record can be found.", payeeNorm(c.payee()));
+        List<ReferenceChequeRecord> byNumber = filter(all, r -> key.equals(chequeKey(r.getChequeNumber())));
+        if (byNumber.isEmpty()) return none(code, label, Result.NOT_AVAILABLE, "NO_MATCH", "No record with this cheque number exists in the supplied dataset.", payeeNorm(c.payee()));
+        List<ReferenceChequeRecord> recs = filter(byNumber, r -> r.getPayeeName() != null && !r.getPayeeName().isBlank());
+        if (recs.isEmpty()) return out(code, label, Result.NOT_AVAILABLE, null, byNumber, "NO_MATCH", payeeNorm(c.payee()), "The dataset record for this cheque number has no usable payee (uncertain in the source)." + note);
         java.util.Map<String, ReferenceChequeRecord> distinct = new java.util.LinkedHashMap<>();
-        for (ReferenceChequeRecord r : recs) distinct.putIfAbsent(payeeNorm(r.getPayeeName()), r);
+        for (ReferenceChequeRecord r : recs) distinct.putIfAbsent(payeeNorm(r.getPayeeName()), r);  // duplicate records with the same payee collapse to one reference
         if (distinct.size() > 1) return out(code, label, Result.NOT_AVAILABLE, null, recs, "CONFLICT", payeeNorm(c.payee()),
-                "The dataset gives " + distinct.size() + " different payee names for this account number, so no single reference payee can be chosen." + note);
+                "The dataset gives " + distinct.size() + " different payee names for this cheque number, so no single reference payee can be chosen." + note);
         ReferenceChequeRecord ref = recs.get(0);
         boolean same = payeeNorm(c.payee()).equals(payeeNorm(ref.getPayeeName()));
         return out(code, label, same ? Result.MATCH : Result.MISMATCH, ref.getPayeeName(), recs, same ? "EXACT" : "NO_MATCH", payeeNorm(c.payee()) + " ⇄ " + payeeNorm(ref.getPayeeName()),
-                (same ? "VALID: the payee matches the reference payee for this account number." : "INVALID: the payee differs from the reference payee for this account number.") + note);
+                (same ? "VALID: the payee matches the reference payee recorded for this cheque number." : "INVALID: the payee differs from the reference payee recorded for this cheque number.") + note);
     }
 
     // ---- account status: the status column of the supplied dataset, looked up by the exact normalised account number -------------
