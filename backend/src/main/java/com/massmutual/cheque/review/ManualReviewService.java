@@ -55,7 +55,7 @@ import tools.jackson.databind.ObjectMapper;
  */
 @Service
 public class ManualReviewService {
-    public static final Set<String> OUTCOMES = Set.of("REVIEWED_NO_CONCERN", "CONCERN_RECORDED", "ESCALATED", "UNRESOLVED_DISPUTED");
+    public static final Set<String> OUTCOMES = Set.of("REVIEWED_NO_CONCERN", "CONCERN_RECORDED", "ESCALATED", "UNRESOLVED_DISPUTED", "APPROVED", "REJECTED");
     static final Set<String> REASONS = Set.of("OPERATOR_REFERRAL", "REVIEWER_OPENED", "VALIDATION_FLAG", "DECISION_RECOMMENDATION", "OCR_REVIEW_RECOMMENDED", "OTHER");
     static final Set<String> DISPUTE_REASONS = Set.of("OCR_DISAGREEMENT", "DETECTION_MISSED", "ILLEGIBLE", "VALUE_MISMATCH", "OTHER");
     static final Set<String> RESOLUTIONS = Set.of("RESOLVED_BY_CONFIRMATION", "ACCEPTED_AS_UNREADABLE", "ESCALATED");
@@ -218,9 +218,10 @@ public class ManualReviewService {
         if (comment != null && comment.length() > 1000) throw bad("REVIEW_COMMENT_INVALID", "The comment is limited to 1000 characters.");
         if (expectedVersion != null && expectedVersion != k0.getVersion()) throw new ApiException(HttpStatus.CONFLICT, "REVIEW_CONFLICT", "The case was changed by someone else. Reload and try again.");
         Freshness f = freshness(k0); // read outside the write transaction: an unavailable section must not poison it
-        if ("REVIEWED_NO_CONCERN".equals(outcome) && !f.noConcernAllowed()) {
-            throw new ApiException(HttpStatus.CONFLICT, "REVIEW_PRECONDITIONS_NOT_MET", "No-concern cannot be recorded: " + String.join(", ", f.blockers()));
+        if (("REVIEWED_NO_CONCERN".equals(outcome) || "APPROVED".equals(outcome)) && !f.noConcernAllowed()) { // approving never skips the M9 preconditions
+            throw new ApiException(HttpStatus.CONFLICT, "REVIEW_PRECONDITIONS_NOT_MET", ("APPROVED".equals(outcome) ? "Approval" : "No-concern") + " cannot be recorded: " + String.join(", ", f.blockers()));
         }
+        if ("REJECTED".equals(outcome) && (comment == null || comment.isBlank())) throw bad("REJECTION_REASON_REQUIRED", "A reason is required to reject a cheque.");
         if ("UNRESOLVED_DISPUTED".equals(outcome) && f.openDisputes().isEmpty()) throw new ApiException(HttpStatus.CONFLICT, "NO_OPEN_DISPUTE", "UNRESOLVED_DISPUTED needs at least one open dispute.");
         String snapshot = mapper.writeValueAsString(evidenceSnapshot(f));
         return new TransactionTemplate(tx).execute(st -> {

@@ -185,7 +185,7 @@ class ManualReviewIntegrationTest {
         UUID id = open(cheque(true), operator);
         call(post("/api/v1/manual-review/cases/" + id + "/claim"), reviewer, null, 200);
         assertThat(code(call(post("/api/v1/manual-review/cases/" + id + "/complete"), reviewer, Map.of("outcome", "UNRESOLVED_DISPUTED"), 409))).isEqualTo("NO_OPEN_DISPUTE");
-        assertThat(code(call(post("/api/v1/manual-review/cases/" + id + "/complete"), reviewer, Map.of("outcome", "APPROVED"), 400))).isEqualTo("REVIEW_OUTCOME_INVALID");
+        assertThat(code(call(post("/api/v1/manual-review/cases/" + id + "/complete"), reviewer, Map.of("outcome", "PAID"), 400))).isEqualTo("REVIEW_OUTCOME_INVALID");
         assertThat(code(call(post("/api/v1/manual-review/cases/" + id + "/complete"), reviewer, Map.of("outcome", "ESCALATED", "expectedVersion", 99), 409))).isEqualTo("REVIEW_CONFLICT");
         call(post("/api/v1/manual-review/cases/" + id + "/disputes"), reviewer, Map.of("field", "amount_words", "reason", "ILLEGIBLE"), 200);
         assertThat(code(call(post("/api/v1/manual-review/cases/" + id + "/disputes"), reviewer, Map.of("field", "amount_words", "reason", "ILLEGIBLE"), 409))).isEqualTo("FIELD_ALREADY_DISPUTED");
@@ -236,5 +236,55 @@ class ManualReviewIntegrationTest {
         assertThat(s.get(0).get("reasons").findValuesAsString("")).isNotNull();
         open(withOcr, operator);
         assertThat(call(get("/api/v1/manual-review/suggested"), reviewer, null, 200)).isEmpty();
+    }
+
+    // ---- Approve / Reject (reviewer decision) --------------------------------------------------------------------
+    @Test
+    void reviewerCanApproveAnEligibleCheque_andTheDecisionIsPersistedAndAudited() throws Exception {
+        UUID chq = cheque(true); UUID id = open(chq, operator);
+        call(post("/api/v1/manual-review/cases/" + id + "/claim"), reviewer, null, 200);
+        makeEvidenceFresh(chq);
+        JsonNode done = call(post("/api/v1/manual-review/cases/" + id + "/complete"), reviewer, Map.of("outcome", "APPROVED", "comment", "checked against the image"), 200);
+        assertThat(done.get("status").asString()).isEqualTo("COMPLETED");
+        assertThat(done.get("outcome").asString()).isEqualTo("APPROVED");
+        var row = cases.findById(id).orElseThrow();
+        assertThat(row.getOutcome()).isEqualTo("APPROVED");
+        assertThat(row.getCompletedAt()).isNotNull();
+        assertThat(audit.findAll()).anyMatch(a -> "MANUAL_REVIEW_COMPLETED".equals(a.getAction()) && a.getPerformedBy() != null && String.valueOf(a.getNewValue()).contains("APPROVED"));
+    }
+
+    @Test
+    void approvalDoesNotBypassTheM9Preconditions() throws Exception {
+        UUID chq = cheque(true); UUID id = open(chq, operator);
+        call(post("/api/v1/manual-review/cases/" + id + "/claim"), reviewer, null, 200);
+        JsonNode r = call(post("/api/v1/manual-review/cases/" + id + "/complete"), reviewer, Map.of("outcome", "APPROVED"), 409); // no validation, no confirmations yet
+        assertThat(code(r)).isEqualTo("REVIEW_PRECONDITIONS_NOT_MET");
+        assertThat(r.get("message").asString()).startsWith("Approval cannot be recorded");
+    }
+
+    @Test
+    void reviewerCanRejectOnlyWithAReason() throws Exception {
+        UUID chq = cheque(true); UUID id = open(chq, operator);
+        call(post("/api/v1/manual-review/cases/" + id + "/claim"), reviewer, null, 200);
+        assertThat(code(call(post("/api/v1/manual-review/cases/" + id + "/complete"), reviewer, Map.of("outcome", "REJECTED"), 400))).isEqualTo("REJECTION_REASON_REQUIRED");
+        assertThat(code(call(post("/api/v1/manual-review/cases/" + id + "/complete"), reviewer, Map.of("outcome", "REJECTED", "comment", "   "), 400))).isEqualTo("REJECTION_REASON_REQUIRED");
+        JsonNode done = call(post("/api/v1/manual-review/cases/" + id + "/complete"), reviewer, Map.of("outcome", "REJECTED", "comment", "amount words do not match the figures"), 200);
+        assertThat(done.get("outcome").asString()).isEqualTo("REJECTED");
+        assertThat(cases.findById(id).orElseThrow().getOutcome()).isEqualTo("REJECTED");
+    }
+
+    @Test
+    void operatorsAndAdministratorsCannotApproveOrReject_andAFinalDecisionCannotBeRepeated() throws Exception {
+        UUID chq = cheque(true); UUID id = open(chq, operator);
+        call(post("/api/v1/manual-review/cases/" + id + "/claim"), reviewer, null, 200);
+        for (String outcome : List.of("APPROVED", "REJECTED")) {
+            call(post("/api/v1/manual-review/cases/" + id + "/complete"), operator, Map.of("outcome", outcome, "comment", "x"), 403);
+            call(post("/api/v1/manual-review/cases/" + id + "/complete"), admin, Map.of("outcome", outcome, "comment", "x"), 403);
+        }
+        assertThat(cases.findById(id).orElseThrow().getOutcome()).isNull(); // nothing was recorded by the refused calls
+        call(post("/api/v1/manual-review/cases/" + id + "/complete"), reviewer, Map.of("outcome", "REJECTED", "comment", "first decision"), 200);
+        call(post("/api/v1/manual-review/cases/" + id + "/complete"), reviewer, Map.of("outcome", "APPROVED"), 409); // final
+        call(post("/api/v1/manual-review/cases/" + id + "/complete"), reviewer, Map.of("outcome", "REJECTED", "comment", "again"), 409);
+        assertThat(cases.findById(id).orElseThrow().getOutcome()).isEqualTo("REJECTED");
     }
 }

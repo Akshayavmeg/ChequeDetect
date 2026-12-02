@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
+import { FieldComparisonTable } from './FieldComparisonTable'
 import { AlertCircle, AlertTriangle } from 'lucide-react'
 import { Button } from './ui/Button'
 import { getValidation, runValidation, type Outcome, type RuleName, type RuleResultView, type ValidationRun } from '../lib/api'
@@ -192,6 +193,7 @@ export function ValidationSection({ chequeId, token, canRun, refreshKey }: Props
           ))}
         </ul>
       )}
+      <FieldComparisonTable chequeId={chequeId} token={token} refreshKey={refreshKey * 1000 + (run?.runNumber ?? 0)} />
       {ran && (
         <p className="text-xs text-text-secondary">
           Run {run.runNumber}. Validation results are not a fraud assessment or an approval decision.

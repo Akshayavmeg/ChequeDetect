@@ -35,7 +35,6 @@ trocr-poc/results/
 # Local configuration and temporary files
 desktop.ini
 **/desktop.ini
-.env
 .env.*
 !.env.example
 
@@ -50,3 +49,54 @@ trocr-poc/
 # Internal research manifests
 docs/m4-test-data-cleanup-manifest.txt
 docs/m9-yolo-program/BASELINE_FILE_INVENTORY_20261201.sha256
+*.pem
+*.key
+
+*.tsbuildinfo
+
+
+
+
+# Logs and temporary output
+
+# Cheque images, datasets and research outputs: never commit (anchored to the repo root so source packages named "storage" are NOT affected)
+/datasets/
+/storage/
+/ocr-poc/
+/ocr-eval/
+/trocr-poc/
+**/results/
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.pdf
+!docs/**/*.png
+
+# Model weights and database files
+*.pdiparams
+*.pdparams
+*.onnx
+*.pt
+*.pth
+*.sqlite
+*.db
+*.dump
+*.bak
+
+# Hash inventories of private datasets / baselines
+*.sha256
+
+# Private data and credentials (publishing policy): never commit in plaintext
+docker/.env
+*.xlsx
+*.xls
+*.ckpt
+*.safetensors
+*.age
+!private-backup/**
+
+# Real account-number data (kept only in the encrypted private backup)
+ai-service/app/signature_analysis/data/reference_index.json
+ai-service/tests/fixtures/signature_gt_boxes.json
