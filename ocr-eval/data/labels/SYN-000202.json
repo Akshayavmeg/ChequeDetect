@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000202",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000202.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 201,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 4.28,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 37,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "45270",
+  "accountNumber": "6015292615",
+  "routingNumber": "998399687",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Harbor City Electric",
+  "amountNumeric": "4568.56",
+  "amountWords": null,
+  "chequeDate": "2026-01-09"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "hard",
+  "amountNumeric": "present",
+  "amountWords": "missing",
+  "chequeDate": "hard"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    782.8,
+    40.4
+   ],
+   [
+    829.5,
+    37.8
+   ],
+   [
+    828.9,
+    55.9
+   ],
+   [
+    782.3,
+    58.5
+   ]
+  ],
+  "chequeDate": [
+   [
+    631.9,
+    95.9
+   ],
+   [
+    758.8,
+    88.9
+   ],
+   [
+    758.3,
+    112.6
+   ],
+   [
+    632.0,
+    119.5
+   ]
+  ],
+  "payeeName": [
+   [
+    201.3,
+    166.4
+   ],
+   [
+    406.7,
+    155.5
+   ],
+   [
+    408.3,
+    188.3
+   ],
+   [
+    204.1,
+    198.9
+   ]
+  ],
+  "amountNumeric": [
+   [
+    716.4,
+    147.0
+   ],
+   [
+    802.0,
+    142.4
+   ],
+   [
+    801.3,
+    165.7
+   ],
+   [
+    716.1,
+    170.1
+   ]
+  ],
+  "bankName": [
+   [
+    74.8,
+    343.2
+   ],
+   [
+    251.8,
+    335.0
+   ],
+   [
+    253.1,
+    351.5
+   ],
+   [
+    76.7,
+    359.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    106.9,
+    391.6
+   ],
+   [
+    225.7,
+    386.3
+   ],
+   [
+    227.0,
+    401.9
+   ],
+   [
+    108.6,
+    407.1
+   ]
+  ],
+  "accountNumber": [
+   [
+    270.4,
+    384.3
+   ],
+   [
+    405.0,
+    378.3
+   ],
+   [
+    405.7,
+    394.0
+   ],
+   [
+    271.6,
+    399.9
+   ]
+  ]
+ }
+}

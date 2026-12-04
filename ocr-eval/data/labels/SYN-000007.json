@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000007",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000007.png",
+ "tier": "clean",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 6,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.03,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "64810",
+  "accountNumber": "9213235983",
+  "routingNumber": "991621365",
+  "bankName": "Cedar Valley Savings",
+  "payeeName": "Greenfield Landscaping",
+  "amountNumeric": "10260.26",
+  "amountWords": "Ten thousand two hundred sixty and 26/100",
+  "chequeDate": "2026-05-23"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1071.9,
+    41.8
+   ],
+   [
+    1134.9,
+    41.7
+   ],
+   [
+    1134.9,
+    65.7
+   ],
+   [
+    1071.9,
+    65.8
+   ]
+  ],
+  "chequeDate": [
+   [
+    865.9,
+    107.9
+   ],
+   [
+    980.9,
+    107.8
+   ],
+   [
+    980.9,
+    126.8
+   ],
+   [
+    865.9,
+    126.9
+   ]
+  ],
+  "payeeName": [
+   [
+    256.9,
+    163.2
+   ],
+   [
+    576.9,
+    163.0
+   ],
+   [
+    577.0,
+    211.0
+   ],
+   [
+    257.0,
+    211.2
+   ]
+  ],
+  "amountNumeric": [
+   [
+    984.0,
+    186.8
+   ],
+   [
+    1071.0,
+    186.8
+   ],
+   [
+    1071.0,
+    203.8
+   ],
+   [
+    984.0,
+    203.8
+   ]
+  ],
+  "amountWords": [
+   [
+    53.0,
+    250.3
+   ],
+   [
+    549.0,
+    250.0
+   ],
+   [
+    549.0,
+    287.0
+   ],
+   [
+    53.0,
+    287.3
+   ]
+  ],
+  "bankName": [
+   [
+    45.1,
+    418.3
+   ],
+   [
+    266.1,
+    418.2
+   ],
+   [
+    266.1,
+    448.2
+   ],
+   [
+    45.1,
+    448.3
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.1,
+    494.3
+   ],
+   [
+    265.1,
+    494.2
+   ],
+   [
+    265.1,
+    518.2
+   ],
+   [
+    86.1,
+    518.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    332.1,
+    494.1
+   ],
+   [
+    531.1,
+    494.0
+   ],
+   [
+    531.1,
+    518.0
+   ],
+   [
+    332.1,
+    518.1
+   ]
+  ]
+ }
+}

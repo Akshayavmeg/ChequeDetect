@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000292",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000292.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 291,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 0.58,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 47,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "00379",
+  "accountNumber": "54794167486",
+  "routingNumber": "993107984",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Casey Murphy",
+  "amountNumeric": "174.78",
+  "amountWords": "One hundred seventy-four and 78/100",
+  "chequeDate": null
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "hard",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "missing"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    792.0,
+    66.9
+   ],
+   [
+    835.7,
+    66.7
+   ],
+   [
+    835.9,
+    83.6
+   ],
+   [
+    792.2,
+    83.8
+   ]
+  ],
+  "payeeName": [
+   [
+    218.1,
+    168.8
+   ],
+   [
+    375.0,
+    167.6
+   ],
+   [
+    375.8,
+    203.6
+   ],
+   [
+    219.0,
+    205.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    732.0,
+    171.1
+   ],
+   [
+    781.2,
+    170.8
+   ],
+   [
+    781.4,
+    191.0
+   ],
+   [
+    732.2,
+    191.4
+   ]
+  ],
+  "amountWords": [
+   [
+    75.0,
+    224.1
+   ],
+   [
+    403.1,
+    221.0
+   ],
+   [
+    403.8,
+    252.0
+   ],
+   [
+    76.0,
+    255.4
+   ]
+  ],
+  "bankName": [
+   [
+    72.1,
+    338.4
+   ],
+   [
+    277.3,
+    335.7
+   ],
+   [
+    277.9,
+    357.5
+   ],
+   [
+    72.8,
+    360.3
+   ]
+  ],
+  "routingNumber": [
+   [
+    102.5,
+    391.6
+   ],
+   [
+    230.3,
+    389.8
+   ],
+   [
+    230.8,
+    406.6
+   ],
+   [
+    103.0,
+    408.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    278.7,
+    389.1
+   ],
+   [
+    432.6,
+    386.9
+   ],
+   [
+    433.0,
+    403.6
+   ],
+   [
+    279.1,
+    405.9
+   ]
+  ]
+ }
+}

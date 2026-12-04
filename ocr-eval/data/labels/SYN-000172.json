@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000172",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000172.jpg",
+ "tier": "moderate",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 171,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 0.26,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 84,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "49980",
+  "accountNumber": "729784079431",
+  "routingNumber": "990913650",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Apex Plumbing LLC",
+  "amountNumeric": "72.78",
+  "amountWords": "Seventy-two and 78/100",
+  "chequeDate": "2026-07-23"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    989.5,
+    68.4
+   ],
+   [
+    1050.4,
+    68.0
+   ],
+   [
+    1051.0,
+    89.4
+   ],
+   [
+    990.0,
+    89.8
+   ]
+  ],
+  "chequeDate": [
+   [
+    806.4,
+    128.3
+   ],
+   [
+    935.2,
+    127.6
+   ],
+   [
+    935.6,
+    151.8
+   ],
+   [
+    806.7,
+    152.4
+   ]
+  ],
+  "payeeName": [
+   [
+    267.8,
+    187.0
+   ],
+   [
+    544.3,
+    185.8
+   ],
+   [
+    544.3,
+    238.7
+   ],
+   [
+    267.1,
+    239.6
+   ]
+  ],
+  "amountNumeric": [
+   [
+    914.1,
+    201.3
+   ],
+   [
+    974.3,
+    201.1
+   ],
+   [
+    974.7,
+    220.0
+   ],
+   [
+    914.4,
+    220.3
+   ]
+  ],
+  "amountWords": [
+   [
+    89.9,
+    264.3
+   ],
+   [
+    375.6,
+    263.5
+   ],
+   [
+    375.3,
+    300.4
+   ],
+   [
+    89.1,
+    301.1
+   ]
+  ],
+  "bankName": [
+   [
+    78.0,
+    409.3
+   ],
+   [
+    292.5,
+    409.1
+   ],
+   [
+    292.2,
+    431.9
+   ],
+   [
+    77.5,
+    432.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    111.9,
+    478.4
+   ],
+   [
+    271.1,
+    478.5
+   ],
+   [
+    270.8,
+    500.5
+   ],
+   [
+    111.5,
+    500.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    330.9,
+    478.5
+   ],
+   [
+    541.6,
+    478.6
+   ],
+   [
+    541.6,
+    500.7
+   ],
+   [
+    330.7,
+    500.5
+   ]
+  ]
+ }
+}

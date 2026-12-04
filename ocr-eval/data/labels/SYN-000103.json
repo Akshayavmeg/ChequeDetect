@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000103",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000103.jpg",
+ "tier": "moderate",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 102,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": -0.37,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 81,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "060458",
+  "accountNumber": "12539984109",
+  "routingNumber": "992440396",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Maple Street Bakery",
+  "amountNumeric": "275.83",
+  "amountWords": "Two hundred seventy-five and 83/100",
+  "chequeDate": "2026-05-01"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1004.4,
+    81.1
+   ],
+   [
+    1076.9,
+    81.5
+   ],
+   [
+    1076.5,
+    103.1
+   ],
+   [
+    1004.1,
+    102.7
+   ]
+  ],
+  "chequeDate": [
+   [
+    817.1,
+    139.3
+   ],
+   [
+    918.4,
+    139.8
+   ],
+   [
+    918.1,
+    157.7
+   ],
+   [
+    816.8,
+    157.2
+   ]
+  ],
+  "payeeName": [
+   [
+    265.9,
+    189.0
+   ],
+   [
+    538.9,
+    190.5
+   ],
+   [
+    538.7,
+    228.9
+   ],
+   [
+    265.9,
+    227.4
+   ]
+  ],
+  "amountNumeric": [
+   [
+    923.6,
+    209.6
+   ],
+   [
+    986.9,
+    210.0
+   ],
+   [
+    986.6,
+    225.1
+   ],
+   [
+    923.4,
+    224.8
+   ]
+  ],
+  "amountWords": [
+   [
+    81.7,
+    262.0
+   ],
+   [
+    457.2,
+    264.1
+   ],
+   [
+    457.1,
+    294.4
+   ],
+   [
+    81.8,
+    292.3
+   ]
+  ],
+  "bankName": [
+   [
+    76.0,
+    411.2
+   ],
+   [
+    334.2,
+    412.6
+   ],
+   [
+    334.2,
+    440.0
+   ],
+   [
+    76.1,
+    438.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    112.2,
+    478.5
+   ],
+   [
+    272.1,
+    479.3
+   ],
+   [
+    272.1,
+    500.5
+   ],
+   [
+    112.3,
+    499.7
+   ]
+  ],
+  "accountNumber": [
+   [
+    333.2,
+    479.7
+   ],
+   [
+    529.0,
+    480.7
+   ],
+   [
+    528.8,
+    501.9
+   ],
+   [
+    333.2,
+    500.8
+   ]
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "format_version": 1,
+ "files": {
+  ".gitattributes": {
+   "size": 1575,
+   "blob_id": "c48a31d8dce80bfbfe392212dc49792e212a6436"
+  },
+  "README.md": {
+   "size": 16075,
+   "blob_id": "07d22daf5a4654c6a60f7447337cd3ccd38ac179"
+  },
+  "config.json": {
+   "size": 352253,
+   "blob_id": "17e7b3034d8cd2247ff56d19d6b437c2d5fb8864"
+  },
+  "inference.json": {
+   "size": 217724,
+   "blob_id": "90f76a83768033cbd2bc9aa4d10aaa08e7bf25f7"
+  },
+  "inference.pdiparams": {
+   "size": 16458665,
+   "blob_id": "0f9c0adbb4a3c9de7854836509d0794a8fb27cf5",
+   "lfs_sha256": "2460da90875937c94db97eba74ae3d9e5d4c4c57c42f1f41531c09a26bcc771a",
+   "lfs_size": 16458665,
+   "xet_hash": "17191a31ec7c498e6a888a89b7beaf694ff37e6f26cd2edea200479deedfb4c7"
+  },
+  "inference.yml": {
+   "size": 148345,
+   "blob_id": "176f6d552a120e6fa0a812089fb36c1bb983ce28"
+  }
+ }
+}

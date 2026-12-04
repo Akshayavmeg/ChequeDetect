@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000169",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000169.jpg",
+ "tier": "moderate",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 168,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 1.04,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 72,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "00465",
+  "accountNumber": "5701802634",
+  "routingNumber": "993063879",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Summit Auto Repair",
+  "amountNumeric": "297.68",
+  "amountWords": "Two hundred ninety-seven and 68/100",
+  "chequeDate": "2026-04-17"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "hard",
+  "chequeDate": "hard"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    995.9,
+    63.9
+   ],
+   [
+    1055.1,
+    62.9
+   ],
+   [
+    1056.2,
+    84.5
+   ],
+   [
+    997.1,
+    85.5
+   ]
+  ],
+  "chequeDate": [
+   [
+    817.0,
+    123.7
+   ],
+   [
+    960.9,
+    121.2
+   ],
+   [
+    962.4,
+    150.0
+   ],
+   [
+    818.5,
+    152.6
+   ]
+  ],
+  "payeeName": [
+   [
+    267.3,
+    192.8
+   ],
+   [
+    544.7,
+    187.6
+   ],
+   [
+    546.9,
+    227.5
+   ],
+   [
+    269.6,
+    233.1
+   ]
+  ],
+  "amountNumeric": [
+   [
+    923.8,
+    191.2
+   ],
+   [
+    1012.2,
+    189.5
+   ],
+   [
+    1013.7,
+    218.3
+   ],
+   [
+    925.3,
+    220.0
+   ]
+  ],
+  "amountWords": [
+   [
+    89.7,
+    272.5
+   ],
+   [
+    536.3,
+    263.2
+   ],
+   [
+    538.2,
+    298.6
+   ],
+   [
+    91.8,
+    308.3
+   ]
+  ],
+  "bankName": [
+   [
+    88.4,
+    424.0
+   ],
+   [
+    362.4,
+    417.3
+   ],
+   [
+    363.9,
+    443.7
+   ],
+   [
+    90.0,
+    450.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    129.4,
+    492.6
+   ],
+   [
+    292.5,
+    488.4
+   ],
+   [
+    293.8,
+    510.2
+   ],
+   [
+    130.7,
+    514.6
+   ]
+  ],
+  "accountNumber": [
+   [
+    354.5,
+    486.7
+   ],
+   [
+    534.8,
+    482.0
+   ],
+   [
+    536.1,
+    503.7
+   ],
+   [
+    355.8,
+    508.5
+   ]
+  ]
+ }
+}

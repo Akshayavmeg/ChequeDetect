@@ -9,7 +9,7 @@ import { ManualReviewPage } from './ManualReviewPage'
 vi.mock('../lib/api', async (orig) => ({
   ...(await orig<typeof api>()),
   listReviewCases: vi.fn(), listReviewSuggestions: vi.fn(), getReviewCase: vi.fn(), claimReviewCase: vi.fn(), releaseReviewCase: vi.fn(), addReviewNote: vi.fn(),
-  disputeReviewField: vi.fn(), resolveReviewDispute: vi.fn(), completeReviewCase: vi.fn(), openReviewCase: vi.fn(), fetchChequeImage: vi.fn(),
+  disputeReviewField: vi.fn(), resolveReviewDispute: vi.fn(), completeReviewCase: vi.fn(), openReviewCase: vi.fn(), fetchChequeImage: vi.fn(), listAssessmentReports: vi.fn().mockResolvedValue([]), getAssessmentReport: vi.fn(),
 }))
 const m = <K extends keyof typeof api>(k: K) => vi.mocked(api[k] as never) as unknown as ReturnType<typeof vi.fn>
 

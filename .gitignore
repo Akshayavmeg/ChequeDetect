@@ -1,61 +1,27 @@
-# Environment / secrets
+# Credentials: never commit
 .env
 .env.*
 !.env.example
-*.env.local
 *.pem
 *.key
+*.pfx
+*.p12
 
-# Node / frontend
+# Build output, dependencies and caches (regenerable)
 node_modules/
 dist/
-*.tsbuildinfo
-
-# Java / backend
 target/
 *.class
-
-# Python / ai-service
 __pycache__/
 *.pyc
 .venv/
 .pytest_cache/
+*.tsbuildinfo
 
 # OS / editor
 .DS_Store
 Thumbs.db
 desktop.ini
+**/desktop.ini
 .idea/
 .vscode/
-
-# Logs and temporary output
-*.log
-
-# Cheque images, datasets and research outputs: never commit (anchored to the repo root so source packages named "storage" are NOT affected)
-/datasets/
-/storage/
-/ocr-poc/
-/ocr-eval/
-/trocr-poc/
-**/results/
-*.png
-*.jpg
-*.jpeg
-*.tif
-*.tiff
-*.pdf
-!docs/**/*.png
-
-# Model weights and database files
-*.pdiparams
-*.pdparams
-*.onnx
-*.pt
-*.pth
-*.sqlite
-*.db
-*.dump
-*.bak
-
-# Hash inventories of private datasets / baselines
-*.sha256

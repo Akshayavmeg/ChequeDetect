@@ -138,7 +138,7 @@ class AmountConfirmationIntegrationTest {
     void amountIsListedButNeverConfirmedBySimplyViewing() throws Exception {
         UUID id = chequeWithAmount('a', "1500");
         JsonNode r = json(getJson("/api/v1/cheques/" + id + "/confirmations", "operator").andExpect(status().isOk()));
-        assertThat(r.get("fields")).hasSize(9);
+        assertThat(r.get("fields")).hasSize(10);
         JsonNode amount = null;
         for (JsonNode f : r.get("fields")) if (f.get("field").asString().equals("AMOUNT")) amount = f;
         assertThat(amount).isNotNull();

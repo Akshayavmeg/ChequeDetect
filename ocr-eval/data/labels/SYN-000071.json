@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000071",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000071.png",
+ "tier": "clean",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 70,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.25,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "40090",
+  "accountNumber": "564091733449",
+  "routingNumber": "999422964",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Oakwood Property Management",
+  "amountNumeric": "30.41",
+  "amountWords": "Thirty and 41/100",
+  "chequeDate": "2026-07-11"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    343.9,
+    35.1
+   ],
+   [
+    858.9,
+    32.8
+   ],
+   [
+    859.1,
+    74.8
+   ],
+   [
+    344.1,
+    77.1
+   ]
+  ],
+  "chequeNumber": [
+   [
+    96.0,
+    45.2
+   ],
+   [
+    160.0,
+    45.0
+   ],
+   [
+    160.1,
+    66.0
+   ],
+   [
+    96.1,
+    66.2
+   ]
+  ],
+  "chequeDate": [
+   [
+    894.3,
+    116.7
+   ],
+   [
+    1044.3,
+    116.0
+   ],
+   [
+    1044.4,
+    146.0
+   ],
+   [
+    894.4,
+    146.7
+   ]
+  ],
+  "payeeName": [
+   [
+    166.6,
+    193.9
+   ],
+   [
+    587.6,
+    192.1
+   ],
+   [
+    587.8,
+    239.1
+   ],
+   [
+    166.8,
+    240.9
+   ]
+  ],
+  "amountNumeric": [
+   [
+    119.1,
+    303.1
+   ],
+   [
+    168.1,
+    302.9
+   ],
+   [
+    168.2,
+    319.9
+   ],
+   [
+    119.2,
+    320.1
+   ]
+  ],
+  "amountWords": [
+   [
+    383.1,
+    289.0
+   ],
+   [
+    574.1,
+    288.1
+   ],
+   [
+    574.2,
+    317.1
+   ],
+   [
+    383.2,
+    318.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    87.0,
+    496.3
+   ],
+   [
+    266.0,
+    495.5
+   ],
+   [
+    266.1,
+    519.5
+   ],
+   [
+    87.1,
+    520.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    334.0,
+    495.2
+   ],
+   [
+    572.0,
+    494.1
+   ],
+   [
+    572.1,
+    518.1
+   ],
+   [
+    334.1,
+    519.2
+   ]
+  ]
+ }
+}

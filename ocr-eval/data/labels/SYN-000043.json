@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000043",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000043.png",
+ "tier": "clean",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 42,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.24,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "56481",
+  "accountNumber": "437022101198",
+  "routingNumber": "995010299",
+  "bankName": "Summit Ridge Bank",
+  "payeeName": "Maple Street Bakery",
+  "amountNumeric": "5800.82",
+  "amountWords": "Five thousand eight hundred and 82/100",
+  "chequeDate": "2026-02-02"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1072.0,
+    44.0
+   ],
+   [
+    1134.0,
+    44.3
+   ],
+   [
+    1133.9,
+    68.3
+   ],
+   [
+    1071.9,
+    68.0
+   ]
+  ],
+  "chequeDate": [
+   [
+    867.7,
+    107.1
+   ],
+   [
+    1047.7,
+    107.9
+   ],
+   [
+    1047.6,
+    138.9
+   ],
+   [
+    867.6,
+    138.1
+   ]
+  ],
+  "payeeName": [
+   [
+    253.4,
+    169.5
+   ],
+   [
+    566.4,
+    170.9
+   ],
+   [
+    566.2,
+    219.9
+   ],
+   [
+    253.2,
+    218.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    983.4,
+    182.6
+   ],
+   [
+    1111.4,
+    183.2
+   ],
+   [
+    1111.3,
+    217.2
+   ],
+   [
+    983.3,
+    216.6
+   ]
+  ],
+  "amountWords": [
+   [
+    57.1,
+    250.7
+   ],
+   [
+    570.1,
+    252.9
+   ],
+   [
+    569.9,
+    290.9
+   ],
+   [
+    56.9,
+    288.7
+   ]
+  ],
+  "bankName": [
+   [
+    44.4,
+    415.6
+   ],
+   [
+    257.4,
+    416.5
+   ],
+   [
+    257.3,
+    446.5
+   ],
+   [
+    44.3,
+    445.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.1,
+    491.8
+   ],
+   [
+    263.1,
+    492.6
+   ],
+   [
+    263.0,
+    516.6
+   ],
+   [
+    85.0,
+    515.8
+   ]
+  ],
+  "accountNumber": [
+   [
+    329.1,
+    492.9
+   ],
+   [
+    570.1,
+    493.9
+   ],
+   [
+    570.0,
+    517.9
+   ],
+   [
+    329.0,
+    516.9
+   ]
+  ]
+ }
+}

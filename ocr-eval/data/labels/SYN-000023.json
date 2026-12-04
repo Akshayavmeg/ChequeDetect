@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000023",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000023.png",
+ "tier": "clean",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 22,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.28,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "071451",
+  "accountNumber": "8577511927",
+  "routingNumber": "990822453",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Maple Street Bakery",
+  "amountNumeric": "13511.30",
+  "amountWords": "Thirteen thousand five hundred eleven and 30/100",
+  "chequeDate": "2026-02-03"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    344.2,
+    32.8
+   ],
+   [
+    862.2,
+    35.3
+   ],
+   [
+    862.0,
+    77.3
+   ],
+   [
+    344.0,
+    74.8
+   ]
+  ],
+  "chequeNumber": [
+   [
+    99.1,
+    40.6
+   ],
+   [
+    162.1,
+    40.9
+   ],
+   [
+    162.0,
+    61.9
+   ],
+   [
+    99.0,
+    61.6
+   ]
+  ],
+  "chequeDate": [
+   [
+    897.8,
+    119.4
+   ],
+   [
+    1089.8,
+    120.4
+   ],
+   [
+    1089.6,
+    150.4
+   ],
+   [
+    897.6,
+    149.4
+   ]
+  ],
+  "payeeName": [
+   [
+    166.4,
+    200.9
+   ],
+   [
+    500.3,
+    202.5
+   ],
+   [
+    500.1,
+    253.5
+   ],
+   [
+    166.1,
+    251.9
+   ]
+  ],
+  "amountNumeric": [
+   [
+    118.9,
+    297.7
+   ],
+   [
+    276.9,
+    298.4
+   ],
+   [
+    276.8,
+    322.4
+   ],
+   [
+    118.8,
+    321.7
+   ]
+  ],
+  "amountWords": [
+   [
+    384.9,
+    297.0
+   ],
+   [
+    970.9,
+    299.8
+   ],
+   [
+    970.7,
+    338.8
+   ],
+   [
+    384.7,
+    336.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    84.9,
+    491.5
+   ],
+   [
+    262.9,
+    492.4
+   ],
+   [
+    262.8,
+    516.4
+   ],
+   [
+    84.8,
+    515.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    330.9,
+    492.7
+   ],
+   [
+    529.9,
+    493.7
+   ],
+   [
+    529.8,
+    517.7
+   ],
+   [
+    330.8,
+    516.7
+   ]
+  ]
+ }
+}

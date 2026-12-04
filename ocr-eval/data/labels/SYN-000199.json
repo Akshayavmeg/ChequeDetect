@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000199",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000199.jpg",
+ "tier": "moderate",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 198,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 1.6,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 81,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "045665",
+  "accountNumber": "963020380552",
+  "routingNumber": "992082398",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Quinn Whitaker",
+  "amountNumeric": "293.18",
+  "amountWords": "Two hundred ninety-three and 18/100",
+  "chequeDate": "2026-06-09"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    985.4,
+    58.5
+   ],
+   [
+    1055.7,
+    56.4
+   ],
+   [
+    1057.0,
+    78.0
+   ],
+   [
+    986.7,
+    80.1
+   ]
+  ],
+  "chequeDate": [
+   [
+    805.4,
+    126.3
+   ],
+   [
+    918.6,
+    122.8
+   ],
+   [
+    920.1,
+    150.8
+   ],
+   [
+    806.9,
+    154.3
+   ]
+  ],
+  "payeeName": [
+   [
+    262.8,
+    205.4
+   ],
+   [
+    481.8,
+    198.6
+   ],
+   [
+    483.3,
+    232.2
+   ],
+   [
+    264.2,
+    238.9
+   ]
+  ],
+  "amountNumeric": [
+   [
+    913.8,
+    197.2
+   ],
+   [
+    978.1,
+    195.2
+   ],
+   [
+    979.3,
+    217.9
+   ],
+   [
+    915.0,
+    219.8
+   ]
+  ],
+  "amountWords": [
+   [
+    86.5,
+    279.8
+   ],
+   [
+    493.0,
+    267.3
+   ],
+   [
+    494.8,
+    307.3
+   ],
+   [
+    87.9,
+    319.9
+   ]
+  ],
+  "bankName": [
+   [
+    83.6,
+    427.9
+   ],
+   [
+    301.1,
+    421.2
+   ],
+   [
+    302.0,
+    444.1
+   ],
+   [
+    84.4,
+    450.8
+   ]
+  ],
+  "routingNumber": [
+   [
+    122.1,
+    496.5
+   ],
+   [
+    283.2,
+    491.5
+   ],
+   [
+    284.1,
+    513.5
+   ],
+   [
+    122.9,
+    518.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    343.5,
+    489.6
+   ],
+   [
+    558.6,
+    483.0
+   ],
+   [
+    559.6,
+    505.0
+   ],
+   [
+    344.4,
+    511.7
+   ]
+  ]
+ }
+}

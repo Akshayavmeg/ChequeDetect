@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000227",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000227.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 226,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 3.23,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 39,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "95174",
+  "accountNumber": "027405865725",
+  "routingNumber": "991645273",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Oakwood Property Management",
+  "amountNumeric": "361.99",
+  "amountWords": "Three hundred sixty-one and 99/100",
+  "chequeDate": "2026-09-18"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    246.7,
+    59.9
+   ],
+   [
+    569.6,
+    35.8
+   ],
+   [
+    570.3,
+    59.2
+   ],
+   [
+    248.1,
+    82.5
+   ]
+  ],
+  "chequeNumber": [
+   [
+    63.8,
+    79.9
+   ],
+   [
+    99.9,
+    77.2
+   ],
+   [
+    101.0,
+    91.8
+   ],
+   [
+    65.0,
+    94.4
+   ]
+  ],
+  "chequeDate": [
+   [
+    617.0,
+    94.5
+   ],
+   [
+    799.1,
+    82.0
+   ],
+   [
+    799.3,
+    110.1
+   ],
+   [
+    617.7,
+    122.0
+   ]
+  ],
+  "payeeName": [
+   [
+    116.9,
+    188.6
+   ],
+   [
+    435.4,
+    168.7
+   ],
+   [
+    437.0,
+    205.9
+   ],
+   [
+    119.5,
+    224.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    91.2,
+    253.8
+   ],
+   [
+    167.3,
+    249.6
+   ],
+   [
+    168.4,
+    265.8
+   ],
+   [
+    92.4,
+    269.9
+   ]
+  ],
+  "amountWords": [
+   [
+    266.6,
+    242.7
+   ],
+   [
+    560.9,
+    226.2
+   ],
+   [
+    561.9,
+    257.1
+   ],
+   [
+    268.4,
+    272.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    80.7,
+    382.9
+   ],
+   [
+    195.1,
+    378.0
+   ],
+   [
+    196.2,
+    393.8
+   ],
+   [
+    82.0,
+    398.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    238.9,
+    376.2
+   ],
+   [
+    399.0,
+    369.4
+   ],
+   [
+    399.8,
+    385.5
+   ],
+   [
+    239.9,
+    392.0
+   ]
+  ]
+ }
+}

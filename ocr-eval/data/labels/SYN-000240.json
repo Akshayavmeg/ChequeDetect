@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000240",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000240.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 239,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 3.25,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 44,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "076953",
+  "accountNumber": "8914225895",
+  "routingNumber": "999774094",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Apex Plumbing LLC",
+  "amountNumeric": "6229.87",
+  "amountWords": "Six thousand two hundred twenty-nine and 87/100",
+  "chequeDate": null
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "hard",
+  "chequeDate": "missing"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    56.0,
+    68.7
+   ],
+   [
+    259.9,
+    59.7
+   ],
+   [
+    259.7,
+    79.7
+   ],
+   [
+    55.9,
+    89.1
+   ]
+  ],
+  "chequeNumber": [
+   [
+    683.8,
+    39.5
+   ],
+   [
+    742.8,
+    36.9
+   ],
+   [
+    742.6,
+    54.7
+   ],
+   [
+    683.6,
+    57.4
+   ]
+  ],
+  "payeeName": [
+   [
+    151.0,
+    191.5
+   ],
+   [
+    329.1,
+    181.6
+   ],
+   [
+    329.0,
+    203.5
+   ],
+   [
+    150.9,
+    213.8
+   ]
+  ],
+  "amountNumeric": [
+   [
+    174.4,
+    235.4
+   ],
+   [
+    269.6,
+    229.8
+   ],
+   [
+    269.5,
+    245.4
+   ],
+   [
+    174.3,
+    251.2
+   ]
+  ],
+  "amountWords": [
+   [
+    151.2,
+    277.1
+   ],
+   [
+    552.3,
+    251.8
+   ],
+   [
+    552.1,
+    270.6
+   ],
+   [
+    151.1,
+    296.5
+   ]
+  ],
+  "routingNumber": [
+   [
+    84.3,
+    395.6
+   ],
+   [
+    216.8,
+    385.9
+   ],
+   [
+    216.7,
+    403.0
+   ],
+   [
+    84.2,
+    412.9
+   ]
+  ],
+  "accountNumber": [
+   [
+    266.4,
+    382.3
+   ],
+   [
+    408.9,
+    371.9
+   ],
+   [
+    408.8,
+    388.7
+   ],
+   [
+    266.2,
+    399.3
+   ]
+  ]
+ }
+}

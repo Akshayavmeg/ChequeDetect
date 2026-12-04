@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000022",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000022.png",
+ "tier": "clean",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 21,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.29,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "88801",
+  "accountNumber": "16937490507",
+  "routingNumber": "992057433",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Quinn Ivanov",
+  "amountNumeric": "2385.91",
+  "amountWords": "Two thousand three hundred eighty-five and 91/100",
+  "chequeDate": "2026-04-21"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1072.2,
+    44.4
+   ],
+   [
+    1135.2,
+    44.7
+   ],
+   [
+    1135.1,
+    68.7
+   ],
+   [
+    1072.1,
+    68.4
+   ]
+  ],
+  "chequeDate": [
+   [
+    869.9,
+    108.4
+   ],
+   [
+    1011.9,
+    109.1
+   ],
+   [
+    1011.7,
+    138.1
+   ],
+   [
+    869.7,
+    137.4
+   ]
+  ],
+  "payeeName": [
+   [
+    260.5,
+    175.3
+   ],
+   [
+    446.5,
+    176.2
+   ],
+   [
+    446.3,
+    211.2
+   ],
+   [
+    260.3,
+    210.3
+   ]
+  ],
+  "amountNumeric": [
+   [
+    987.4,
+    191.0
+   ],
+   [
+    1089.4,
+    191.5
+   ],
+   [
+    1089.3,
+    214.5
+   ],
+   [
+    987.3,
+    214.0
+   ]
+  ],
+  "amountWords": [
+   [
+    60.1,
+    251.2
+   ],
+   [
+    656.1,
+    254.3
+   ],
+   [
+    655.9,
+    289.3
+   ],
+   [
+    59.9,
+    286.2
+   ]
+  ],
+  "bankName": [
+   [
+    45.3,
+    415.2
+   ],
+   [
+    319.3,
+    416.6
+   ],
+   [
+    319.1,
+    446.6
+   ],
+   [
+    45.1,
+    445.2
+   ]
+  ],
+  "routingNumber": [
+   [
+    84.9,
+    491.4
+   ],
+   [
+    262.9,
+    492.3
+   ],
+   [
+    262.8,
+    516.3
+   ],
+   [
+    84.8,
+    515.4
+   ]
+  ],
+  "accountNumber": [
+   [
+    330.9,
+    492.6
+   ],
+   [
+    549.9,
+    493.7
+   ],
+   [
+    549.8,
+    517.7
+   ],
+   [
+    330.8,
+    516.6
+   ]
+  ]
+ }
+}

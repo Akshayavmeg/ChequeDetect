@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000259",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000259.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 258,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -2.14,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 36,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "99821",
+  "accountNumber": "46860462744",
+  "routingNumber": "996233224",
+  "bankName": "Harborview Trust Company",
+  "payeeName": null,
+  "amountNumeric": "544.55",
+  "amountWords": "Five hundred forty-four and 55/100",
+  "chequeDate": "2026-11-05"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "missing",
+  "amountNumeric": "present",
+  "amountWords": "hard",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    795.9,
+    70.3
+   ],
+   [
+    839.6,
+    71.7
+   ],
+   [
+    837.7,
+    89.7
+   ],
+   [
+    794.1,
+    88.2
+   ]
+  ],
+  "chequeDate": [
+   [
+    645.8,
+    113.1
+   ],
+   [
+    761.6,
+    116.9
+   ],
+   [
+    759.3,
+    139.8
+   ],
+   [
+    644.0,
+    136.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    724.2,
+    170.9
+   ],
+   [
+    790.3,
+    173.1
+   ],
+   [
+    787.9,
+    196.3
+   ],
+   [
+    722.0,
+    194.1
+   ]
+  ],
+  "amountWords": [
+   [
+    77.0,
+    202.7
+   ],
+   [
+    395.0,
+    213.0
+   ],
+   [
+    393.8,
+    240.2
+   ],
+   [
+    77.1,
+    230.0
+   ]
+  ],
+  "bankName": [
+   [
+    70.6,
+    318.7
+   ],
+   [
+    266.6,
+    325.0
+   ],
+   [
+    266.0,
+    346.4
+   ],
+   [
+    70.7,
+    340.2
+   ]
+  ],
+  "routingNumber": [
+   [
+    98.0,
+    372.1
+   ],
+   [
+    219.2,
+    375.9
+   ],
+   [
+    219.0,
+    392.3
+   ],
+   [
+    98.0,
+    388.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    263.9,
+    377.3
+   ],
+   [
+    413.2,
+    382.0
+   ],
+   [
+    412.5,
+    398.3
+   ],
+   [
+    263.5,
+    393.7
+   ]
+  ]
+ }
+}

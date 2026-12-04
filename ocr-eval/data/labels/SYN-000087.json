@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000087",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000087.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 86,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.0,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "29909",
+  "accountNumber": "80871847095",
+  "routingNumber": "997331947",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Alex Santos",
+  "amountNumeric": "992.43",
+  "amountWords": "Nine hundred ninety-two and 43/100",
+  "chequeDate": "2026-05-24"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    46.0,
+    41.0
+   ],
+   [
+    385.0,
+    41.0
+   ],
+   [
+    385.0,
+    74.0
+   ],
+   [
+    46.0,
+    74.0
+   ]
+  ],
+  "chequeNumber": [
+   [
+    925.0,
+    39.0
+   ],
+   [
+    1002.0,
+    39.0
+   ],
+   [
+    1002.0,
+    65.0
+   ],
+   [
+    925.0,
+    65.0
+   ]
+  ],
+  "chequeDate": [
+   [
+    175.0,
+    158.0
+   ],
+   [
+    308.0,
+    158.0
+   ],
+   [
+    308.0,
+    185.0
+   ],
+   [
+    175.0,
+    185.0
+   ]
+  ],
+  "payeeName": [
+   [
+    174.0,
+    217.0
+   ],
+   [
+    320.0,
+    217.0
+   ],
+   [
+    320.0,
+    241.0
+   ],
+   [
+    174.0,
+    241.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    206.0,
+    280.0
+   ],
+   [
+    315.0,
+    280.0
+   ],
+   [
+    315.0,
+    302.0
+   ],
+   [
+    206.0,
+    302.0
+   ]
+  ],
+  "amountWords": [
+   [
+    177.0,
+    336.0
+   ],
+   [
+    581.0,
+    336.0
+   ],
+   [
+    581.0,
+    363.0
+   ],
+   [
+    177.0,
+    363.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.0,
+    494.0
+   ],
+   [
+    265.0,
+    494.0
+   ],
+   [
+    265.0,
+    518.0
+   ],
+   [
+    86.0,
+    518.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    333.0,
+    494.0
+   ],
+   [
+    552.0,
+    494.0
+   ],
+   [
+    552.0,
+    518.0
+   ],
+   [
+    333.0,
+    518.0
+   ]
+  ]
+ }
+}

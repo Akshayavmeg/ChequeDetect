@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000249",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000249.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 248,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -1.37,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 48,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "081688",
+  "accountNumber": "92493619867",
+  "routingNumber": "997239230",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Apex Plumbing LLC",
+  "amountNumeric": "3743.99",
+  "amountWords": "Three thousand seven hundred forty-three and 99/100",
+  "chequeDate": "2026-04-10"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    62.6,
+    35.4
+   ],
+   [
+    285.3,
+    42.5
+   ],
+   [
+    284.8,
+    67.8
+   ],
+   [
+    63.0,
+    60.8
+   ]
+  ],
+  "chequeNumber": [
+   [
+    689.2,
+    54.0
+   ],
+   [
+    752.6,
+    56.0
+   ],
+   [
+    750.6,
+    75.2
+   ],
+   [
+    687.4,
+    73.2
+   ]
+  ],
+  "chequeDate": [
+   [
+    155.3,
+    124.8
+   ],
+   [
+    249.0,
+    127.6
+   ],
+   [
+    248.7,
+    147.2
+   ],
+   [
+    155.3,
+    144.3
+   ]
+  ],
+  "payeeName": [
+   [
+    154.6,
+    167.3
+   ],
+   [
+    325.1,
+    172.5
+   ],
+   [
+    324.5,
+    194.5
+   ],
+   [
+    154.6,
+    189.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    176.2,
+    212.8
+   ],
+   [
+    266.4,
+    215.4
+   ],
+   [
+    266.1,
+    230.9
+   ],
+   [
+    176.2,
+    228.2
+   ]
+  ],
+  "amountWords": [
+   [
+    155.4,
+    251.4
+   ],
+   [
+    566.3,
+    263.2
+   ],
+   [
+    565.0,
+    281.8
+   ],
+   [
+    155.5,
+    270.1
+   ]
+  ],
+  "routingNumber": [
+   [
+    95.3,
+    357.5
+   ],
+   [
+    216.4,
+    360.8
+   ],
+   [
+    216.3,
+    376.8
+   ],
+   [
+    95.5,
+    373.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    261.7,
+    362.0
+   ],
+   [
+    409.8,
+    366.1
+   ],
+   [
+    409.1,
+    382.0
+   ],
+   [
+    261.4,
+    378.0
+   ]
+  ]
+ }
+}

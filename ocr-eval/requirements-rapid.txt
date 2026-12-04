@@ -1,0 +1,6 @@
+rapidocr==3.10.0
+onnxruntime==1.32.0
+numpy
+pillow
+opencv-python-headless
+psutil

@@ -99,7 +99,11 @@ class AnomalyFoundationTest {
     void theAnomalyFlagAndAllFourM6FlagsShipFalse_inEveryShippedConfiguration() throws IOException {
         for (String file : List.of("src/main/resources/application.yml", "src/test/resources/application.yml")) {
             Properties p = yaml(file);
-            for (FraudModule m : FraudModule.values()) assertThat(p.getProperty("app.fraud.modules." + m.name())).as(file + " " + m).isEqualTo("false");
+            for (FraudModule m : FraudModule.values()) {
+                // TAMPERING / DUPLICATE / SIGNATURE were enabled in the shipped main config on the owner's explicit instruction (2026-12-03); PATTERNS and ANOMALY must stay off, and the test config keeps everything off.
+                boolean enabledInMain = file.startsWith("src/main") && (m == FraudModule.TAMPERING || m == FraudModule.DUPLICATE || m == FraudModule.SIGNATURE);
+                assertThat(p.getProperty("app.fraud.modules." + m.name())).as(file + " " + m).isEqualTo(enabledInMain ? "true" : "false");
+            }
         }
         assertThat(yaml("src/main/resources/application-dev.yml").keySet().stream().map(String::valueOf).filter(k -> k.contains("fraud") || k.contains("anomaly"))).isEmpty();
         // Docker: nothing in compose, the env example or the Dockerfiles can switch a module on

@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000215",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000215.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 214,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -2.92,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 37,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "070207",
+  "accountNumber": "20020324777",
+  "routingNumber": "996762229",
+  "bankName": "Cedar Valley Savings",
+  "payeeName": null,
+  "amountNumeric": "881.14",
+  "amountWords": "Eight hundred eighty-one and 14/100",
+  "chequeDate": "2026-05-18"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "missing",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    334.9,
+    40.8
+   ],
+   [
+    600.8,
+    51.3
+   ],
+   [
+    600.0,
+    80.6
+   ],
+   [
+    334.3,
+    70.0
+   ]
+  ],
+  "chequeNumber": [
+   [
+    115.3,
+    38.4
+   ],
+   [
+    163.4,
+    40.3
+   ],
+   [
+    163.2,
+    54.9
+   ],
+   [
+    115.1,
+    53.0
+   ]
+  ],
+  "chequeDate": [
+   [
+    674.6,
+    115.0
+   ],
+   [
+    778.5,
+    119.2
+   ],
+   [
+    777.8,
+    138.0
+   ],
+   [
+    674.0,
+    133.8
+   ]
+  ],
+  "amountNumeric": [
+   [
+    128.0,
+    216.3
+   ],
+   [
+    209.2,
+    219.7
+   ],
+   [
+    208.9,
+    236.2
+   ],
+   [
+    127.9,
+    232.8
+   ]
+  ],
+  "amountWords": [
+   [
+    313.6,
+    215.9
+   ],
+   [
+    579.8,
+    227.0
+   ],
+   [
+    579.1,
+    251.1
+   ],
+   [
+    313.1,
+    239.9
+   ]
+  ],
+  "routingNumber": [
+   [
+    103.9,
+    347.7
+   ],
+   [
+    226.7,
+    353.1
+   ],
+   [
+    226.5,
+    369.4
+   ],
+   [
+    103.7,
+    364.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    272.3,
+    355.1
+   ],
+   [
+    425.5,
+    361.7
+   ],
+   [
+    425.2,
+    378.1
+   ],
+   [
+    272.1,
+    371.4
+   ]
+  ]
+ }
+}

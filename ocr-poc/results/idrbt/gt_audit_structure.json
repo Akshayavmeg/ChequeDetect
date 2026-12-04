@@ -1,0 +1,212 @@
+{
+ "xlsx_parts": [
+  "[Content_Types].xml",
+  "_rels/.rels",
+  "xl/_rels/workbook.xml.rels",
+  "xl/workbook.xml",
+  "xl/styles.xml",
+  "xl/worksheets/_rels/sheet1.xml.rels",
+  "xl/worksheets/sheet2.xml",
+  "xl/theme/theme1.xml",
+  "xl/worksheets/sheet1.xml",
+  "xl/sharedStrings.xml",
+  "docProps/core.xml",
+  "xl/printerSettings/printerSettings1.bin",
+  "docProps/app.xml"
+ ],
+ "has_comments_or_notes": [],
+ "sheet_dimension": "A1:H113",
+ "hidden_columns_or_rows": false,
+ "LETTERS_WRITTEN_1 (col D)": {
+  "tokens_per_row_min_med_max": [
+   2,
+   4.0,
+   7
+  ],
+  "token_class_totals": {
+   "alpha": 218,
+   "mixed": 224
+  },
+  "rows_by_token_pattern_of_classes": [
+   [
+    "Axx",
+    30
+   ],
+   [
+    "AxAAx",
+    19
+   ],
+   [
+    "xx",
+    16
+   ],
+   [
+    "AxAx",
+    14
+   ],
+   [
+    "AxAAAx",
+    8
+   ],
+   [
+    "AAxAAx",
+    5
+   ],
+   [
+    "AAxx",
+    5
+   ],
+   [
+    "AAxAx",
+    4
+   ]
+  ],
+  "non_alnum_chars_rows_containing": {
+   ",": 112,
+   "&": 1,
+   "\u00a0": 1
+  },
+  "rows_with_date_like": 0,
+  "rows_with_8plus_digit_date_run": 3,
+  "longest_digit_run_hist": [
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    12
+   ],
+   [
+    5,
+    41
+   ],
+   [
+    6,
+    36
+   ],
+   [
+    7,
+    16
+   ],
+   [
+    8,
+    3
+   ],
+   [
+    9,
+    2
+   ]
+  ],
+  "rows_with_ifsc_like": 0,
+  "rows_containing_amount_words": {
+   "only": 2,
+   "hundred": 8,
+   "thousand": 78,
+   "lakh": 20,
+   "rupees": 0,
+   "rupee": 0,
+   "rs": 0
+  },
+  "rows_containing_cheque_no": 0,
+  "distinct": 112,
+  "blank": 0
+ },
+ "LETTERS_WRITTEN_2 (col G)": {
+  "tokens_per_row_min_med_max": [
+   1,
+   2.0,
+   3
+  ],
+  "token_class_totals": {
+   "mixed": 173,
+   "alpha": 16
+  },
+  "rows_by_token_pattern_of_classes": [
+   [
+    "xx",
+    57
+   ],
+   [
+    "x",
+    41
+   ],
+   [
+    "Axx",
+    4
+   ],
+   [
+    "Ax",
+    3
+   ],
+   [
+    "AA",
+    3
+   ],
+   [
+    "xAx",
+    2
+   ],
+   [
+    "A",
+    1
+   ],
+   [
+    "xxx",
+    1
+   ]
+  ],
+  "non_alnum_chars_rows_containing": {
+   ",": 108,
+   ".": 9,
+   "&": 1,
+   "\u00a0": 1
+  },
+  "rows_with_date_like": 0,
+  "rows_with_8plus_digit_date_run": 0,
+  "longest_digit_run_hist": [
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    100
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    3,
+    1
+   ]
+  ],
+  "rows_with_ifsc_like": 0,
+  "rows_containing_amount_words": {
+   "only": 0,
+   "hundred": 1,
+   "thousand": 3,
+   "lakh": 25,
+   "rupees": 0,
+   "rupee": 0,
+   "rs": 0
+  },
+  "rows_containing_cheque_no": 0,
+  "distinct": 110,
+  "blank": 0
+ },
+ "rows_where_col1_equals_col2": 0,
+ "rows_where_col2_contained_in_col1": 0,
+ "cheque_no_digits_length_hist": [
+  [
+   5,
+   7
+  ],
+  [
+   6,
+   105
+  ]
+ ],
+ "USER1_vs_USER2_same_on_row": 0
+}

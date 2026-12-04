@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000291",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000291.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 290,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 5.12,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 50,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "93041",
+  "accountNumber": "665071554766",
+  "routingNumber": "994403014",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Bright Path Tutoring",
+  "amountNumeric": "47.00",
+  "amountWords": "Forty-seven and 00/100",
+  "chequeDate": "2026-12-10"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "hard",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    17.6,
+    104.2
+   ],
+   [
+    215.0,
+    82.1
+   ],
+   [
+    217.5,
+    101.7
+   ],
+   [
+    20.4,
+    123.6
+   ]
+  ],
+  "chequeNumber": [
+   [
+    664.3,
+    30.1
+   ],
+   [
+    718.6,
+    24.0
+   ],
+   [
+    720.5,
+    42.8
+   ],
+   [
+    666.2,
+    48.8
+   ]
+  ],
+  "chequeDate": [
+   [
+    121.6,
+    174.8
+   ],
+   [
+    216.3,
+    164.6
+   ],
+   [
+    218.8,
+    183.3
+   ],
+   [
+    124.1,
+    193.4
+   ]
+  ],
+  "payeeName": [
+   [
+    127.2,
+    215.3
+   ],
+   [
+    308.5,
+    196.2
+   ],
+   [
+    311.2,
+    217.7
+   ],
+   [
+    130.1,
+    236.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    153.7,
+    256.2
+   ],
+   [
+    220.2,
+    249.4
+   ],
+   [
+    222.2,
+    264.4
+   ],
+   [
+    155.8,
+    271.2
+   ]
+  ],
+  "amountWords": [
+   [
+    139.1,
+    296.3
+   ],
+   [
+    322.5,
+    277.9
+   ],
+   [
+    324.8,
+    296.4
+   ],
+   [
+    141.6,
+    314.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    89.9,
+    408.7
+   ],
+   [
+    216.0,
+    396.8
+   ],
+   [
+    218.2,
+    412.9
+   ],
+   [
+    92.1,
+    424.7
+   ]
+  ],
+  "accountNumber": [
+   [
+    263.7,
+    392.3
+   ],
+   [
+    435.9,
+    376.0
+   ],
+   [
+    437.9,
+    392.3
+   ],
+   [
+    265.8,
+    408.5
+   ]
+  ]
+ }
+}

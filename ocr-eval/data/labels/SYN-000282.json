@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000282",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000282.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 281,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 3.0,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 39,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "051118",
+  "accountNumber": "229925427734",
+  "routingNumber": "999006830",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Casey Rivera",
+  "amountNumeric": "133.29",
+  "amountWords": null,
+  "chequeDate": "2026-05-16"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "hard",
+  "amountNumeric": "hard",
+  "amountWords": "missing",
+  "chequeDate": "hard"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    68.0,
+    73.0
+   ],
+   [
+    287.4,
+    63.9
+   ],
+   [
+    289.6,
+    87.7
+   ],
+   [
+    69.8,
+    96.9
+   ]
+  ],
+  "chequeNumber": [
+   [
+    656.5,
+    47.1
+   ],
+   [
+    710.4,
+    44.9
+   ],
+   [
+    712.6,
+    63.1
+   ],
+   [
+    658.7,
+    65.3
+   ]
+  ],
+  "chequeDate": [
+   [
+    161.6,
+    152.0
+   ],
+   [
+    251.3,
+    148.2
+   ],
+   [
+    253.1,
+    167.4
+   ],
+   [
+    163.2,
+    171.2
+   ]
+  ],
+  "payeeName": [
+   [
+    165.3,
+    195.5
+   ],
+   [
+    270.8,
+    191.0
+   ],
+   [
+    272.7,
+    211.7
+   ],
+   [
+    167.0,
+    216.2
+   ]
+  ],
+  "amountNumeric": [
+   [
+    190.6,
+    237.5
+   ],
+   [
+    264.6,
+    234.4
+   ],
+   [
+    266.1,
+    250.9
+   ],
+   [
+    192.1,
+    254.1
+   ]
+  ],
+  "routingNumber": [
+   [
+    121.0,
+    397.4
+   ],
+   [
+    243.9,
+    392.0
+   ],
+   [
+    245.5,
+    409.6
+   ],
+   [
+    122.4,
+    415.1
+   ]
+  ],
+  "accountNumber": [
+   [
+    289.1,
+    390.0
+   ],
+   [
+    454.1,
+    382.7
+   ],
+   [
+    455.9,
+    400.3
+   ],
+   [
+    290.8,
+    407.6
+   ]
+  ]
+ }
+}

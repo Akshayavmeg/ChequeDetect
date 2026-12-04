@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000295",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000295.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 294,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 2.8,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 51,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "47818",
+  "accountNumber": "350793845201",
+  "routingNumber": "994312273",
+  "bankName": "Cedar Valley Savings",
+  "payeeName": "Victor Lee",
+  "amountNumeric": "303.21",
+  "amountWords": "Three hundred three and 21/100",
+  "chequeDate": "2026-08-25"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    772.3,
+    42.2
+   ],
+   [
+    812.9,
+    40.2
+   ],
+   [
+    814.1,
+    56.3
+   ],
+   [
+    773.3,
+    58.3
+   ]
+  ],
+  "chequeDate": [
+   [
+    634.5,
+    91.2
+   ],
+   [
+    753.6,
+    85.6
+   ],
+   [
+    754.9,
+    106.5
+   ],
+   [
+    635.6,
+    112.1
+   ]
+  ],
+  "payeeName": [
+   [
+    220.7,
+    155.2
+   ],
+   [
+    326.0,
+    150.3
+   ],
+   [
+    326.6,
+    173.9
+   ],
+   [
+    221.0,
+    178.7
+   ]
+  ],
+  "amountNumeric": [
+   [
+    717.4,
+    138.9
+   ],
+   [
+    786.8,
+    135.7
+   ],
+   [
+    788.2,
+    157.5
+   ],
+   [
+    718.7,
+    160.7
+   ]
+  ],
+  "amountWords": [
+   [
+    87.3,
+    216.5
+   ],
+   [
+    362.1,
+    204.2
+   ],
+   [
+    362.7,
+    229.4
+   ],
+   [
+    87.4,
+    241.6
+   ]
+  ],
+  "bankName": [
+   [
+    79.3,
+    329.6
+   ],
+   [
+    229.8,
+    323.3
+   ],
+   [
+    230.1,
+    344.2
+   ],
+   [
+    79.3,
+    350.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    107.2,
+    381.2
+   ],
+   [
+    229.2,
+    376.3
+   ],
+   [
+    229.4,
+    393.1
+   ],
+   [
+    107.3,
+    398.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    275.3,
+    374.5
+   ],
+   [
+    438.0,
+    367.9
+   ],
+   [
+    438.5,
+    384.8
+   ],
+   [
+    275.6,
+    391.3
+   ]
+  ]
+ }
+}

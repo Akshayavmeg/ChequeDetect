@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000233",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000233.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 232,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -2.27,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 39,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "35115",
+  "accountNumber": "869433611974",
+  "routingNumber": "997262825",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Taylor Santos",
+  "amountNumeric": "927.81",
+  "amountWords": "Nine hundred twenty-seven and 81/100",
+  "chequeDate": "2026-05-07"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    318.6,
+    43.8
+   ],
+   [
+    659.1,
+    62.9
+   ],
+   [
+    656.8,
+    92.1
+   ],
+   [
+    315.6,
+    73.4
+   ]
+  ],
+  "chequeNumber": [
+   [
+    123.5,
+    39.3
+   ],
+   [
+    163.2,
+    41.5
+   ],
+   [
+    161.6,
+    56.4
+   ],
+   [
+    121.8,
+    54.2
+   ]
+  ],
+  "chequeDate": [
+   [
+    693.6,
+    125.5
+   ],
+   [
+    786.3,
+    130.4
+   ],
+   [
+    785.0,
+    149.1
+   ],
+   [
+    692.1,
+    144.3
+   ]
+  ],
+  "payeeName": [
+   [
+    161.2,
+    156.1
+   ],
+   [
+    311.0,
+    163.6
+   ],
+   [
+    307.3,
+    200.8
+   ],
+   [
+    157.1,
+    193.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    117.6,
+    226.4
+   ],
+   [
+    168.9,
+    228.8
+   ],
+   [
+    166.8,
+    248.4
+   ],
+   [
+    115.4,
+    246.0
+   ]
+  ],
+  "amountWords": [
+   [
+    316.8,
+    230.7
+   ],
+   [
+    634.5,
+    245.7
+   ],
+   [
+    632.1,
+    274.7
+   ],
+   [
+    313.9,
+    260.2
+   ]
+  ],
+  "routingNumber": [
+   [
+    78.8,
+    364.9
+   ],
+   [
+    212.9,
+    370.3
+   ],
+   [
+    211.1,
+    387.9
+   ],
+   [
+    76.9,
+    382.6
+   ]
+  ],
+  "accountNumber": [
+   [
+    263.4,
+    372.4
+   ],
+   [
+    439.0,
+    379.4
+   ],
+   [
+    437.4,
+    396.9
+   ],
+   [
+    261.6,
+    389.9
+   ]
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000196",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000196.jpg",
+ "tier": "moderate",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 195,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": -1.02,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 73,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "3546",
+  "accountNumber": "191466742943",
+  "routingNumber": "998370334",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Greenfield Landscaping",
+  "amountNumeric": "355.35",
+  "amountWords": "Three hundred fifty-five and 35/100",
+  "chequeDate": "2026-11-07"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    995.5,
+    77.7
+   ],
+   [
+    1042.0,
+    78.4
+   ],
+   [
+    1041.6,
+    100.3
+   ],
+   [
+    995.1,
+    99.6
+   ]
+  ],
+  "chequeDate": [
+   [
+    811.6,
+    137.6
+   ],
+   [
+    910.5,
+    139.2
+   ],
+   [
+    909.9,
+    167.3
+   ],
+   [
+    811.1,
+    165.8
+   ]
+  ],
+  "payeeName": [
+   [
+    271.1,
+    188.7
+   ],
+   [
+    588.7,
+    193.9
+   ],
+   [
+    587.8,
+    242.8
+   ],
+   [
+    270.3,
+    237.4
+   ]
+  ],
+  "amountNumeric": [
+   [
+    914.4,
+    213.8
+   ],
+   [
+    993.8,
+    215.1
+   ],
+   [
+    993.4,
+    237.8
+   ],
+   [
+    914.0,
+    236.5
+   ]
+  ],
+  "amountWords": [
+   [
+    93.5,
+    258.7
+   ],
+   [
+    491.0,
+    265.5
+   ],
+   [
+    490.3,
+    306.2
+   ],
+   [
+    92.9,
+    299.2
+   ]
+  ],
+  "bankName": [
+   [
+    83.3,
+    402.5
+   ],
+   [
+    335.2,
+    407.2
+   ],
+   [
+    334.7,
+    435.2
+   ],
+   [
+    82.9,
+    430.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    117.2,
+    471.5
+   ],
+   [
+    274.2,
+    474.6
+   ],
+   [
+    273.9,
+    496.2
+   ],
+   [
+    116.9,
+    493.1
+   ]
+  ],
+  "accountNumber": [
+   [
+    334.0,
+    475.7
+   ],
+   [
+    543.9,
+    479.8
+   ],
+   [
+    543.5,
+    501.5
+   ],
+   [
+    333.7,
+    497.3
+   ]
+  ]
+ }
+}

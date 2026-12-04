@@ -1,0 +1,4073 @@
+{
+ "selected": 20,
+ "by_bank": {
+  "SYNDICATE BANK": 4,
+  "ICICI BANK": 4,
+  "CANARA BANK": 4,
+  "AXIS BANK": 8
+ },
+ "in_dev40": 14,
+ "counts": {
+  "bank_name": {
+   "images_with_box": 20,
+   "existing_human": 0,
+   "machine_proposal": 20,
+   "uncertain": 0,
+   "absent_confirmed": 0
+  },
+  "cheque_number": {
+   "images_with_box": 4,
+   "existing_human": 0,
+   "machine_proposal": 4,
+   "uncertain": 16,
+   "absent_confirmed": 0
+  },
+  "date": {
+   "images_with_box": 20,
+   "existing_human": 20,
+   "machine_proposal": 0,
+   "uncertain": 0,
+   "absent_confirmed": 0
+  },
+  "payee": {
+   "images_with_box": 20,
+   "existing_human": 20,
+   "machine_proposal": 0,
+   "uncertain": 0,
+   "absent_confirmed": 0
+  },
+  "amount_figures": {
+   "images_with_box": 20,
+   "existing_human": 20,
+   "machine_proposal": 0,
+   "uncertain": 0,
+   "absent_confirmed": 0
+  },
+  "amount_words": {
+   "images_with_box": 17,
+   "existing_human": 0,
+   "machine_proposal": 17,
+   "uncertain": 3,
+   "absent_confirmed": 0
+  },
+  "ifsc": {
+   "images_with_box": 20,
+   "existing_human": 20,
+   "machine_proposal": 0,
+   "uncertain": 0,
+   "absent_confirmed": 0
+  },
+  "account_number": {
+   "images_with_box": 20,
+   "existing_human": 20,
+   "machine_proposal": 0,
+   "uncertain": 0,
+   "absent_confirmed": 0
+  }
+ },
+ "proposal_agreement_between_ocr_sources": {
+  "bank_name": {
+   "pairs": 33,
+   "mean_iou": 0.881,
+   "below_0_5": 2
+  },
+  "cheque_number": {
+   "pairs": 8,
+   "mean_iou": 0.911,
+   "below_0_5": 0
+  },
+  "amount_words": {
+   "pairs": 15,
+   "mean_iou": 0.726,
+   "below_0_5": 2
+  }
+ },
+ "proposal_sources_found": {
+  "bank_name": {
+   "3": 16,
+   "1": 3,
+   "2": 1
+  },
+  "cheque_number": {
+   "3": 4,
+   "0": 16
+  },
+  "amount_words": {
+   "1": 6,
+   "3": 4,
+   "2": 7,
+   "0": 3
+  }
+ },
+ "cheque_number_location_evidence": {
+  "top": 4,
+  "micr_band_only": 14,
+  "micr_band_only / not_found": 2
+ },
+ "overlaps_between_field_boxes": [
+  {
+   "image": "Cheque 083656.tif",
+   "a": "date",
+   "b": "payee",
+   "intersection_px": 2392,
+   "frac_of_smaller": 0.027
+  },
+  {
+   "image": "Cheque 083659.tif",
+   "a": "ifsc",
+   "b": "payee",
+   "intersection_px": 945,
+   "frac_of_smaller": 0.046
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "a": "ifsc",
+   "b": "payee",
+   "intersection_px": 3120,
+   "frac_of_smaller": 0.167
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "a": "date",
+   "b": "payee",
+   "intersection_px": 3801,
+   "frac_of_smaller": 0.036
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "a": "ifsc",
+   "b": "payee",
+   "intersection_px": 2745,
+   "frac_of_smaller": 0.153
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "a": "ifsc",
+   "b": "payee",
+   "intersection_px": 4785,
+   "frac_of_smaller": 0.263
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "a": "date",
+   "b": "payee",
+   "intersection_px": 5280,
+   "frac_of_smaller": 0.055
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "a": "ifsc",
+   "b": "payee",
+   "intersection_px": 1525,
+   "frac_of_smaller": 0.116
+  },
+  {
+   "image": "Cheque 120611.tif",
+   "a": "date",
+   "b": "payee",
+   "intersection_px": 8004,
+   "frac_of_smaller": 0.082
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "a": "date",
+   "b": "payee",
+   "intersection_px": 11220,
+   "frac_of_smaller": 0.123
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "a": "ifsc",
+   "b": "payee",
+   "intersection_px": 1750,
+   "frac_of_smaller": 0.068
+  },
+  {
+   "image": "Cheque 309094.tif",
+   "a": "date",
+   "b": "payee",
+   "intersection_px": 15480,
+   "frac_of_smaller": 0.146
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "a": "date",
+   "b": "payee",
+   "intersection_px": 7248,
+   "frac_of_smaller": 0.083
+  },
+  {
+   "image": "Cheque 309129.tif",
+   "a": "date",
+   "b": "payee",
+   "intersection_px": 6102,
+   "frac_of_smaller": 0.053
+  }
+ ],
+ "straddle_flags": [
+  {
+   "image": "Cheque 083655.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top",
+    "bottom"
+   ],
+   "fraction_inside": 0.84,
+   "line_index": 14,
+   "line_bbox": [
+    888.0,
+    197.0,
+    1617.0,
+    339.0
+   ]
+  },
+  {
+   "image": "Cheque 083655.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top",
+    "bottom"
+   ],
+   "fraction_inside": 0.84,
+   "line_index": 14,
+   "line_bbox": [
+    888.0,
+    197.0,
+    1617.0,
+    339.0
+   ]
+  },
+  {
+   "image": "Cheque 083655.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top",
+    "bottom"
+   ],
+   "fraction_inside": 0.82,
+   "line_index": 14,
+   "line_bbox": [
+    755.0,
+    195.0,
+    1617.0,
+    340.0
+   ]
+  },
+  {
+   "image": "Cheque 083655.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.16,
+   "line_index": 18,
+   "line_bbox": [
+    467.0,
+    298.0,
+    1829.0,
+    436.0
+   ]
+  },
+  {
+   "image": "Cheque 083656.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top",
+    "bottom"
+   ],
+   "fraction_inside": 0.68,
+   "line_index": 13,
+   "line_bbox": [
+    613.0,
+    199.0,
+    1507.0,
+    348.0
+   ]
+  },
+  {
+   "image": "Cheque 083656.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top",
+    "bottom"
+   ],
+   "fraction_inside": 0.68,
+   "line_index": 13,
+   "line_bbox": [
+    613.0,
+    199.0,
+    1507.0,
+    348.0
+   ]
+  },
+  {
+   "image": "Cheque 083656.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top",
+    "bottom"
+   ],
+   "fraction_inside": 0.72,
+   "line_index": 16,
+   "line_bbox": [
+    614.0,
+    204.0,
+    1501.0,
+    345.0
+   ]
+  },
+  {
+   "image": "Cheque 083656.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.81,
+   "line_index": 22,
+   "line_bbox": [
+    361.0,
+    458.0,
+    1199.0,
+    593.0
+   ]
+  },
+  {
+   "image": "Cheque 083656.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.81,
+   "line_index": 22,
+   "line_bbox": [
+    361.0,
+    458.0,
+    1199.0,
+    593.0
+   ]
+  },
+  {
+   "image": "Cheque 083658.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top",
+    "bottom"
+   ],
+   "fraction_inside": 0.81,
+   "line_index": 13,
+   "line_bbox": [
+    652.0,
+    202.0,
+    1174.0,
+    325.0
+   ]
+  },
+  {
+   "image": "Cheque 083658.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top",
+    "bottom"
+   ],
+   "fraction_inside": 0.81,
+   "line_index": 13,
+   "line_bbox": [
+    652.0,
+    202.0,
+    1174.0,
+    325.0
+   ]
+  },
+  {
+   "image": "Cheque 083658.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.16,
+   "line_index": 21,
+   "line_bbox": [
+    498.0,
+    294.0,
+    1676.0,
+    440.0
+   ]
+  },
+  {
+   "image": "Cheque 083659.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.14,
+   "line_index": 17,
+   "line_bbox": [
+    487.0,
+    313.0,
+    1327.0,
+    430.0
+   ]
+  },
+  {
+   "image": "Cheque 083659.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.14,
+   "line_index": 17,
+   "line_bbox": [
+    487.0,
+    313.0,
+    1327.0,
+    430.0
+   ]
+  },
+  {
+   "image": "Cheque 083659.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.12,
+   "line_index": 22,
+   "line_bbox": [
+    484.0,
+    315.0,
+    1325.0,
+    427.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.71,
+   "line_index": 7,
+   "line_bbox": [
+    723.0,
+    187.0,
+    1066.0,
+    309.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.73,
+   "line_index": 8,
+   "line_bbox": [
+    1090.0,
+    192.0,
+    1518.0,
+    304.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.39,
+   "line_index": 11,
+   "line_bbox": [
+    525.0,
+    275.0,
+    1736.0,
+    463.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.43,
+   "line_index": 13,
+   "line_bbox": [
+    1730.0,
+    308.0,
+    2075.0,
+    401.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.17,
+   "line_index": 15,
+   "line_bbox": [
+    92.0,
+    339.0,
+    318.0,
+    392.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.71,
+   "line_index": 7,
+   "line_bbox": [
+    723.0,
+    187.0,
+    1066.0,
+    309.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.73,
+   "line_index": 8,
+   "line_bbox": [
+    1090.0,
+    192.0,
+    1518.0,
+    304.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.39,
+   "line_index": 11,
+   "line_bbox": [
+    525.0,
+    275.0,
+    1736.0,
+    463.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.43,
+   "line_index": 13,
+   "line_bbox": [
+    1730.0,
+    308.0,
+    2075.0,
+    401.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.17,
+   "line_index": 15,
+   "line_bbox": [
+    92.0,
+    339.0,
+    318.0,
+    392.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.73,
+   "line_index": 7,
+   "line_bbox": [
+    732.0,
+    194.0,
+    1081.0,
+    297.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.46,
+   "line_index": 11,
+   "line_bbox": [
+    1464.0,
+    302.0,
+    1908.0,
+    401.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "amount_figures",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.24,
+   "line_index": 13,
+   "line_bbox": [
+    1730.0,
+    308.0,
+    2075.0,
+    401.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "amount_figures",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.24,
+   "line_index": 13,
+   "line_bbox": [
+    1730.0,
+    308.0,
+    2075.0,
+    401.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "ifsc",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.11,
+   "line_index": 4,
+   "line_bbox": [
+    197.0,
+    139.0,
+    983.0,
+    184.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "ifsc",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.64,
+   "line_index": 6,
+   "line_bbox": [
+    200.0,
+    175.0,
+    652.0,
+    207.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "ifsc",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.11,
+   "line_index": 4,
+   "line_bbox": [
+    197.0,
+    139.0,
+    983.0,
+    184.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "ifsc",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.64,
+   "line_index": 6,
+   "line_bbox": [
+    200.0,
+    175.0,
+    652.0,
+    207.0
+   ]
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "ifsc",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.64,
+   "line_index": 6,
+   "line_bbox": [
+    199.0,
+    175.0,
+    653.0,
+    207.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.21,
+   "line_index": 10,
+   "line_bbox": [
+    864.0,
+    316.0,
+    1600.0,
+    456.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.86,
+   "line_index": 11,
+   "line_bbox": [
+    2109.0,
+    304.0,
+    2306.0,
+    353.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.26,
+   "line_index": 12,
+   "line_bbox": [
+    543.0,
+    313.0,
+    810.0,
+    439.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.29,
+   "line_index": 13,
+   "line_bbox": [
+    1862.0,
+    321.0,
+    2194.0,
+    408.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.26,
+   "line_index": 15,
+   "line_bbox": [
+    1595.0,
+    321.0,
+    1835.0,
+    419.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.21,
+   "line_index": 10,
+   "line_bbox": [
+    864.0,
+    316.0,
+    1600.0,
+    456.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.86,
+   "line_index": 11,
+   "line_bbox": [
+    2109.0,
+    304.0,
+    2306.0,
+    353.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.26,
+   "line_index": 12,
+   "line_bbox": [
+    543.0,
+    313.0,
+    810.0,
+    439.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.29,
+   "line_index": 13,
+   "line_bbox": [
+    1862.0,
+    321.0,
+    2194.0,
+    408.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.26,
+   "line_index": 15,
+   "line_bbox": [
+    1595.0,
+    321.0,
+    1835.0,
+    419.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.89,
+   "line_index": 9,
+   "line_bbox": [
+    2111.0,
+    307.0,
+    2306.0,
+    351.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "amount_figures",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.17,
+   "line_index": 13,
+   "line_bbox": [
+    1862.0,
+    321.0,
+    2194.0,
+    408.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "amount_figures",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "top"
+   ],
+   "fraction_inside": 0.13,
+   "line_index": 15,
+   "line_bbox": [
+    1595.0,
+    321.0,
+    1835.0,
+    419.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "amount_figures",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.17,
+   "line_index": 13,
+   "line_bbox": [
+    1862.0,
+    321.0,
+    2194.0,
+    408.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "amount_figures",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "top"
+   ],
+   "fraction_inside": 0.13,
+   "line_index": 15,
+   "line_bbox": [
+    1595.0,
+    321.0,
+    1835.0,
+    419.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "ifsc",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.1,
+   "line_index": 4,
+   "line_bbox": [
+    198.0,
+    153.0,
+    977.0,
+    192.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "ifsc",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.66,
+   "line_index": 7,
+   "line_bbox": [
+    198.0,
+    187.0,
+    652.0,
+    218.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "ifsc",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.1,
+   "line_index": 4,
+   "line_bbox": [
+    198.0,
+    153.0,
+    977.0,
+    192.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "ifsc",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.66,
+   "line_index": 7,
+   "line_bbox": [
+    198.0,
+    187.0,
+    652.0,
+    218.0
+   ]
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "ifsc",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.66,
+   "line_index": 6,
+   "line_bbox": [
+    197.0,
+    188.0,
+    651.0,
+    218.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.24,
+   "line_index": 12,
+   "line_bbox": [
+    499.0,
+    284.0,
+    1518.0,
+    451.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.74,
+   "line_index": 13,
+   "line_bbox": [
+    2111.0,
+    290.0,
+    2306.0,
+    336.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.22,
+   "line_index": 15,
+   "line_bbox": [
+    1552.0,
+    301.0,
+    1911.0,
+    405.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.24,
+   "line_index": 12,
+   "line_bbox": [
+    499.0,
+    284.0,
+    1518.0,
+    451.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.74,
+   "line_index": 13,
+   "line_bbox": [
+    2111.0,
+    290.0,
+    2306.0,
+    336.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.22,
+   "line_index": 15,
+   "line_bbox": [
+    1552.0,
+    301.0,
+    1911.0,
+    405.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.77,
+   "line_index": 10,
+   "line_bbox": [
+    2111.0,
+    291.0,
+    2304.0,
+    334.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.16,
+   "line_index": 12,
+   "line_bbox": [
+    506.0,
+    308.0,
+    1353.0,
+    408.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "amount_figures",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "top"
+   ],
+   "fraction_inside": 0.12,
+   "line_index": 15,
+   "line_bbox": [
+    1552.0,
+    301.0,
+    1911.0,
+    405.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "amount_figures",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "top"
+   ],
+   "fraction_inside": 0.12,
+   "line_index": 15,
+   "line_bbox": [
+    1552.0,
+    301.0,
+    1911.0,
+    405.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "ifsc",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.14,
+   "line_index": 4,
+   "line_bbox": [
+    197.0,
+    138.0,
+    976.0,
+    176.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "ifsc",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.65,
+   "line_index": 7,
+   "line_bbox": [
+    198.0,
+    170.0,
+    651.0,
+    202.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "ifsc",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.14,
+   "line_index": 4,
+   "line_bbox": [
+    197.0,
+    138.0,
+    976.0,
+    176.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "ifsc",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.65,
+   "line_index": 7,
+   "line_bbox": [
+    198.0,
+    170.0,
+    651.0,
+    202.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "ifsc",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.15,
+   "line_index": 4,
+   "line_bbox": [
+    197.0,
+    142.0,
+    975.0,
+    175.0
+   ]
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "ifsc",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.65,
+   "line_index": 6,
+   "line_bbox": [
+    197.0,
+    171.0,
+    650.0,
+    201.0
+   ]
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.87,
+   "line_index": 7,
+   "line_bbox": [
+    1073.0,
+    190.0,
+    1425.0,
+    304.0
+   ]
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.89,
+   "line_index": 12,
+   "line_bbox": [
+    2098.0,
+    291.0,
+    2293.0,
+    337.0
+   ]
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.19,
+   "line_index": 14,
+   "line_bbox": [
+    404.0,
+    313.0,
+    786.0,
+    413.0
+   ]
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.22,
+   "line_index": 15,
+   "line_bbox": [
+    864.0,
+    306.0,
+    1450.0,
+    425.0
+   ]
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.87,
+   "line_index": 7,
+   "line_bbox": [
+    1073.0,
+    190.0,
+    1425.0,
+    304.0
+   ]
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.89,
+   "line_index": 12,
+   "line_bbox": [
+    2098.0,
+    291.0,
+    2293.0,
+    337.0
+   ]
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.19,
+   "line_index": 14,
+   "line_bbox": [
+    404.0,
+    313.0,
+    786.0,
+    413.0
+   ]
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.22,
+   "line_index": 15,
+   "line_bbox": [
+    864.0,
+    306.0,
+    1450.0,
+    425.0
+   ]
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.21,
+   "line_index": 13,
+   "line_bbox": [
+    861.0,
+    312.0,
+    1385.0,
+    408.0
+   ]
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "cls": "ifsc",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.65,
+   "line_index": 6,
+   "line_bbox": [
+    182.0,
+    169.0,
+    640.0,
+    204.0
+   ]
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "cls": "ifsc",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.65,
+   "line_index": 6,
+   "line_bbox": [
+    182.0,
+    169.0,
+    640.0,
+    204.0
+   ]
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "cls": "ifsc",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.65,
+   "line_index": 6,
+   "line_bbox": [
+    182.0,
+    171.0,
+    636.0,
+    202.0
+   ]
+  },
+  {
+   "image": "Cheque 120611.tif",
+   "cls": "date",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "top"
+   ],
+   "fraction_inside": 0.14,
+   "line_index": 0,
+   "line_bbox": [
+    1480.0,
+    47.0,
+    2306.0,
+    85.0
+   ]
+  },
+  {
+   "image": "Cheque 120611.tif",
+   "cls": "date",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "top"
+   ],
+   "fraction_inside": 0.14,
+   "line_index": 0,
+   "line_bbox": [
+    1480.0,
+    47.0,
+    2306.0,
+    85.0
+   ]
+  },
+  {
+   "image": "Cheque 120611.tif",
+   "cls": "date",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "top"
+   ],
+   "fraction_inside": 0.13,
+   "line_index": 0,
+   "line_bbox": [
+    1479.0,
+    49.0,
+    2307.0,
+    84.0
+   ]
+  },
+  {
+   "image": "Cheque 120611.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.82,
+   "line_index": 14,
+   "line_bbox": [
+    9.0,
+    236.0,
+    533.0,
+    259.0
+   ]
+  },
+  {
+   "image": "Cheque 120611.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.82,
+   "line_index": 14,
+   "line_bbox": [
+    9.0,
+    236.0,
+    533.0,
+    259.0
+   ]
+  },
+  {
+   "image": "Cheque 120611.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.83,
+   "line_index": 20,
+   "line_bbox": [
+    13.0,
+    237.0,
+    542.0,
+    260.0
+   ]
+  },
+  {
+   "image": "Cheque 120611.tif",
+   "cls": "amount_figures",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right"
+   ],
+   "fraction_inside": 0.52,
+   "line_index": 45,
+   "line_bbox": [
+    2293.0,
+    454.0,
+    2359.0,
+    476.0
+   ]
+  },
+  {
+   "image": "Cheque 120611.tif",
+   "cls": "amount_figures",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right"
+   ],
+   "fraction_inside": 0.52,
+   "line_index": 45,
+   "line_bbox": [
+    2293.0,
+    454.0,
+    2359.0,
+    476.0
+   ]
+  },
+  {
+   "image": "Cheque 120611.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right"
+   ],
+   "fraction_inside": 0.4,
+   "line_index": 47,
+   "line_bbox": [
+    249.0,
+    559.0,
+    2361.0,
+    583.0
+   ]
+  },
+  {
+   "image": "Cheque 120611.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right"
+   ],
+   "fraction_inside": 0.4,
+   "line_index": 47,
+   "line_bbox": [
+    249.0,
+    559.0,
+    2361.0,
+    583.0
+   ]
+  },
+  {
+   "image": "Cheque 120611.tif",
+   "cls": "account_number",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.22,
+   "line_index": 38,
+   "line_bbox": [
+    78.0,
+    557.0,
+    138.0,
+    583.0
+   ]
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "date",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "top"
+   ],
+   "fraction_inside": 0.11,
+   "line_index": 0,
+   "line_bbox": [
+    1482.0,
+    38.0,
+    2310.0,
+    80.0
+   ]
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "date",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "top"
+   ],
+   "fraction_inside": 0.11,
+   "line_index": 0,
+   "line_bbox": [
+    1482.0,
+    38.0,
+    2310.0,
+    80.0
+   ]
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.76,
+   "line_index": 17,
+   "line_bbox": [
+    10.0,
+    217.0,
+    390.0,
+    249.0
+   ]
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.48,
+   "line_index": 29,
+   "line_bbox": [
+    115.0,
+    325.0,
+    510.0,
+    356.0
+   ]
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.28,
+   "line_index": 30,
+   "line_bbox": [
+    484.0,
+    306.0,
+    871.0,
+    427.0
+   ]
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.33,
+   "line_index": 32,
+   "line_bbox": [
+    531.0,
+    333.0,
+    668.0,
+    354.0
+   ]
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.76,
+   "line_index": 17,
+   "line_bbox": [
+    10.0,
+    217.0,
+    390.0,
+    249.0
+   ]
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.48,
+   "line_index": 29,
+   "line_bbox": [
+    115.0,
+    325.0,
+    510.0,
+    356.0
+   ]
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.28,
+   "line_index": 30,
+   "line_bbox": [
+    484.0,
+    306.0,
+    871.0,
+    427.0
+   ]
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.33,
+   "line_index": 32,
+   "line_bbox": [
+    531.0,
+    333.0,
+    668.0,
+    354.0
+   ]
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.88,
+   "line_index": 20,
+   "line_bbox": [
+    16.0,
+    221.0,
+    758.0,
+    249.0
+   ]
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "bottom"
+   ],
+   "fraction_inside": 0.16,
+   "line_index": 26,
+   "line_bbox": [
+    81.0,
+    332.0,
+    117.0,
+    351.0
+   ]
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.42,
+   "line_index": 27,
+   "line_bbox": [
+    117.0,
+    329.0,
+    521.0,
+    355.0
+   ]
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "account_number",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.31,
+   "line_index": 37,
+   "line_bbox": [
+    78.0,
+    544.0,
+    139.0,
+    569.0
+   ]
+  },
+  {
+   "image": "Cheque 120615.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.69,
+   "line_index": 14,
+   "line_bbox": [
+    5.0,
+    211.0,
+    290.0,
+    240.0
+   ]
+  },
+  {
+   "image": "Cheque 120615.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.1,
+   "line_index": 26,
+   "line_bbox": [
+    640.0,
+    293.0,
+    1009.0,
+    409.0
+   ]
+  },
+  {
+   "image": "Cheque 120615.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.69,
+   "line_index": 14,
+   "line_bbox": [
+    5.0,
+    211.0,
+    290.0,
+    240.0
+   ]
+  },
+  {
+   "image": "Cheque 120615.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.1,
+   "line_index": 26,
+   "line_bbox": [
+    640.0,
+    293.0,
+    1009.0,
+    409.0
+   ]
+  },
+  {
+   "image": "Cheque 120615.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.71,
+   "line_index": 15,
+   "line_bbox": [
+    13.0,
+    214.0,
+    293.0,
+    238.0
+   ]
+  },
+  {
+   "image": "Cheque 120615.tif",
+   "cls": "amount_figures",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right"
+   ],
+   "fraction_inside": 0.87,
+   "line_index": 41,
+   "line_bbox": [
+    2122.0,
+    431.0,
+    2361.0,
+    458.0
+   ]
+  },
+  {
+   "image": "Cheque 120615.tif",
+   "cls": "amount_figures",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right"
+   ],
+   "fraction_inside": 0.87,
+   "line_index": 41,
+   "line_bbox": [
+    2122.0,
+    431.0,
+    2361.0,
+    458.0
+   ]
+  },
+  {
+   "image": "Cheque 120615.tif",
+   "cls": "amount_figures",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right"
+   ],
+   "fraction_inside": 0.86,
+   "line_index": 33,
+   "line_bbox": [
+    2099.0,
+    427.0,
+    2365.0,
+    461.0
+   ]
+  },
+  {
+   "image": "Cheque 120615.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right"
+   ],
+   "fraction_inside": 0.19,
+   "line_index": 48,
+   "line_bbox": [
+    1058.0,
+    540.0,
+    1251.0,
+    560.0
+   ]
+  },
+  {
+   "image": "Cheque 120615.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "bottom"
+   ],
+   "fraction_inside": 0.47,
+   "line_index": 52,
+   "line_bbox": [
+    84.0,
+    643.0,
+    765.0,
+    667.0
+   ]
+  },
+  {
+   "image": "Cheque 120615.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right"
+   ],
+   "fraction_inside": 0.19,
+   "line_index": 48,
+   "line_bbox": [
+    1058.0,
+    540.0,
+    1251.0,
+    560.0
+   ]
+  },
+  {
+   "image": "Cheque 120615.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "bottom"
+   ],
+   "fraction_inside": 0.47,
+   "line_index": 52,
+   "line_bbox": [
+    84.0,
+    643.0,
+    765.0,
+    667.0
+   ]
+  },
+  {
+   "image": "Cheque 120615.tif",
+   "cls": "account_number",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.26,
+   "line_index": 35,
+   "line_bbox": [
+    76.0,
+    533.0,
+    138.0,
+    561.0
+   ]
+  },
+  {
+   "image": "Cheque 120615.tif",
+   "cls": "account_number",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "fraction_inside": 0.18,
+   "line_index": 41,
+   "line_bbox": [
+    77.0,
+    643.0,
+    2363.0,
+    671.0
+   ]
+  },
+  {
+   "image": "Cheque 120616.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.89,
+   "line_index": 11,
+   "line_bbox": [
+    11.0,
+    229.0,
+    773.0,
+    261.0
+   ]
+  },
+  {
+   "image": "Cheque 120616.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.19,
+   "line_index": 17,
+   "line_bbox": [
+    522.0,
+    316.0,
+    922.0,
+    429.0
+   ]
+  },
+  {
+   "image": "Cheque 120616.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left"
+   ],
+   "fraction_inside": 0.89,
+   "line_index": 11,
+   "line_bbox": [
+    11.0,
+    229.0,
+    773.0,
+    261.0
+   ]
+  },
+  {
+   "image": "Cheque 120616.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.19,
+   "line_index": 17,
+   "line_bbox": [
+    522.0,
+    316.0,
+    922.0,
+    429.0
+   ]
+  },
+  {
+   "image": "Cheque 120616.tif",
+   "cls": "amount_figures",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right"
+   ],
+   "fraction_inside": 0.81,
+   "line_index": 27,
+   "line_bbox": [
+    2225.0,
+    458.0,
+    2365.0,
+    485.0
+   ]
+  },
+  {
+   "image": "Cheque 120616.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right"
+   ],
+   "fraction_inside": 0.14,
+   "line_index": 28,
+   "line_bbox": [
+    914.0,
+    559.0,
+    2362.0,
+    591.0
+   ]
+  },
+  {
+   "image": "Cheque 120616.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "bottom"
+   ],
+   "fraction_inside": 0.32,
+   "line_index": 31,
+   "line_bbox": [
+    81.0,
+    662.0,
+    624.0,
+    688.0
+   ]
+  },
+  {
+   "image": "Cheque 120616.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right"
+   ],
+   "fraction_inside": 0.14,
+   "line_index": 28,
+   "line_bbox": [
+    914.0,
+    559.0,
+    2362.0,
+    591.0
+   ]
+  },
+  {
+   "image": "Cheque 120616.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "bottom"
+   ],
+   "fraction_inside": 0.32,
+   "line_index": 31,
+   "line_bbox": [
+    81.0,
+    662.0,
+    624.0,
+    688.0
+   ]
+  },
+  {
+   "image": "Cheque 120616.tif",
+   "cls": "account_number",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "left",
+    "right",
+    "bottom"
+   ],
+   "fraction_inside": 0.23,
+   "line_index": 35,
+   "line_bbox": [
+    79.0,
+    662.0,
+    1316.0,
+    693.0
+   ]
+  },
+  {
+   "image": "Cheque 309091.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.21,
+   "line_index": 14,
+   "line_bbox": [
+    304.0,
+    337.0,
+    603.0,
+    444.0
+   ]
+  },
+  {
+   "image": "Cheque 309091.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.23,
+   "line_index": 15,
+   "line_bbox": [
+    593.0,
+    329.0,
+    1162.0,
+    457.0
+   ]
+  },
+  {
+   "image": "Cheque 309091.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.75,
+   "line_index": 16,
+   "line_bbox": [
+    1199.0,
+    344.0,
+    1310.0,
+    364.0
+   ]
+  },
+  {
+   "image": "Cheque 309091.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.21,
+   "line_index": 14,
+   "line_bbox": [
+    304.0,
+    337.0,
+    603.0,
+    444.0
+   ]
+  },
+  {
+   "image": "Cheque 309091.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.23,
+   "line_index": 15,
+   "line_bbox": [
+    593.0,
+    329.0,
+    1162.0,
+    457.0
+   ]
+  },
+  {
+   "image": "Cheque 309091.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.75,
+   "line_index": 16,
+   "line_bbox": [
+    1199.0,
+    344.0,
+    1310.0,
+    364.0
+   ]
+  },
+  {
+   "image": "Cheque 309091.tif",
+   "cls": "ifsc",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.1,
+   "line_index": 3,
+   "line_bbox": [
+    266.0,
+    123.0,
+    841.0,
+    153.0
+   ]
+  },
+  {
+   "image": "Cheque 309091.tif",
+   "cls": "ifsc",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.1,
+   "line_index": 3,
+   "line_bbox": [
+    266.0,
+    123.0,
+    841.0,
+    153.0
+   ]
+  },
+  {
+   "image": "Cheque 309091.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.16,
+   "line_index": 30,
+   "line_bbox": [
+    516.0,
+    622.0,
+    620.0,
+    660.0
+   ]
+  },
+  {
+   "image": "Cheque 309091.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.16,
+   "line_index": 30,
+   "line_bbox": [
+    516.0,
+    622.0,
+    620.0,
+    660.0
+   ]
+  },
+  {
+   "image": "Cheque 309094.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.79,
+   "line_index": 9,
+   "line_bbox": [
+    611.0,
+    217.0,
+    1444.0,
+    366.0
+   ]
+  },
+  {
+   "image": "Cheque 309094.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.79,
+   "line_index": 9,
+   "line_bbox": [
+    611.0,
+    217.0,
+    1444.0,
+    366.0
+   ]
+  },
+  {
+   "image": "Cheque 309094.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.87,
+   "line_index": 13,
+   "line_bbox": [
+    616.0,
+    226.0,
+    1415.0,
+    352.0
+   ]
+  },
+  {
+   "image": "Cheque 309094.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.5,
+   "line_index": 24,
+   "line_bbox": [
+    392.0,
+    622.0,
+    494.0,
+    658.0
+   ]
+  },
+  {
+   "image": "Cheque 309094.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.5,
+   "line_index": 25,
+   "line_bbox": [
+    525.0,
+    621.0,
+    629.0,
+    659.0
+   ]
+  },
+  {
+   "image": "Cheque 309094.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.5,
+   "line_index": 24,
+   "line_bbox": [
+    392.0,
+    622.0,
+    494.0,
+    658.0
+   ]
+  },
+  {
+   "image": "Cheque 309094.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.5,
+   "line_index": 25,
+   "line_bbox": [
+    525.0,
+    621.0,
+    629.0,
+    659.0
+   ]
+  },
+  {
+   "image": "Cheque 309094.tif",
+   "cls": "account_number",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.48,
+   "line_index": 24,
+   "line_bbox": [
+    392.0,
+    625.0,
+    627.0,
+    656.0
+   ]
+  },
+  {
+   "image": "Cheque 309101.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.11,
+   "line_index": 18,
+   "line_bbox": [
+    397.0,
+    609.0,
+    503.0,
+    645.0
+   ]
+  },
+  {
+   "image": "Cheque 309101.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.13,
+   "line_index": 19,
+   "line_bbox": [
+    527.0,
+    608.0,
+    632.0,
+    646.0
+   ]
+  },
+  {
+   "image": "Cheque 309101.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.11,
+   "line_index": 18,
+   "line_bbox": [
+    397.0,
+    609.0,
+    503.0,
+    645.0
+   ]
+  },
+  {
+   "image": "Cheque 309101.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.13,
+   "line_index": 19,
+   "line_bbox": [
+    527.0,
+    608.0,
+    632.0,
+    646.0
+   ]
+  },
+  {
+   "image": "Cheque 309102.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.21,
+   "line_index": 13,
+   "line_bbox": [
+    280.0,
+    306.0,
+    1747.0,
+    463.0
+   ]
+  },
+  {
+   "image": "Cheque 309102.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.21,
+   "line_index": 13,
+   "line_bbox": [
+    280.0,
+    306.0,
+    1747.0,
+    463.0
+   ]
+  },
+  {
+   "image": "Cheque 309102.tif",
+   "cls": "ifsc",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.14,
+   "line_index": 3,
+   "line_bbox": [
+    277.0,
+    104.0,
+    853.0,
+    140.0
+   ]
+  },
+  {
+   "image": "Cheque 309102.tif",
+   "cls": "ifsc",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.14,
+   "line_index": 3,
+   "line_bbox": [
+    277.0,
+    104.0,
+    853.0,
+    140.0
+   ]
+  },
+  {
+   "image": "Cheque 309102.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.11,
+   "line_index": 22,
+   "line_bbox": [
+    530.0,
+    606.0,
+    632.0,
+    644.0
+   ]
+  },
+  {
+   "image": "Cheque 309102.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.11,
+   "line_index": 22,
+   "line_bbox": [
+    530.0,
+    606.0,
+    632.0,
+    644.0
+   ]
+  },
+  {
+   "image": "Cheque 309107.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.23,
+   "line_index": 12,
+   "line_bbox": [
+    403.0,
+    319.0,
+    1215.0,
+    490.0
+   ]
+  },
+  {
+   "image": "Cheque 309107.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.23,
+   "line_index": 12,
+   "line_bbox": [
+    403.0,
+    319.0,
+    1215.0,
+    490.0
+   ]
+  },
+  {
+   "image": "Cheque 309107.tif",
+   "cls": "ifsc",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.12,
+   "line_index": 3,
+   "line_bbox": [
+    272.0,
+    129.0,
+    847.0,
+    165.0
+   ]
+  },
+  {
+   "image": "Cheque 309107.tif",
+   "cls": "ifsc",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.12,
+   "line_index": 3,
+   "line_bbox": [
+    272.0,
+    129.0,
+    847.0,
+    165.0
+   ]
+  },
+  {
+   "image": "Cheque 309107.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.15,
+   "line_index": 19,
+   "line_bbox": [
+    388.0,
+    631.0,
+    489.0,
+    665.0
+   ]
+  },
+  {
+   "image": "Cheque 309107.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.16,
+   "line_index": 20,
+   "line_bbox": [
+    521.0,
+    630.0,
+    624.0,
+    668.0
+   ]
+  },
+  {
+   "image": "Cheque 309107.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.15,
+   "line_index": 19,
+   "line_bbox": [
+    388.0,
+    631.0,
+    489.0,
+    665.0
+   ]
+  },
+  {
+   "image": "Cheque 309107.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.16,
+   "line_index": 20,
+   "line_bbox": [
+    521.0,
+    630.0,
+    624.0,
+    668.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.17,
+   "line_index": 7,
+   "line_bbox": [
+    1809.0,
+    176.0,
+    2251.0,
+    216.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.21,
+   "line_index": 15,
+   "line_bbox": [
+    398.0,
+    333.0,
+    775.0,
+    446.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.23,
+   "line_index": 16,
+   "line_bbox": [
+    816.0,
+    330.0,
+    1118.0,
+    449.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.17,
+   "line_index": 7,
+   "line_bbox": [
+    1809.0,
+    176.0,
+    2251.0,
+    216.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.21,
+   "line_index": 15,
+   "line_bbox": [
+    398.0,
+    333.0,
+    775.0,
+    446.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.23,
+   "line_index": 16,
+   "line_bbox": [
+    816.0,
+    330.0,
+    1118.0,
+    449.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top"
+   ],
+   "fraction_inside": 0.14,
+   "line_index": 7,
+   "line_bbox": [
+    1811.0,
+    178.0,
+    2250.0,
+    214.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top",
+    "bottom"
+   ],
+   "fraction_inside": 0.88,
+   "line_index": 8,
+   "line_bbox": [
+    498.0,
+    191.0,
+    1238.0,
+    359.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.23,
+   "line_index": 12,
+   "line_bbox": [
+    397.0,
+    332.0,
+    1110.0,
+    441.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "ifsc",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.25,
+   "line_index": 3,
+   "line_bbox": [
+    261.0,
+    134.0,
+    835.0,
+    166.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "ifsc",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.25,
+   "line_index": 3,
+   "line_bbox": [
+    261.0,
+    134.0,
+    835.0,
+    166.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "ifsc",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "right",
+    "top"
+   ],
+   "fraction_inside": 0.25,
+   "line_index": 3,
+   "line_bbox": [
+    263.0,
+    137.0,
+    832.0,
+    163.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.47,
+   "line_index": 24,
+   "line_bbox": [
+    382.0,
+    637.0,
+    483.0,
+    669.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.47,
+   "line_index": 25,
+   "line_bbox": [
+    515.0,
+    637.0,
+    615.0,
+    669.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.47,
+   "line_index": 24,
+   "line_bbox": [
+    382.0,
+    637.0,
+    483.0,
+    669.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.47,
+   "line_index": 25,
+   "line_bbox": [
+    515.0,
+    637.0,
+    615.0,
+    669.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "account_number",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.45,
+   "line_index": 19,
+   "line_bbox": [
+    381.0,
+    639.0,
+    483.0,
+    668.0
+   ]
+  },
+  {
+   "image": "Cheque 309112.tif",
+   "cls": "account_number",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.43,
+   "line_index": 20,
+   "line_bbox": [
+    512.0,
+    640.0,
+    613.0,
+    668.0
+   ]
+  },
+  {
+   "image": "Cheque 309119.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top",
+    "bottom"
+   ],
+   "fraction_inside": 0.82,
+   "line_index": 9,
+   "line_bbox": [
+    363.0,
+    214.0,
+    592.0,
+    346.0
+   ]
+  },
+  {
+   "image": "Cheque 309119.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top",
+    "bottom"
+   ],
+   "fraction_inside": 0.68,
+   "line_index": 10,
+   "line_bbox": [
+    602.0,
+    211.0,
+    1622.0,
+    370.0
+   ]
+  },
+  {
+   "image": "Cheque 309119.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.22,
+   "line_index": 14,
+   "line_bbox": [
+    363.0,
+    307.0,
+    1219.0,
+    475.0
+   ]
+  },
+  {
+   "image": "Cheque 309119.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top",
+    "bottom"
+   ],
+   "fraction_inside": 0.82,
+   "line_index": 9,
+   "line_bbox": [
+    363.0,
+    214.0,
+    592.0,
+    346.0
+   ]
+  },
+  {
+   "image": "Cheque 309119.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "top",
+    "bottom"
+   ],
+   "fraction_inside": 0.68,
+   "line_index": 10,
+   "line_bbox": [
+    602.0,
+    211.0,
+    1622.0,
+    370.0
+   ]
+  },
+  {
+   "image": "Cheque 309119.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.22,
+   "line_index": 14,
+   "line_bbox": [
+    363.0,
+    307.0,
+    1219.0,
+    475.0
+   ]
+  },
+  {
+   "image": "Cheque 309119.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.19,
+   "line_index": 11,
+   "line_bbox": [
+    373.0,
+    317.0,
+    1207.0,
+    456.0
+   ]
+  },
+  {
+   "image": "Cheque 309119.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.46,
+   "line_index": 21,
+   "line_bbox": [
+    386.0,
+    623.0,
+    488.0,
+    658.0
+   ]
+  },
+  {
+   "image": "Cheque 309119.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.4,
+   "line_index": 22,
+   "line_bbox": [
+    522.0,
+    625.0,
+    622.0,
+    660.0
+   ]
+  },
+  {
+   "image": "Cheque 309119.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.46,
+   "line_index": 21,
+   "line_bbox": [
+    386.0,
+    623.0,
+    488.0,
+    658.0
+   ]
+  },
+  {
+   "image": "Cheque 309119.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.4,
+   "line_index": 22,
+   "line_bbox": [
+    522.0,
+    625.0,
+    622.0,
+    660.0
+   ]
+  },
+  {
+   "image": "Cheque 309119.tif",
+   "cls": "account_number",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.44,
+   "line_index": 18,
+   "line_bbox": [
+    385.0,
+    624.0,
+    491.0,
+    658.0
+   ]
+  },
+  {
+   "image": "Cheque 309119.tif",
+   "cls": "account_number",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.34,
+   "line_index": 19,
+   "line_bbox": [
+    519.0,
+    629.0,
+    620.0,
+    658.0
+   ]
+  },
+  {
+   "image": "Cheque 309129.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.36,
+   "line_index": 16,
+   "line_bbox": [
+    940.0,
+    300.0,
+    1407.0,
+    407.0
+   ]
+  },
+  {
+   "image": "Cheque 309129.tif",
+   "cls": "payee",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.16,
+   "line_index": 17,
+   "line_bbox": [
+    467.0,
+    322.0,
+    916.0,
+    424.0
+   ]
+  },
+  {
+   "image": "Cheque 309129.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.36,
+   "line_index": 16,
+   "line_bbox": [
+    940.0,
+    300.0,
+    1407.0,
+    407.0
+   ]
+  },
+  {
+   "image": "Cheque 309129.tif",
+   "cls": "payee",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.16,
+   "line_index": 17,
+   "line_bbox": [
+    467.0,
+    322.0,
+    916.0,
+    424.0
+   ]
+  },
+  {
+   "image": "Cheque 309129.tif",
+   "cls": "payee",
+   "source": "F_S3",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.34,
+   "line_index": 14,
+   "line_bbox": [
+    940.0,
+    302.0,
+    1410.0,
+    408.0
+   ]
+  },
+  {
+   "image": "Cheque 309129.tif",
+   "cls": "account_number",
+   "source": "F_S0",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.11,
+   "line_index": 24,
+   "line_bbox": [
+    383.0,
+    623.0,
+    486.0,
+    658.0
+   ]
+  },
+  {
+   "image": "Cheque 309129.tif",
+   "cls": "account_number",
+   "source": "F_S1",
+   "kind": "OCR_LINE_STRADDLES_BOX_EDGE",
+   "edges": [
+    "bottom"
+   ],
+   "fraction_inside": 0.11,
+   "line_index": 24,
+   "line_bbox": [
+    383.0,
+    623.0,
+    486.0,
+    658.0
+   ]
+  }
+ ],
+ "possibly_empty_flags": [
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "ifsc",
+   "source": "all",
+   "kind": "NO_OCR_TEXT_INSIDE_BOX_POSSIBLY_EMPTY_FIELD_TO_CONFIRM"
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "ifsc",
+   "source": "all",
+   "kind": "NO_OCR_TEXT_INSIDE_BOX_POSSIBLY_EMPTY_FIELD_TO_CONFIRM"
+  },
+  {
+   "image": "Cheque 100832.tif",
+   "cls": "ifsc",
+   "source": "all",
+   "kind": "NO_OCR_TEXT_INSIDE_BOX_POSSIBLY_EMPTY_FIELD_TO_CONFIRM"
+  },
+  {
+   "image": "Cheque 100835.tif",
+   "cls": "ifsc",
+   "source": "all",
+   "kind": "NO_OCR_TEXT_INSIDE_BOX_POSSIBLY_EMPTY_FIELD_TO_CONFIRM"
+  }
+ ],
+ "size_outliers": [
+  {
+   "image": "Cheque 309102.tif",
+   "cls": "ifsc",
+   "dim": "width",
+   "z": 2.55
+  }
+ ],
+ "low_agreement_proposals": [
+  {
+   "image": "Cheque 083656.tif",
+   "cls": "amount_words",
+   "sources": [
+    "F_S1",
+    "F_S3"
+   ],
+   "iou": 0.17
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "cls": "amount_words",
+   "sources": [
+    "F_S1",
+    "F_S3"
+   ],
+   "iou": 0.11
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "cls": "bank_name",
+   "sources": [
+    "F_S1",
+    "F_S3"
+   ],
+   "iou": 0.42
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "cls": "bank_name",
+   "sources": [
+    "F_S1",
+    "F_S3"
+   ],
+   "iou": 0.0
+  }
+ ],
+ "proposals_with_fewer_than_3_sources": {
+  "bank_name": [
+   "Cheque 100828.tif",
+   "Cheque 100829.tif",
+   "Cheque 100832.tif",
+   "Cheque 100835.tif"
+  ],
+  "cheque_number": [],
+  "amount_words": [
+   "Cheque 083655.tif",
+   "Cheque 083658.tif",
+   "Cheque 100828.tif",
+   "Cheque 100829.tif",
+   "Cheque 100832.tif",
+   "Cheque 100835.tif",
+   "Cheque 120611.tif",
+   "Cheque 120616.tif",
+   "Cheque 309091.tif",
+   "Cheque 309102.tif",
+   "Cheque 309107.tif",
+   "Cheque 309112.tif",
+   "Cheque 309129.tif"
+  ]
+ },
+ "no_proposal": {
+  "bank_name": [],
+  "cheque_number": [
+   "Cheque 100828.tif",
+   "Cheque 100829.tif",
+   "Cheque 100832.tif",
+   "Cheque 100835.tif",
+   "Cheque 120611.tif",
+   "Cheque 120614.tif",
+   "Cheque 120615.tif",
+   "Cheque 120616.tif",
+   "Cheque 309091.tif",
+   "Cheque 309094.tif",
+   "Cheque 309101.tif",
+   "Cheque 309102.tif",
+   "Cheque 309107.tif",
+   "Cheque 309112.tif",
+   "Cheque 309119.tif",
+   "Cheque 309129.tif"
+  ],
+  "amount_words": [
+   "Cheque 120614.tif",
+   "Cheque 120615.tif",
+   "Cheque 309101.tif"
+  ]
+ },
+ "largest_overlaps": [
+  {
+   "image": "Cheque 100832.tif",
+   "a": "ifsc",
+   "b": "payee",
+   "intersection_px": 4785,
+   "frac_of_smaller": 0.263
+  },
+  {
+   "image": "Cheque 100828.tif",
+   "a": "ifsc",
+   "b": "payee",
+   "intersection_px": 3120,
+   "frac_of_smaller": 0.167
+  },
+  {
+   "image": "Cheque 100829.tif",
+   "a": "ifsc",
+   "b": "payee",
+   "intersection_px": 2745,
+   "frac_of_smaller": 0.153
+  },
+  {
+   "image": "Cheque 309094.tif",
+   "a": "date",
+   "b": "payee",
+   "intersection_px": 15480,
+   "frac_of_smaller": 0.146
+  },
+  {
+   "image": "Cheque 120614.tif",
+   "a": "date",
+   "b": "payee",
+   "intersection_px": 11220,
+   "frac_of_smaller": 0.123
+  }
+ ],
+ "per_class_ocr_evidence": {
+  "date": {
+   "F_S0_lines_inside": 85,
+   "F_S0_lines_straddling": 2,
+   "F_S1_lines_inside": 85,
+   "F_S1_lines_straddling": 2,
+   "F_S3_lines_inside": 114,
+   "F_S3_lines_straddling": 1
+  },
+  "payee": {
+   "F_S0_lines_inside": 86,
+   "F_S0_lines_straddling": 44,
+   "F_S1_lines_inside": 86,
+   "F_S1_lines_straddling": 44,
+   "F_S3_lines_inside": 65,
+   "F_S3_lines_straddling": 22
+  },
+  "amount_figures": {
+   "F_S0_lines_inside": 30,
+   "F_S0_lines_straddling": 6,
+   "F_S1_lines_inside": 30,
+   "F_S1_lines_straddling": 6,
+   "F_S3_lines_inside": 22,
+   "F_S3_lines_straddling": 2
+  },
+  "ifsc": {
+   "F_S0_lines_inside": 16,
+   "F_S0_lines_straddling": 11,
+   "F_S1_lines_inside": 16,
+   "F_S1_lines_straddling": 11,
+   "F_S3_lines_inside": 16,
+   "F_S3_lines_straddling": 6
+  },
+  "account_number": {
+   "F_S0_lines_inside": 51,
+   "F_S0_lines_straddling": 19,
+   "F_S1_lines_inside": 51,
+   "F_S1_lines_straddling": 19,
+   "F_S3_lines_inside": 53,
+   "F_S3_lines_straddling": 10
+  }
+ },
+ "text_extent_margins_vs_box": {
+  "date": {
+   "left": {
+    "median": 0.03,
+    "min": 0.005,
+    "n": 20
+   },
+   "right": {
+    "median": 0.079,
+    "min": 0.037,
+    "n": 20
+   },
+   "top": {
+    "median": 0.137,
+    "min": 0.03,
+    "n": 20
+   },
+   "bottom": {
+    "median": 0.089,
+    "min": -0.014,
+    "n": 20
+   }
+  },
+  "payee": {
+   "left": {
+    "median": 0.004,
+    "min": -0.002,
+    "n": 20
+   },
+   "right": {
+    "median": 0.03,
+    "min": -0.013,
+    "n": 20
+   },
+   "top": {
+    "median": 0.1,
+    "min": -0.068,
+    "n": 20
+   },
+   "bottom": {
+    "median": 0.139,
+    "min": -0.048,
+    "n": 20
+   }
+  },
+  "amount_figures": {
+   "left": {
+    "median": 0.043,
+    "min": 0.023,
+    "n": 18
+   },
+   "right": {
+    "median": 0.188,
+    "min": 0.038,
+    "n": 18
+   },
+   "top": {
+    "median": 0.172,
+    "min": 0.042,
+    "n": 18
+   },
+   "bottom": {
+    "median": 0.184,
+    "min": 0.076,
+    "n": 18
+   }
+  },
+  "ifsc": {
+   "left": {
+    "median": 0.038,
+    "min": 0.009,
+    "n": 16
+   },
+   "right": {
+    "median": 0.092,
+    "min": 0.033,
+    "n": 16
+   },
+   "top": {
+    "median": 0.119,
+    "min": -0.053,
+    "n": 16
+   },
+   "bottom": {
+    "median": 0.27,
+    "min": 0.111,
+    "n": 16
+   }
+  },
+  "account_number": {
+   "left": {
+    "median": 0.047,
+    "min": -0.001,
+    "n": 20
+   },
+   "right": {
+    "median": 0.21,
+    "min": 0.019,
+    "n": 20
+   },
+   "top": {
+    "median": 0.232,
+    "min": 0.019,
+    "n": 20
+   },
+   "bottom": {
+    "median": 0.243,
+    "min": 0.154,
+    "n": 20
+   }
+  }
+ },
+ "label_words_inside_boxes": {
+  "payee": {
+   "pay_label_line_inside": 20,
+   "bearer_label_line_inside": 12
+  },
+  "ifsc": {
+   "line_with_ifsc_word_inside": 12
+  },
+  "account_number": {
+   "line_with_account_word_inside": 10
+  }
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000078",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000078.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 77,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.16,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "34287",
+  "accountNumber": "335411513219",
+  "routingNumber": "991117743",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Sofia Rivera",
+  "amountNumeric": "481.36",
+  "amountWords": "Four hundred eighty-one and 36/100",
+  "chequeDate": "2026-11-01"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    46.7,
+    39.4
+   ],
+   [
+    346.7,
+    40.3
+   ],
+   [
+    346.6,
+    68.3
+   ],
+   [
+    46.6,
+    67.4
+   ]
+  ],
+  "chequeNumber": [
+   [
+    925.7,
+    39.9
+   ],
+   [
+    997.7,
+    40.1
+   ],
+   [
+    997.6,
+    66.1
+   ],
+   [
+    925.6,
+    65.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    176.3,
+    156.8
+   ],
+   [
+    308.3,
+    157.2
+   ],
+   [
+    308.3,
+    184.2
+   ],
+   [
+    176.3,
+    183.8
+   ]
+  ],
+  "payeeName": [
+   [
+    176.2,
+    215.8
+   ],
+   [
+    320.2,
+    216.2
+   ],
+   [
+    320.1,
+    240.2
+   ],
+   [
+    176.1,
+    239.8
+   ]
+  ],
+  "amountNumeric": [
+   [
+    205.0,
+    277.9
+   ],
+   [
+    316.0,
+    278.2
+   ],
+   [
+    315.9,
+    301.2
+   ],
+   [
+    204.9,
+    300.9
+   ]
+  ],
+  "amountWords": [
+   [
+    176.8,
+    334.8
+   ],
+   [
+    580.8,
+    335.9
+   ],
+   [
+    580.8,
+    362.9
+   ],
+   [
+    176.8,
+    361.8
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.4,
+    492.6
+   ],
+   [
+    263.4,
+    493.1
+   ],
+   [
+    263.3,
+    517.1
+   ],
+   [
+    85.3,
+    516.6
+   ]
+  ],
+  "accountNumber": [
+   [
+    330.4,
+    493.2
+   ],
+   [
+    569.4,
+    493.9
+   ],
+   [
+    569.3,
+    517.9
+   ],
+   [
+    330.3,
+    517.2
+   ]
+  ]
+ }
+}

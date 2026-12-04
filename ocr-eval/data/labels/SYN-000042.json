@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000042",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000042.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 41,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.19,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "72448",
+  "accountNumber": "5195243181",
+  "routingNumber": "996614681",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Oakwood Property Management",
+  "amountNumeric": "39.79",
+  "amountWords": "Thirty-nine and 79/100",
+  "chequeDate": "2026-04-12"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    46.8,
+    39.2
+   ],
+   [
+    385.8,
+    40.3
+   ],
+   [
+    385.7,
+    73.3
+   ],
+   [
+    46.7,
+    72.2
+   ]
+  ],
+  "chequeNumber": [
+   [
+    925.8,
+    40.1
+   ],
+   [
+    997.8,
+    40.3
+   ],
+   [
+    997.7,
+    66.3
+   ],
+   [
+    925.7,
+    66.1
+   ]
+  ],
+  "chequeDate": [
+   [
+    175.4,
+    156.6
+   ],
+   [
+    308.4,
+    157.1
+   ],
+   [
+    308.3,
+    184.1
+   ],
+   [
+    175.3,
+    183.6
+   ]
+  ],
+  "payeeName": [
+   [
+    175.2,
+    215.6
+   ],
+   [
+    587.2,
+    217.0
+   ],
+   [
+    587.1,
+    248.0
+   ],
+   [
+    175.1,
+    246.6
+   ]
+  ],
+  "amountNumeric": [
+   [
+    205.0,
+    278.7
+   ],
+   [
+    297.0,
+    279.0
+   ],
+   [
+    296.9,
+    301.0
+   ],
+   [
+    204.9,
+    300.7
+   ]
+  ],
+  "amountWords": [
+   [
+    174.8,
+    334.6
+   ],
+   [
+    424.8,
+    335.4
+   ],
+   [
+    424.7,
+    362.4
+   ],
+   [
+    174.7,
+    361.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.3,
+    492.3
+   ],
+   [
+    259.3,
+    492.9
+   ],
+   [
+    259.2,
+    516.9
+   ],
+   [
+    85.2,
+    516.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    327.3,
+    493.1
+   ],
+   [
+    521.3,
+    493.7
+   ],
+   [
+    521.2,
+    517.7
+   ],
+   [
+    327.2,
+    517.1
+   ]
+  ]
+ }
+}

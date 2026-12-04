@@ -1,0 +1,29 @@
+{
+ "LETTERS WRIITEN 1": {
+  "len_min_median_max": [
+   21,
+   36,
+   59
+  ],
+  "share_all_alpha_or_space": 0.0,
+  "share_with_digits": 1.0,
+  "share_with_space": 1.0,
+  "share_uppercase_only": 0.11,
+  "share_non_ascii": 0.01
+ },
+ "LETTERS WRITTEN 2": {
+  "len_min_median_max": [
+   6,
+   16,
+   30
+  ],
+  "share_all_alpha_or_space": 0.04,
+  "share_with_digits": 0.96,
+  "share_with_space": 0.63,
+  "share_uppercase_only": 0.12,
+  "share_non_ascii": 0.01
+ },
+ "writer_graph_components": 1,
+ "writers_same_as_user1_and_user2_on_a_cheque": 0,
+ "distinct_writer_pairs": 36
+}

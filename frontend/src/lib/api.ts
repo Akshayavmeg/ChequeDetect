@@ -180,6 +180,7 @@ export type ConfirmFieldName =
   | 'BANK_NAME'
   | 'CHEQUE_NUMBER'
   | 'IFSC'
+  | 'ACCOUNT_HOLDER_NAME'
 export type ConfirmAction = 'CONFIRM_AS_READ' | 'CORRECT' | 'MARK_UNREADABLE'
 export type ConfirmationStatusName = 'CONFIRMED_AS_READ' | 'CORRECTED' | 'MARKED_UNREADABLE'
 
@@ -568,7 +569,7 @@ export async function selectEnhancePayee(token: string, chequeId: string, body: 
 // A review outcome records the reviewer's assessment only: nothing is approved, rejected or paid. 'Not detected, needs review' is never proof that a field is absent.
 
 export type ReviewStatus = 'PENDING' | 'IN_REVIEW' | 'COMPLETED'
-export type ReviewOutcome = 'REVIEWED_NO_CONCERN' | 'CONCERN_RECORDED' | 'ESCALATED' | 'UNRESOLVED_DISPUTED' | 'APPROVED' | 'REJECTED'
+export type ReviewOutcome = 'REVIEWED_NO_CONCERN' | 'CONCERN_RECORDED' | 'ESCALATED' | 'UNRESOLVED_DISPUTED' | 'APPROVED' | 'REJECTED' | 'RETURNED_FOR_CORRECTION'
 
 export interface ReviewCaseSummary {
   caseId: string
@@ -752,21 +753,122 @@ export async function decideCheque(token: string, chequeId: string, decision: Re
   return completeReviewCase(token, c.caseId, decision, note, c.version)
 }
 
-// ---- Cross-record field comparison (read-only; reference data only where it legitimately exists) -------
-export type ComparisonResult = 'MATCH' | 'MISMATCH' | 'PARTIAL_MATCH' | 'NOT_AVAILABLE' | 'INCONCLUSIVE'
+// ---- Eight-field validation (M5): extracted values compared with the reference data that legitimately exists ----------
+// Descriptive only: no risk score, no approval or rejection. NOT_AVAILABLE / NOT_APPLICABLE / NOT_ASSESSED mean "could not be evaluated", never a pass.
+export type ComparisonResult = 'MATCH' | 'MISMATCH' | 'PARTIAL_MATCH' | 'INCONCLUSIVE' | 'NOT_AVAILABLE' | 'NOT_APPLICABLE' | 'NOT_ASSESSED'
+export type ValidationGroup = 'ACCOUNT' | 'CHEQUE_INFO' | 'TRANSACTION' | 'HISTORICAL'
 export interface FieldComparisonRow {
+  code: string
+  group: ValidationGroup
+  priority: 'CRITICAL' | 'HIGH'
   field: string
   extracted: string | null
   extractedBasis: string
   reference: string | null
+  normalized: string | null
   referenceSource: string
+  referenceProvenance: string
   result: ComparisonResult
   explanation: string
+  /** How a historical record was matched (EXACT, SAME_CHEQUE_REFERENCE, DUPLICATE_CANDIDATE, ...); null for non-historical rows. */
+  matchType: string | null
 }
-export interface FieldComparison { chequeId: string; bankingSource: string; rows: FieldComparisonRow[] }
+export interface FieldValidationSummary { total: number; assessed: number; match: number; mismatch: number; partialMatch: number; inconclusive: number; unavailable: number }
+export interface FieldValidation {
+  runId: string
+  runNumber: number
+  validatedAt: string
+  bankingSource: string | null
+  reused: boolean
+  summary: FieldValidationSummary
+  rows: FieldComparisonRow[]
+}
 
-export async function getFieldComparison(token: string, chequeId: string): Promise<FieldComparison> {
-  const res = await fetch(`${API_BASE}/cheques/${chequeId}/field-comparison`, { headers: { Authorization: `Bearer ${token}` } })
-  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not load the field comparison.'))
+/** The latest stored eight-field validation, or null (204) when none has been run yet. */
+export async function getFieldValidation(token: string, chequeId: string): Promise<FieldValidation | null> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/field-validation`, { headers: { Authorization: `Bearer ${token}` } })
+  if (res.status === 204) return null
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not load the field validation.'))
+  return res.json()
+}
+
+export async function runFieldValidation(token: string, chequeId: string): Promise<FieldValidation> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/field-validation`, { method: 'POST', headers: { Authorization: `Bearer ${token}` } })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not run the field validation.'))
+  return res.json()
+}
+
+export interface SignatureAnalysis {
+  chequeId: string
+  analyzedAt: string
+  ocrChequeNumber: string | null
+  chequeNumberBasis: string
+  ocrAccountNumber: string | null
+  accountBasis: string
+  model: { name: string; version: string | null }
+  extraction: { status: 'EXTRACTED' | 'NOT_FOUND'; usable: boolean; warnings: string[]; quality: Record<string, number>; image: string | null }
+  reference: { status: 'FOUND' | 'NOT_FOUND' | 'NOT_AVAILABLE' | 'AMBIGUOUS'; chequeNumber: string | null; accountNumber: string | null; count: number; image: string | null; specimen: string | null }
+  comparison: { status: 'MATCH' | 'MISMATCH' | 'INCONCLUSIVE' | 'NOT_AVAILABLE'; similarityPercent: number | null; similarity: number | null; thresholds: { match: number; mismatch: number } | null }
+  warnings: string[]
+  limitations: string[]
+}
+
+/** Runs signature extraction + reference lookup + Siamese comparison for one cheque. Nothing is stored or decided. */
+export async function runSignatureAnalysis(token: string, chequeId: string): Promise<SignatureAnalysis> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/signature-analysis`, { method: 'POST', headers: { Authorization: `Bearer ${token}` } })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Signature analysis could not be completed.'))
+  return res.json()
+}
+
+// ---- funds availability, deletion, assessment reports ---------------------------------------------------------------------
+export interface FundsAvailability {
+  chequeId: string
+  status: 'SUFFICIENT_FUNDS' | 'INSUFFICIENT_FUNDS' | 'NOT_AVAILABLE' | 'INCONCLUSIVE'
+  chequeNumber: string | null
+  referenceChequeNumber: string | null
+  chequeAmount: number | null
+  amountBasis: string
+  amountLowConfidence: boolean | null
+  availableBalance: number | null
+  difference: number | null
+  shortfall: number | null
+  referenceSource: string | null
+  balanceImportedAt: string | null
+  reasons: string[]
+  notice: string
+}
+
+/** Cheque amount against the MOCK reference balance of the same cheque number. Read-only; never a fraud signal. */
+export async function getFundsAvailability(token: string, chequeId: string): Promise<FundsAvailability> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/funds-availability`, { headers: { Authorization: `Bearer ${token}` } })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not load funds availability.'))
+  return res.json()
+}
+
+/** Global soft delete by the operator who uploaded the cheque. */
+export async function deleteCheque(token: string, chequeId: string, reason?: string): Promise<void> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}`, { method: 'DELETE', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ reason: reason?.trim() || null }) })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not delete the cheque.'))
+}
+
+export interface ReportSummary { reportId: string; chequeId: string; caseId: string | null; version: number; submittedBy: string; submittedAt: string; operatorComment: string | null }
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export interface AssessmentReportFull { summary: ReportSummary; report: any }
+
+export async function submitAssessmentReport(token: string, chequeId: string, comment?: string): Promise<ReportSummary> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/assessment-reports`, { method: 'POST', headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ comment: comment?.trim() || null }) })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not submit the report.'))
+  return res.json()
+}
+
+export async function listAssessmentReports(token: string, chequeId: string): Promise<ReportSummary[]> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/assessment-reports`, { headers: { Authorization: `Bearer ${token}` } })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not load the reports.'))
+  return res.json()
+}
+
+export async function getAssessmentReport(token: string, chequeId: string, version: number): Promise<AssessmentReportFull> {
+  const res = await fetch(`${API_BASE}/cheques/${chequeId}/assessment-reports/${version}`, { headers: { Authorization: `Bearer ${token}` } })
+  if (!res.ok) throw new ApiError(res.status, await errorMessage(res, 'Could not load the report.'))
   return res.json()
 }

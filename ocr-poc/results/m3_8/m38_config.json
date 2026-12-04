@@ -1,0 +1,24 @@
+{
+ "protocol": "M3.8-1",
+ "seeds": {"bootstrap": 20261201},
+ "bootstrap_resamples": 10000,
+ "crop_padding_rule": "pad = max(4, round(0.15 * box_height_px)) pixels added on all four sides of the annotated box, then clipped to the image; PNG (lossless), colour as stored; no resize, no rotation, no contrast change",
+ "crop_pad_fraction": 0.15,
+ "crop_pad_min_px": 4,
+ "crop_fields": {"date": "date", "amount": "amount_in_figures", "name": "payee_name"},
+ "threads": 2,
+ "mkldnn": false,
+ "container": {"network": "none", "memory": "3g", "memory_swap": "3g"},
+ "detector_v5": {"model_name": "PP-OCRv5_mobile_det", "dir": "/base/PP-OCRv5_mobile_det", "params": {"limit_side_len": 64, "limit_type": "min", "thresh": 0.3, "max_side_limit": 4000, "box_thresh": 0.6, "unclip_ratio": 1.5}},
+ "recognisers": {
+  "en_mobile": {"model_name": "en_PP-OCRv5_mobile_rec", "dir": "/models/en_PP-OCRv5_mobile_rec"},
+  "v6_small": {"model_name": "PP-OCRv6_small_rec", "dir": "/v6/PP-OCRv6_small_rec"},
+  "v6_medium": {"model_name": "PP-OCRv6_medium_rec", "dir": "/v6/PP-OCRv6_medium_rec"}
+ },
+ "full_pipelines_arm_c": {
+  "v6_small": {"det": ["PP-OCRv6_small_det", "/v6/PP-OCRv6_small_det"], "rec": ["PP-OCRv6_small_rec", "/v6/PP-OCRv6_small_rec"]},
+  "v6_medium": {"det": ["PP-OCRv6_medium_det", "/v6/PP-OCRv6_medium_det"], "rec": ["PP-OCRv6_medium_rec", "/v6/PP-OCRv6_medium_rec"]}
+ },
+ "per_image_timeout_s": 180,
+ "body_band_y": [0.03, 0.60]
+}

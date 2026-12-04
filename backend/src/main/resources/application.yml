@@ -47,6 +47,9 @@ app:
     connect-timeout-ms: 3000
     read-timeout-ms: 120000
     stale-after-seconds: 300
+  signature:
+    # Signature analysis runs in the AI service. Empty = the AI service base URL above. The reference dataset lives in the AI service, never behind a static URL.
+    base-url: ${SIGNATURE_SERVICE_URL:}
   ocr:
     dual:
       # EXPERIMENTAL Dual-OCR comparison (PP-OCRv5 baseline vs PP-OCRv6 Small candidate, same v5 detections). SHIPS DISABLED: while false no endpoint does any work and the
@@ -74,6 +77,9 @@ app:
       api-key: ${INTERNAL_API_KEY:}
       connect-timeout-ms: 3000
       read-timeout-ms: 900000
+  reference-data:
+    # Location of validation-dataset/Cheque_Extracted_Attributes.xlsx (a VISUAL TRANSCRIPTION, not bank-verified data). Read-only; imported only on an explicit ADMIN call.
+    workbook-path: ${APP_REFERENCE_WORKBOOK_PATH:}
   validation:
     # Business policy is configuration, never code. The date policy below is a DEVELOPMENT ASSUMPTION, not a MassMutual policy.
     time-zone: Asia/Kolkata
@@ -98,10 +104,12 @@ app:
   fraud:
     # M6 fraud analysis. EVERY module ships DISABLED: enabling one needs evaluation evidence and explicit approval (design F-12).
     # All thresholds are unvalidated assumptions: there is no labelled data and no base rate behind them.
+    # Enabled on the project owner's explicit instruction (2026-12-03): TAMPERING (a labelled image-forensics BASELINE, not a trained model; strength stays capped at WEAK), DUPLICATE (shows the M5 duplicate
+    # facts) and SIGNATURE (locate + quality; the comparison itself is the separate signature-analysis service). PATTERNS and ANOMALY stay OFF: Unusual Patterns is intentionally idle.
     modules:
-      TAMPERING: false
-      DUPLICATE: false
-      SIGNATURE: false
+      TAMPERING: true
+      DUPLICATE: true
+      SIGNATURE: true
       PATTERNS: false
       # M7 anomaly module (detectors A1/A2/A4/A5 exist but are unevaluated). Ships DISABLED; enabling needs evaluation evidence and explicit approval.
       ANOMALY: false

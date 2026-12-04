@@ -1,0 +1,1752 @@
+{
+ "runs": {
+  "F_S0": {
+   "protocol": "DUALOCR-2",
+   "run": "F_S0",
+   "failures": {},
+   "load_s": 6.64,
+   "wall_s": {
+    "n": 82,
+    "mean": 16.0561,
+    "median": 13.8307,
+    "p95": 29.9348,
+    "max": 37.8362
+   },
+   "cpu_s": {
+    "n": 82,
+    "mean": 29.8299,
+    "median": 26.0993,
+    "p95": 56.6947,
+    "max": 69.1254
+   },
+   "peak_rss_mb": 1573,
+   "cgroup_peak_mb": 1364,
+   "items": 82
+  },
+  "F_S1": {
+   "protocol": "DUALOCR-2",
+   "run": "F_S1",
+   "failures": {},
+   "load_s": 6.92,
+   "wall_s": {
+    "n": 82,
+    "mean": 12.7707,
+    "median": 11.8885,
+    "p95": 21.0583,
+    "max": 25.1442
+   },
+   "cpu_s": {
+    "n": 82,
+    "mean": 24.5964,
+    "median": 22.9551,
+    "p95": 41.5706,
+    "max": 48.2301
+   },
+   "peak_rss_mb": 1375,
+   "cgroup_peak_mb": 1161,
+   "items": 82
+  },
+  "F_S3": {
+   "protocol": "DUALOCR-2",
+   "run": "F_S3",
+   "failures": {},
+   "load_s": 13.33,
+   "wall_s": {
+    "n": 82,
+    "mean": 13.8013,
+    "median": 12.0545,
+    "p95": 25.475,
+    "max": 31.7571
+   },
+   "cpu_s": {
+    "n": 82,
+    "mean": 25.9204,
+    "median": 22.6246,
+    "p95": 47.7156,
+    "max": 57.9762
+   },
+   "peak_rss_mb": 1624,
+   "cgroup_peak_mb": 1409,
+   "items": 82
+  },
+  "RA_S0": {
+   "protocol": "DUALOCR-2",
+   "run": "RA_S0",
+   "failures": {},
+   "load_s": 9.62,
+   "wall_s": {
+    "n": 246,
+    "mean": 0.2341,
+    "median": 0.1879,
+    "p95": 0.4772,
+    "max": 0.6832
+   },
+   "cpu_s": {
+    "n": 246,
+    "mean": 0.4108,
+    "median": 0.3333,
+    "p95": 0.7491,
+    "max": 1.0792
+   },
+   "peak_rss_mb": 534,
+   "cgroup_peak_mb": 1064,
+   "items": 246
+  },
+  "RA_S1": {
+   "protocol": "DUALOCR-2",
+   "run": "RA_S1",
+   "failures": {},
+   "load_s": 4.26,
+   "wall_s": {
+    "n": 246,
+    "mean": 0.2095,
+    "median": 0.1642,
+    "p95": 0.4197,
+    "max": 0.6239
+   },
+   "cpu_s": {
+    "n": 246,
+    "mean": 0.3601,
+    "median": 0.289,
+    "p95": 0.6594,
+    "max": 0.8088
+   },
+   "peak_rss_mb": 481,
+   "cgroup_peak_mb": 267,
+   "items": 246
+  },
+  "RA_S2": {
+   "protocol": "DUALOCR-2",
+   "run": "RA_S2",
+   "failures": {},
+   "load_s": 6.94,
+   "wall_s": {
+    "n": 246,
+    "mean": 0.2008,
+    "median": 0.162,
+    "p95": 0.3778,
+    "max": 1.4656
+   },
+   "cpu_s": {
+    "n": 246,
+    "mean": 0.3082,
+    "median": 0.2734,
+    "p95": 0.5867,
+    "max": 1.0201
+   },
+   "peak_rss_mb": 533,
+   "cgroup_peak_mb": 318,
+   "items": 246
+  },
+  "RB_S0": {
+   "protocol": "DUALOCR-2",
+   "run": "RB_S0",
+   "failures": {},
+   "load_s": 4.79,
+   "wall_s": {
+    "n": 82,
+    "mean": 5.2237,
+    "median": 4.5385,
+    "p95": 10.4559,
+    "max": 12.8138
+   },
+   "cpu_s": {
+    "n": 82,
+    "mean": 10.5708,
+    "median": 9.0892,
+    "p95": 21.3978,
+    "max": 26.2243
+   },
+   "peak_rss_mb": 642,
+   "cgroup_peak_mb": 427,
+   "items": 82
+  },
+  "RB_S1": {
+   "protocol": "DUALOCR-2",
+   "run": "RB_S1",
+   "failures": {},
+   "load_s": 4.23,
+   "wall_s": {
+    "n": 82,
+    "mean": 5.522,
+    "median": 4.7137,
+    "p95": 11.9795,
+    "max": 12.9872
+   },
+   "cpu_s": {
+    "n": 82,
+    "mean": 11.2168,
+    "median": 9.6179,
+    "p95": 24.4645,
+    "max": 26.6092
+   },
+   "peak_rss_mb": 544,
+   "cgroup_peak_mb": 329,
+   "items": 82
+  },
+  "RB_S2": {
+   "protocol": "DUALOCR-2",
+   "run": "RB_S2",
+   "failures": {},
+   "load_s": 12.64,
+   "wall_s": {
+    "n": 82,
+    "mean": 4.2951,
+    "median": 3.2432,
+    "p95": 11.4115,
+    "max": 14.8079
+   },
+   "cpu_s": {
+    "n": 82,
+    "mean": 8.5981,
+    "median": 6.5083,
+    "p95": 22.5776,
+    "max": 30.1201
+   },
+   "peak_rss_mb": 680,
+   "cgroup_peak_mb": 464,
+   "items": 82
+  }
+ },
+ "RA": {
+  "S0": {
+   "date": {
+    "n_scorable": 40,
+    "exact": {
+     "correct": 1,
+     "n": 40,
+     "ci95": [
+      0.004,
+      0.129
+     ]
+    },
+    "present": {
+     "correct": 2,
+     "n": 40,
+     "ci95": [
+      0.014,
+      0.165
+     ]
+    },
+    "mean_cer": 0.503
+   },
+   "amount": {
+    "n_scorable": 38,
+    "exact": {
+     "correct": 7,
+     "n": 38,
+     "ci95": [
+      0.092,
+      0.334
+     ]
+    },
+    "present": {
+     "correct": 10,
+     "n": 38,
+     "ci95": [
+      0.15,
+      0.42
+     ]
+    },
+    "mean_cer": 0.306
+   },
+   "name": {
+    "n_scorable": 35,
+    "present": {
+     "correct": 0,
+     "n": 35,
+     "ci95": [
+      0.0,
+      0.099
+     ]
+    },
+    "mean_cer": 0.426
+   },
+   "payee_reads_beginning_with_pay": {
+    "count": 35,
+    "of": 82,
+    "contain_bearer_or_order": 5
+   },
+   "empty_reads": 5,
+   "failures": 0
+  },
+  "S1": {
+   "date": {
+    "n_scorable": 40,
+    "exact": {
+     "correct": 3,
+     "n": 40,
+     "ci95": [
+      0.026,
+      0.199
+     ]
+    },
+    "present": {
+     "correct": 3,
+     "n": 40,
+     "ci95": [
+      0.026,
+      0.199
+     ]
+    },
+    "mean_cer": 0.447
+   },
+   "amount": {
+    "n_scorable": 38,
+    "exact": {
+     "correct": 12,
+     "n": 38,
+     "ci95": [
+      0.191,
+      0.475
+     ]
+    },
+    "present": {
+     "correct": 17,
+     "n": 38,
+     "ci95": [
+      0.301,
+      0.603
+     ]
+    },
+    "mean_cer": 0.184
+   },
+   "name": {
+    "n_scorable": 35,
+    "present": {
+     "correct": 4,
+     "n": 35,
+     "ci95": [
+      0.045,
+      0.26
+     ]
+    },
+    "mean_cer": 0.194
+   },
+   "payee_reads_beginning_with_pay": {
+    "count": 53,
+    "of": 82,
+    "contain_bearer_or_order": 8
+   },
+   "empty_reads": 7,
+   "failures": 0
+  },
+  "S2": {
+   "date": {
+    "n_scorable": 40,
+    "exact": {
+     "correct": 1,
+     "n": 40,
+     "ci95": [
+      0.004,
+      0.129
+     ]
+    },
+    "present": {
+     "correct": 1,
+     "n": 40,
+     "ci95": [
+      0.004,
+      0.129
+     ]
+    },
+    "mean_cer": 0.656
+   },
+   "amount": {
+    "n_scorable": 38,
+    "exact": {
+     "correct": 7,
+     "n": 38,
+     "ci95": [
+      0.092,
+      0.334
+     ]
+    },
+    "present": {
+     "correct": 19,
+     "n": 38,
+     "ci95": [
+      0.348,
+      0.652
+     ]
+    },
+    "mean_cer": 0.208
+   },
+   "name": {
+    "n_scorable": 35,
+    "present": {
+     "correct": 1,
+     "n": 35,
+     "ci95": [
+      0.005,
+      0.145
+     ]
+    },
+    "mean_cer": 0.227
+   },
+   "payee_reads_beginning_with_pay": {
+    "count": 71,
+    "of": 82,
+    "contain_bearer_or_order": 13
+   },
+   "empty_reads": 19,
+   "failures": 0
+  }
+ },
+ "RB": {
+  "S0": {
+   "summary": {
+    "name": {
+     "n_scorable": 35,
+     "e2e": {
+      "correct": 2,
+      "n": 35,
+      "ci95": [
+       0.016,
+       0.186
+      ]
+     },
+     "pres_full": {
+      "correct": 5,
+      "n": 35,
+      "ci95": [
+       0.063,
+       0.294
+      ]
+     },
+     "pres_band": {
+      "correct": 5,
+      "n": 35,
+      "ci95": [
+       0.063,
+       0.294
+      ]
+     },
+     "mean_cer_full": 0.177,
+     "near_le_0.2_cer_full": 22,
+     "mean_cer_band": 0.178,
+     "near_le_0.2_cer_band": 22
+    },
+    "amount": {
+     "n_scorable": 38,
+     "e2e": {
+      "correct": 4,
+      "n": 38,
+      "ci95": [
+       0.042,
+       0.241
+      ]
+     },
+     "pres_full": {
+      "correct": 18,
+      "n": 38,
+      "ci95": [
+       0.325,
+       0.627
+      ]
+     },
+     "pres_band": {
+      "correct": 18,
+      "n": 38,
+      "ci95": [
+       0.325,
+       0.627
+      ]
+     }
+    },
+    "words": {
+     "n_scorable": 32,
+     "e2e": {
+      "correct": 0,
+      "n": 32,
+      "ci95": [
+       0.0,
+       0.107
+      ]
+     },
+     "pres_full": {
+      "correct": 0,
+      "n": 32,
+      "ci95": [
+       0.0,
+       0.107
+      ]
+     },
+     "pres_band": {
+      "correct": 0,
+      "n": 32,
+      "ci95": [
+       0.0,
+       0.107
+      ]
+     },
+     "mean_cer_full": 0.327,
+     "near_le_0.2_cer_full": 11,
+     "mean_cer_band": 0.33,
+     "near_le_0.2_cer_band": 11
+    },
+    "date": {
+     "n_scorable": 40,
+     "e2e": {
+      "correct": 17,
+      "n": 40,
+      "ci95": [
+       0.285,
+       0.578
+      ]
+     },
+     "pres_full": {
+      "correct": 17,
+      "n": 40,
+      "ci95": [
+       0.285,
+       0.578
+      ]
+     },
+     "pres_band": {
+      "correct": 17,
+      "n": 40,
+      "ci95": [
+       0.285,
+       0.578
+      ]
+     }
+    },
+    "chequeNumber": {
+     "n": 82,
+     "e2e": {
+      "correct": 76,
+      "n": 82,
+      "ci95": [
+       0.849,
+       0.966
+      ]
+     },
+     "pres_full": {
+      "correct": 77,
+      "n": 82,
+      "ci95": [
+       0.865,
+       0.974
+      ]
+     }
+    }
+   },
+   "diagnostics": {
+    "regions_found": 2937,
+    "images_with_no_text": 0,
+    "failures": 0,
+    "images_with_merged_pay_line": 2,
+    "images_with_lone_pay_line": 76,
+    "images_with_bearer_or_order_line": 82
+   }
+  },
+  "S1": {
+   "summary": {
+    "name": {
+     "n_scorable": 35,
+     "e2e": {
+      "correct": 4,
+      "n": 35,
+      "ci95": [
+       0.045,
+       0.26
+      ]
+     },
+     "pres_full": {
+      "correct": 12,
+      "n": 35,
+      "ci95": [
+       0.208,
+       0.508
+      ]
+     },
+     "pres_band": {
+      "correct": 12,
+      "n": 35,
+      "ci95": [
+       0.208,
+       0.508
+      ]
+     },
+     "mean_cer_full": 0.117,
+     "near_le_0.2_cer_full": 29,
+     "mean_cer_band": 0.117,
+     "near_le_0.2_cer_band": 29
+    },
+    "amount": {
+     "n_scorable": 38,
+     "e2e": {
+      "correct": 4,
+      "n": 38,
+      "ci95": [
+       0.042,
+       0.241
+      ]
+     },
+     "pres_full": {
+      "correct": 29,
+      "n": 38,
+      "ci95": [
+       0.608,
+       0.87
+      ]
+     },
+     "pres_band": {
+      "correct": 29,
+      "n": 38,
+      "ci95": [
+       0.608,
+       0.87
+      ]
+     }
+    },
+    "words": {
+     "n_scorable": 32,
+     "e2e": {
+      "correct": 1,
+      "n": 32,
+      "ci95": [
+       0.006,
+       0.157
+      ]
+     },
+     "pres_full": {
+      "correct": 5,
+      "n": 32,
+      "ci95": [
+       0.069,
+       0.318
+      ]
+     },
+     "pres_band": {
+      "correct": 5,
+      "n": 32,
+      "ci95": [
+       0.069,
+       0.318
+      ]
+     },
+     "mean_cer_full": 0.231,
+     "near_le_0.2_cer_full": 18,
+     "mean_cer_band": 0.234,
+     "near_le_0.2_cer_band": 18
+    },
+    "date": {
+     "n_scorable": 40,
+     "e2e": {
+      "correct": 20,
+      "n": 40,
+      "ci95": [
+       0.352,
+       0.648
+      ]
+     },
+     "pres_full": {
+      "correct": 20,
+      "n": 40,
+      "ci95": [
+       0.352,
+       0.648
+      ]
+     },
+     "pres_band": {
+      "correct": 20,
+      "n": 40,
+      "ci95": [
+       0.352,
+       0.648
+      ]
+     }
+    },
+    "chequeNumber": {
+     "n": 82,
+     "e2e": {
+      "correct": 79,
+      "n": 82,
+      "ci95": [
+       0.898,
+       0.987
+      ]
+     },
+     "pres_full": {
+      "correct": 82,
+      "n": 82,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     }
+    }
+   },
+   "diagnostics": {
+    "regions_found": 2937,
+    "images_with_no_text": 0,
+    "failures": 0,
+    "images_with_merged_pay_line": 1,
+    "images_with_lone_pay_line": 76,
+    "images_with_bearer_or_order_line": 82
+   }
+  },
+  "S2": {
+   "summary": {
+    "name": {
+     "n_scorable": 35,
+     "e2e": {
+      "correct": 5,
+      "n": 35,
+      "ci95": [
+       0.063,
+       0.294
+      ]
+     },
+     "pres_full": {
+      "correct": 12,
+      "n": 35,
+      "ci95": [
+       0.208,
+       0.508
+      ]
+     },
+     "pres_band": {
+      "correct": 12,
+      "n": 35,
+      "ci95": [
+       0.208,
+       0.508
+      ]
+     },
+     "mean_cer_full": 0.106,
+     "near_le_0.2_cer_full": 30,
+     "mean_cer_band": 0.106,
+     "near_le_0.2_cer_band": 30
+    },
+    "amount": {
+     "n_scorable": 38,
+     "e2e": {
+      "correct": 4,
+      "n": 38,
+      "ci95": [
+       0.042,
+       0.241
+      ]
+     },
+     "pres_full": {
+      "correct": 29,
+      "n": 38,
+      "ci95": [
+       0.608,
+       0.87
+      ]
+     },
+     "pres_band": {
+      "correct": 29,
+      "n": 38,
+      "ci95": [
+       0.608,
+       0.87
+      ]
+     }
+    },
+    "words": {
+     "n_scorable": 32,
+     "e2e": {
+      "correct": 0,
+      "n": 32,
+      "ci95": [
+       0.0,
+       0.107
+      ]
+     },
+     "pres_full": {
+      "correct": 6,
+      "n": 32,
+      "ci95": [
+       0.089,
+       0.353
+      ]
+     },
+     "pres_band": {
+      "correct": 6,
+      "n": 32,
+      "ci95": [
+       0.089,
+       0.353
+      ]
+     },
+     "mean_cer_full": 0.211,
+     "near_le_0.2_cer_full": 18,
+     "mean_cer_band": 0.214,
+     "near_le_0.2_cer_band": 18
+    },
+    "date": {
+     "n_scorable": 40,
+     "e2e": {
+      "correct": 20,
+      "n": 40,
+      "ci95": [
+       0.352,
+       0.648
+      ]
+     },
+     "pres_full": {
+      "correct": 19,
+      "n": 40,
+      "ci95": [
+       0.329,
+       0.625
+      ]
+     },
+     "pres_band": {
+      "correct": 19,
+      "n": 40,
+      "ci95": [
+       0.329,
+       0.625
+      ]
+     }
+    },
+    "chequeNumber": {
+     "n": 82,
+     "e2e": {
+      "correct": 82,
+      "n": 82,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     },
+     "pres_full": {
+      "correct": 82,
+      "n": 82,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     }
+    }
+   },
+   "diagnostics": {
+    "regions_found": 2937,
+    "images_with_no_text": 0,
+    "failures": 0,
+    "images_with_merged_pay_line": 0,
+    "images_with_lone_pay_line": 76,
+    "images_with_bearer_or_order_line": 82
+   }
+  }
+ },
+ "F": {
+  "S0": {
+   "summary": {
+    "name": {
+     "n_scorable": 35,
+     "e2e": {
+      "correct": 2,
+      "n": 35,
+      "ci95": [
+       0.016,
+       0.186
+      ]
+     },
+     "pres_full": {
+      "correct": 2,
+      "n": 35,
+      "ci95": [
+       0.016,
+       0.186
+      ]
+     },
+     "pres_band": {
+      "correct": 2,
+      "n": 35,
+      "ci95": [
+       0.016,
+       0.186
+      ]
+     },
+     "mean_cer_full": 0.207,
+     "near_le_0.2_cer_full": 19,
+     "mean_cer_band": 0.209,
+     "near_le_0.2_cer_band": 19
+    },
+    "amount": {
+     "n_scorable": 38,
+     "e2e": {
+      "correct": 4,
+      "n": 38,
+      "ci95": [
+       0.042,
+       0.241
+      ]
+     },
+     "pres_full": {
+      "correct": 18,
+      "n": 38,
+      "ci95": [
+       0.325,
+       0.627
+      ]
+     },
+     "pres_band": {
+      "correct": 18,
+      "n": 38,
+      "ci95": [
+       0.325,
+       0.627
+      ]
+     }
+    },
+    "words": {
+     "n_scorable": 32,
+     "e2e": {
+      "correct": 0,
+      "n": 32,
+      "ci95": [
+       0.0,
+       0.107
+      ]
+     },
+     "pres_full": {
+      "correct": 0,
+      "n": 32,
+      "ci95": [
+       0.0,
+       0.107
+      ]
+     },
+     "pres_band": {
+      "correct": 0,
+      "n": 32,
+      "ci95": [
+       0.0,
+       0.107
+      ]
+     },
+     "mean_cer_full": 0.343,
+     "near_le_0.2_cer_full": 10,
+     "mean_cer_band": 0.345,
+     "near_le_0.2_cer_band": 10
+    },
+    "date": {
+     "n_scorable": 40,
+     "e2e": {
+      "correct": 17,
+      "n": 40,
+      "ci95": [
+       0.285,
+       0.578
+      ]
+     },
+     "pres_full": {
+      "correct": 17,
+      "n": 40,
+      "ci95": [
+       0.285,
+       0.578
+      ]
+     },
+     "pres_band": {
+      "correct": 17,
+      "n": 40,
+      "ci95": [
+       0.285,
+       0.578
+      ]
+     }
+    },
+    "chequeNumber": {
+     "n": 82,
+     "e2e": {
+      "correct": 76,
+      "n": 82,
+      "ci95": [
+       0.849,
+       0.966
+      ]
+     },
+     "pres_full": {
+      "correct": 77,
+      "n": 82,
+      "ci95": [
+       0.865,
+       0.974
+      ]
+     }
+    }
+   },
+   "diagnostics": {
+    "regions_found": 2937,
+    "images_with_no_text": 0,
+    "failures": 0,
+    "images_with_merged_pay_line": 2,
+    "images_with_lone_pay_line": 76,
+    "images_with_bearer_or_order_line": 82
+   }
+  },
+  "S1": {
+   "summary": {
+    "name": {
+     "n_scorable": 35,
+     "e2e": {
+      "correct": 4,
+      "n": 35,
+      "ci95": [
+       0.045,
+       0.26
+      ]
+     },
+     "pres_full": {
+      "correct": 9,
+      "n": 35,
+      "ci95": [
+       0.142,
+       0.421
+      ]
+     },
+     "pres_band": {
+      "correct": 9,
+      "n": 35,
+      "ci95": [
+       0.142,
+       0.421
+      ]
+     },
+     "mean_cer_full": 0.145,
+     "near_le_0.2_cer_full": 25,
+     "mean_cer_band": 0.145,
+     "near_le_0.2_cer_band": 25
+    },
+    "amount": {
+     "n_scorable": 38,
+     "e2e": {
+      "correct": 4,
+      "n": 38,
+      "ci95": [
+       0.042,
+       0.241
+      ]
+     },
+     "pres_full": {
+      "correct": 29,
+      "n": 38,
+      "ci95": [
+       0.608,
+       0.87
+      ]
+     },
+     "pres_band": {
+      "correct": 29,
+      "n": 38,
+      "ci95": [
+       0.608,
+       0.87
+      ]
+     }
+    },
+    "words": {
+     "n_scorable": 32,
+     "e2e": {
+      "correct": 1,
+      "n": 32,
+      "ci95": [
+       0.006,
+       0.157
+      ]
+     },
+     "pres_full": {
+      "correct": 5,
+      "n": 32,
+      "ci95": [
+       0.069,
+       0.318
+      ]
+     },
+     "pres_band": {
+      "correct": 5,
+      "n": 32,
+      "ci95": [
+       0.069,
+       0.318
+      ]
+     },
+     "mean_cer_full": 0.241,
+     "near_le_0.2_cer_full": 15,
+     "mean_cer_band": 0.244,
+     "near_le_0.2_cer_band": 15
+    },
+    "date": {
+     "n_scorable": 40,
+     "e2e": {
+      "correct": 21,
+      "n": 40,
+      "ci95": [
+       0.375,
+       0.671
+      ]
+     },
+     "pres_full": {
+      "correct": 21,
+      "n": 40,
+      "ci95": [
+       0.375,
+       0.671
+      ]
+     },
+     "pres_band": {
+      "correct": 21,
+      "n": 40,
+      "ci95": [
+       0.375,
+       0.671
+      ]
+     }
+    },
+    "chequeNumber": {
+     "n": 82,
+     "e2e": {
+      "correct": 77,
+      "n": 82,
+      "ci95": [
+       0.865,
+       0.974
+      ]
+     },
+     "pres_full": {
+      "correct": 82,
+      "n": 82,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     }
+    }
+   },
+   "diagnostics": {
+    "regions_found": 2937,
+    "images_with_no_text": 0,
+    "failures": 0,
+    "images_with_merged_pay_line": 1,
+    "images_with_lone_pay_line": 76,
+    "images_with_bearer_or_order_line": 82
+   }
+  },
+  "S3": {
+   "summary": {
+    "name": {
+     "n_scorable": 35,
+     "e2e": {
+      "correct": 11,
+      "n": 35,
+      "ci95": [
+       0.186,
+       0.48
+      ]
+     },
+     "pres_full": {
+      "correct": 13,
+      "n": 35,
+      "ci95": [
+       0.232,
+       0.537
+      ]
+     },
+     "pres_band": {
+      "correct": 13,
+      "n": 35,
+      "ci95": [
+       0.232,
+       0.537
+      ]
+     },
+     "mean_cer_full": 0.154,
+     "near_le_0.2_cer_full": 24,
+     "mean_cer_band": 0.16,
+     "near_le_0.2_cer_band": 24
+    },
+    "amount": {
+     "n_scorable": 38,
+     "e2e": {
+      "correct": 9,
+      "n": 38,
+      "ci95": [
+       0.13,
+       0.392
+      ]
+     },
+     "pres_full": {
+      "correct": 28,
+      "n": 38,
+      "ci95": [
+       0.58,
+       0.85
+      ]
+     },
+     "pres_band": {
+      "correct": 28,
+      "n": 38,
+      "ci95": [
+       0.58,
+       0.85
+      ]
+     }
+    },
+    "words": {
+     "n_scorable": 32,
+     "e2e": {
+      "correct": 0,
+      "n": 32,
+      "ci95": [
+       0.0,
+       0.107
+      ]
+     },
+     "pres_full": {
+      "correct": 2,
+      "n": 32,
+      "ci95": [
+       0.017,
+       0.201
+      ]
+     },
+     "pres_band": {
+      "correct": 2,
+      "n": 32,
+      "ci95": [
+       0.017,
+       0.201
+      ]
+     },
+     "mean_cer_full": 0.392,
+     "near_le_0.2_cer_full": 10,
+     "mean_cer_band": 0.394,
+     "near_le_0.2_cer_band": 10
+    },
+    "date": {
+     "n_scorable": 40,
+     "e2e": {
+      "correct": 13,
+      "n": 40,
+      "ci95": [
+       0.201,
+       0.48
+      ]
+     },
+     "pres_full": {
+      "correct": 13,
+      "n": 40,
+      "ci95": [
+       0.201,
+       0.48
+      ]
+     },
+     "pres_band": {
+      "correct": 13,
+      "n": 40,
+      "ci95": [
+       0.201,
+       0.48
+      ]
+     }
+    },
+    "chequeNumber": {
+     "n": 82,
+     "e2e": {
+      "correct": 82,
+      "n": 82,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     },
+     "pres_full": {
+      "correct": 82,
+      "n": 82,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     }
+    }
+   },
+   "diagnostics": {
+    "regions_found": 2878,
+    "images_with_no_text": 0,
+    "failures": 0,
+    "images_with_merged_pay_line": 0,
+    "images_with_lone_pay_line": 76,
+    "images_with_bearer_or_order_line": 82
+   }
+  }
+ },
+ "contrasts": {
+  "P1-P4 S2 vs S0 (R-B)": {
+   "binary": {
+    "name/e2e": {
+     "n": 35,
+     "only_baseline_right": 0,
+     "only_candidate_right": 3,
+     "mcnemar_p": 0.25
+    },
+    "name/pres_band": {
+     "n": 35,
+     "only_baseline_right": 0,
+     "only_candidate_right": 7,
+     "mcnemar_p": 0.0156
+    },
+    "amount/e2e": {
+     "n": 38,
+     "only_baseline_right": 2,
+     "only_candidate_right": 2,
+     "mcnemar_p": 1.0
+    },
+    "amount/pres_band": {
+     "n": 38,
+     "only_baseline_right": 1,
+     "only_candidate_right": 12,
+     "mcnemar_p": 0.0034
+    },
+    "words/e2e": {
+     "n": 32,
+     "only_baseline_right": 0,
+     "only_candidate_right": 0,
+     "mcnemar_p": 1.0
+    },
+    "words/pres_band": {
+     "n": 32,
+     "only_baseline_right": 0,
+     "only_candidate_right": 6,
+     "mcnemar_p": 0.0312
+    },
+    "date/e2e": {
+     "n": 40,
+     "only_baseline_right": 2,
+     "only_candidate_right": 5,
+     "mcnemar_p": 0.4531
+    },
+    "date/pres_band": {
+     "n": 40,
+     "only_baseline_right": 3,
+     "only_candidate_right": 5,
+     "mcnemar_p": 0.7266
+    }
+   },
+   "cer": {
+    "name/cer_band": {
+     "n": 35,
+     "mean_diff_candidate_minus_baseline": -0.0722,
+     "boot95": [
+      -0.0971,
+      -0.0487
+     ]
+    },
+    "words/cer_band": {
+     "n": 32,
+     "mean_diff_candidate_minus_baseline": -0.1157,
+     "boot95": [
+      -0.1417,
+      -0.0904
+     ]
+    }
+   },
+   "chequeNumber/e2e": {
+    "n": 82,
+    "only_baseline_right": 0,
+    "only_candidate_right": 6,
+    "mcnemar_p": 0.0312
+   }
+  },
+  "P5-P8 S3 vs S0 (F)": {
+   "binary": {
+    "name/e2e": {
+     "n": 35,
+     "only_baseline_right": 0,
+     "only_candidate_right": 9,
+     "mcnemar_p": 0.0039
+    },
+    "name/pres_band": {
+     "n": 35,
+     "only_baseline_right": 0,
+     "only_candidate_right": 11,
+     "mcnemar_p": 0.001
+    },
+    "amount/e2e": {
+     "n": 38,
+     "only_baseline_right": 1,
+     "only_candidate_right": 6,
+     "mcnemar_p": 0.125
+    },
+    "amount/pres_band": {
+     "n": 38,
+     "only_baseline_right": 2,
+     "only_candidate_right": 12,
+     "mcnemar_p": 0.0129
+    },
+    "words/e2e": {
+     "n": 32,
+     "only_baseline_right": 0,
+     "only_candidate_right": 0,
+     "mcnemar_p": 1.0
+    },
+    "words/pres_band": {
+     "n": 32,
+     "only_baseline_right": 0,
+     "only_candidate_right": 2,
+     "mcnemar_p": 0.5
+    },
+    "date/e2e": {
+     "n": 40,
+     "only_baseline_right": 8,
+     "only_candidate_right": 4,
+     "mcnemar_p": 0.3877
+    },
+    "date/pres_band": {
+     "n": 40,
+     "only_baseline_right": 8,
+     "only_candidate_right": 4,
+     "mcnemar_p": 0.3877
+    }
+   },
+   "cer": {
+    "name/cer_band": {
+     "n": 35,
+     "mean_diff_candidate_minus_baseline": -0.0491,
+     "boot95": [
+      -0.1138,
+      0.0183
+     ]
+    },
+    "words/cer_band": {
+     "n": 32,
+     "mean_diff_candidate_minus_baseline": 0.049,
+     "boot95": [
+      -0.0453,
+      0.1448
+     ]
+    }
+   },
+   "chequeNumber/e2e": {
+    "n": 82,
+    "only_baseline_right": 0,
+    "only_candidate_right": 6,
+    "mcnemar_p": 0.0312
+   }
+  },
+  "S1 vs S0 (R-B) [secondary]": {
+   "binary": {
+    "name/e2e": {
+     "n": 35,
+     "only_baseline_right": 0,
+     "only_candidate_right": 2,
+     "mcnemar_p": 0.5
+    },
+    "name/pres_band": {
+     "n": 35,
+     "only_baseline_right": 1,
+     "only_candidate_right": 8,
+     "mcnemar_p": 0.0391
+    },
+    "amount/e2e": {
+     "n": 38,
+     "only_baseline_right": 3,
+     "only_candidate_right": 3,
+     "mcnemar_p": 1.0
+    },
+    "amount/pres_band": {
+     "n": 38,
+     "only_baseline_right": 0,
+     "only_candidate_right": 11,
+     "mcnemar_p": 0.001
+    },
+    "words/e2e": {
+     "n": 32,
+     "only_baseline_right": 0,
+     "only_candidate_right": 1,
+     "mcnemar_p": 1.0
+    },
+    "words/pres_band": {
+     "n": 32,
+     "only_baseline_right": 0,
+     "only_candidate_right": 5,
+     "mcnemar_p": 0.0625
+    },
+    "date/e2e": {
+     "n": 40,
+     "only_baseline_right": 1,
+     "only_candidate_right": 4,
+     "mcnemar_p": 0.375
+    },
+    "date/pres_band": {
+     "n": 40,
+     "only_baseline_right": 1,
+     "only_candidate_right": 4,
+     "mcnemar_p": 0.375
+    }
+   },
+   "cer": {
+    "name/cer_band": {
+     "n": 35,
+     "mean_diff_candidate_minus_baseline": -0.0615,
+     "boot95": [
+      -0.0867,
+      -0.0362
+     ]
+    },
+    "words/cer_band": {
+     "n": 32,
+     "mean_diff_candidate_minus_baseline": -0.0956,
+     "boot95": [
+      -0.1244,
+      -0.0687
+     ]
+    }
+   },
+   "chequeNumber/e2e": {
+    "n": 82,
+    "only_baseline_right": 3,
+    "only_candidate_right": 6,
+    "mcnemar_p": 0.5078
+   }
+  },
+  "S1 vs S0 (F) [secondary]": {
+   "binary": {
+    "name/e2e": {
+     "n": 35,
+     "only_baseline_right": 0,
+     "only_candidate_right": 2,
+     "mcnemar_p": 0.5
+    },
+    "name/pres_band": {
+     "n": 35,
+     "only_baseline_right": 0,
+     "only_candidate_right": 7,
+     "mcnemar_p": 0.0156
+    },
+    "amount/e2e": {
+     "n": 38,
+     "only_baseline_right": 3,
+     "only_candidate_right": 3,
+     "mcnemar_p": 1.0
+    },
+    "amount/pres_band": {
+     "n": 38,
+     "only_baseline_right": 0,
+     "only_candidate_right": 11,
+     "mcnemar_p": 0.001
+    },
+    "words/e2e": {
+     "n": 32,
+     "only_baseline_right": 0,
+     "only_candidate_right": 1,
+     "mcnemar_p": 1.0
+    },
+    "words/pres_band": {
+     "n": 32,
+     "only_baseline_right": 0,
+     "only_candidate_right": 5,
+     "mcnemar_p": 0.0625
+    },
+    "date/e2e": {
+     "n": 40,
+     "only_baseline_right": 0,
+     "only_candidate_right": 4,
+     "mcnemar_p": 0.125
+    },
+    "date/pres_band": {
+     "n": 40,
+     "only_baseline_right": 0,
+     "only_candidate_right": 4,
+     "mcnemar_p": 0.125
+    }
+   },
+   "cer": {
+    "name/cer_band": {
+     "n": 35,
+     "mean_diff_candidate_minus_baseline": -0.0637,
+     "boot95": [
+      -0.0884,
+      -0.0399
+     ]
+    },
+    "words/cer_band": {
+     "n": 32,
+     "mean_diff_candidate_minus_baseline": -0.1007,
+     "boot95": [
+      -0.1294,
+      -0.0735
+     ]
+    }
+   },
+   "chequeNumber/e2e": {
+    "n": 82,
+    "only_baseline_right": 5,
+    "only_candidate_right": 6,
+    "mcnemar_p": 1.0
+   }
+  },
+  "S3 vs S2 [secondary]": {
+   "binary": {
+    "name/e2e": {
+     "n": 35,
+     "only_baseline_right": 0,
+     "only_candidate_right": 6,
+     "mcnemar_p": 0.0312
+    },
+    "name/pres_band": {
+     "n": 35,
+     "only_baseline_right": 2,
+     "only_candidate_right": 3,
+     "mcnemar_p": 1.0
+    },
+    "amount/e2e": {
+     "n": 38,
+     "only_baseline_right": 0,
+     "only_candidate_right": 5,
+     "mcnemar_p": 0.0625
+    },
+    "amount/pres_band": {
+     "n": 38,
+     "only_baseline_right": 4,
+     "only_candidate_right": 3,
+     "mcnemar_p": 1.0
+    },
+    "words/e2e": {
+     "n": 32,
+     "only_baseline_right": 0,
+     "only_candidate_right": 0,
+     "mcnemar_p": 1.0
+    },
+    "words/pres_band": {
+     "n": 32,
+     "only_baseline_right": 4,
+     "only_candidate_right": 0,
+     "mcnemar_p": 0.125
+    },
+    "date/e2e": {
+     "n": 40,
+     "only_baseline_right": 8,
+     "only_candidate_right": 1,
+     "mcnemar_p": 0.0391
+    },
+    "date/pres_band": {
+     "n": 40,
+     "only_baseline_right": 7,
+     "only_candidate_right": 1,
+     "mcnemar_p": 0.0703
+    }
+   },
+   "cer": {
+    "name/cer_band": {
+     "n": 35,
+     "mean_diff_candidate_minus_baseline": 0.0535,
+     "boot95": [
+      -0.0159,
+      0.1252
+     ]
+    },
+    "words/cer_band": {
+     "n": 32,
+     "mean_diff_candidate_minus_baseline": 0.1799,
+     "boot95": [
+      0.0825,
+      0.277
+     ]
+    }
+   },
+   "chequeNumber/e2e": {
+    "n": 82,
+    "only_baseline_right": 0,
+    "only_candidate_right": 0,
+    "mcnemar_p": 1.0
+   }
+  }
+ },
+ "determinism": {
+  "RA_S1": {
+   "items": 246,
+   "compared": 246,
+   "identical": 246
+  },
+  "RA_S2": {
+   "items": 246,
+   "compared": 246,
+   "identical": 246
+  },
+  "RB_S1": {
+   "items": 82,
+   "compared": 82,
+   "identical": 82
+  },
+  "RB_S2": {
+   "items": 82,
+   "compared": 82,
+   "identical": 82
+  }
+ },
+ "contrasts_RA_secondary": {
+  "S2 vs S0": {
+   "date": {
+    "n": 40,
+    "mean_cer_diff": 0.1531,
+    "boot95": [
+     0.0625,
+     0.2469
+    ],
+    "only_baseline_exact": 1,
+    "only_candidate_exact": 1,
+    "mcnemar_p": 1.0
+   },
+   "amount": {
+    "n": 38,
+    "mean_cer_diff": -0.098,
+    "boot95": [
+     -0.1686,
+     -0.0302
+    ],
+    "only_baseline_exact": 4,
+    "only_candidate_exact": 4,
+    "mcnemar_p": 1.0
+   },
+   "name": {
+    "n": 35,
+    "mean_cer_diff": -0.1994,
+    "boot95": [
+     -0.2564,
+     -0.138
+    ]
+   }
+  },
+  "S1 vs S0": {
+   "date": {
+    "n": 40,
+    "mean_cer_diff": -0.0563,
+    "boot95": [
+     -0.1344,
+     0.025
+    ],
+    "only_baseline_exact": 1,
+    "only_candidate_exact": 3,
+    "mcnemar_p": 0.625
+   },
+   "amount": {
+    "n": 38,
+    "mean_cer_diff": -0.1219,
+    "boot95": [
+     -0.1867,
+     -0.0592
+    ],
+    "only_baseline_exact": 3,
+    "only_candidate_exact": 8,
+    "mcnemar_p": 0.2266
+   },
+   "name": {
+    "n": 35,
+    "mean_cer_diff": -0.2323,
+    "boot95": [
+     -0.286,
+     -0.1748
+    ]
+   }
+  }
+ }
+}

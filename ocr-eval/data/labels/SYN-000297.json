@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000297",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000297.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 296,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -0.54,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 51,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "17492",
+  "accountNumber": "1650424468",
+  "routingNumber": "991191989",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Apex Plumbing LLC",
+  "amountNumeric": "11.86",
+  "amountWords": "Eleven and 86/100",
+  "chequeDate": "2026-01-13"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    54.6,
+    52.3
+   ],
+   [
+    260.2,
+    53.5
+   ],
+   [
+    259.6,
+    73.9
+   ],
+   [
+    53.9,
+    72.7
+   ]
+  ],
+  "chequeNumber": [
+   [
+    655.8,
+    54.4
+   ],
+   [
+    702.3,
+    54.7
+   ],
+   [
+    701.7,
+    73.5
+   ],
+   [
+    655.2,
+    73.3
+   ]
+  ],
+  "chequeDate": [
+   [
+    140.2,
+    137.9
+   ],
+   [
+    231.4,
+    138.5
+   ],
+   [
+    230.7,
+    158.1
+   ],
+   [
+    139.5,
+    157.6
+   ]
+  ],
+  "payeeName": [
+   [
+    138.1,
+    180.8
+   ],
+   [
+    305.3,
+    181.8
+   ],
+   [
+    304.5,
+    204.3
+   ],
+   [
+    137.3,
+    203.4
+   ]
+  ],
+  "amountNumeric": [
+   [
+    159.2,
+    226.1
+   ],
+   [
+    220.9,
+    226.4
+   ],
+   [
+    220.3,
+    243.1
+   ],
+   [
+    158.6,
+    242.8
+   ]
+  ],
+  "amountWords": [
+   [
+    137.3,
+    267.4
+   ],
+   [
+    275.0,
+    268.1
+   ],
+   [
+    274.4,
+    287.0
+   ],
+   [
+    136.6,
+    286.3
+   ]
+  ],
+  "routingNumber": [
+   [
+    71.0,
+    382.0
+   ],
+   [
+    193.1,
+    382.6
+   ],
+   [
+    192.5,
+    400.1
+   ],
+   [
+    70.4,
+    399.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    239.7,
+    382.8
+   ],
+   [
+    376.0,
+    383.5
+   ],
+   [
+    375.4,
+    400.9
+   ],
+   [
+    239.1,
+    400.3
+   ]
+  ]
+ }
+}

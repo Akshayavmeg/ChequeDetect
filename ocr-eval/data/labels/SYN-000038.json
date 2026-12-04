@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000038",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000038.png",
+ "tier": "clean",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 37,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.27,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "75608",
+  "accountNumber": "49782931120",
+  "routingNumber": "995060676",
+  "bankName": "Cedar Valley Savings",
+  "payeeName": "Harbor City Electric",
+  "amountNumeric": "5679.28",
+  "amountWords": "Five thousand six hundred seventy-nine and 28/100",
+  "chequeDate": "2026-11-13"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    413.1,
+    33.1
+   ],
+   [
+    791.1,
+    34.9
+   ],
+   [
+    790.9,
+    76.9
+   ],
+   [
+    412.9,
+    75.1
+   ]
+  ],
+  "chequeNumber": [
+   [
+    98.1,
+    40.6
+   ],
+   [
+    158.1,
+    40.9
+   ],
+   [
+    158.0,
+    61.9
+   ],
+   [
+    98.0,
+    61.6
+   ]
+  ],
+  "chequeDate": [
+   [
+    896.8,
+    115.4
+   ],
+   [
+    1124.7,
+    116.5
+   ],
+   [
+    1124.6,
+    147.5
+   ],
+   [
+    896.6,
+    146.4
+   ]
+  ],
+  "payeeName": [
+   [
+    168.4,
+    198.0
+   ],
+   [
+    457.4,
+    199.3
+   ],
+   [
+    457.2,
+    241.3
+   ],
+   [
+    168.2,
+    240.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    119.9,
+    299.7
+   ],
+   [
+    217.9,
+    300.2
+   ],
+   [
+    217.8,
+    323.2
+   ],
+   [
+    119.8,
+    322.7
+   ]
+  ],
+  "amountWords": [
+   [
+    386.9,
+    296.0
+   ],
+   [
+    946.9,
+    298.6
+   ],
+   [
+    946.7,
+    333.6
+   ],
+   [
+    386.7,
+    331.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.0,
+    491.6
+   ],
+   [
+    263.0,
+    492.4
+   ],
+   [
+    262.9,
+    516.4
+   ],
+   [
+    84.9,
+    515.6
+   ]
+  ],
+  "accountNumber": [
+   [
+    329.0,
+    492.7
+   ],
+   [
+    550.0,
+    493.8
+   ],
+   [
+    549.9,
+    517.8
+   ],
+   [
+    328.9,
+    516.7
+   ]
+  ]
+ }
+}

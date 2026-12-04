@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000182",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000182.jpg",
+ "tier": "moderate",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 181,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 1.61,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 72,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "41545",
+  "accountNumber": "5246565682",
+  "routingNumber": "999987030",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Priya Haddad",
+  "amountNumeric": "1010.66",
+  "amountWords": "One thousand ten and 66/100",
+  "chequeDate": "2026-04-08"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    338.9,
+    72.2
+   ],
+   [
+    807.0,
+    56.5
+   ],
+   [
+    808.1,
+    94.1
+   ],
+   [
+    339.6,
+    109.5
+   ]
+  ],
+  "chequeNumber": [
+   [
+    119.4,
+    87.5
+   ],
+   [
+    170.2,
+    85.8
+   ],
+   [
+    170.5,
+    104.4
+   ],
+   [
+    119.7,
+    106.0
+   ]
+  ],
+  "chequeDate": [
+   [
+    841.1,
+    130.8
+   ],
+   [
+    983.1,
+    126.2
+   ],
+   [
+    984.2,
+    161.3
+   ],
+   [
+    842.1,
+    165.8
+   ]
+  ],
+  "payeeName": [
+   [
+    182.1,
+    225.7
+   ],
+   [
+    344.3,
+    220.7
+   ],
+   [
+    345.3,
+    270.7
+   ],
+   [
+    182.9,
+    275.6
+   ]
+  ],
+  "amountNumeric": [
+   [
+    142.4,
+    315.1
+   ],
+   [
+    264.2,
+    311.6
+   ],
+   [
+    264.5,
+    333.1
+   ],
+   [
+    142.7,
+    336.6
+   ]
+  ],
+  "amountWords": [
+   [
+    381.1,
+    304.6
+   ],
+   [
+    676.5,
+    296.0
+   ],
+   [
+    677.2,
+    324.9
+   ],
+   [
+    381.6,
+    333.3
+   ]
+  ],
+  "routingNumber": [
+   [
+    115.3,
+    489.6
+   ],
+   [
+    276.1,
+    485.5
+   ],
+   [
+    276.5,
+    507.1
+   ],
+   [
+    115.6,
+    511.2
+   ]
+  ],
+  "accountNumber": [
+   [
+    337.5,
+    483.9
+   ],
+   [
+    516.9,
+    479.2
+   ],
+   [
+    517.3,
+    500.9
+   ],
+   [
+    337.9,
+    505.5
+   ]
+  ]
+ }
+}

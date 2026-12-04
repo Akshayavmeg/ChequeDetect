@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000228",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000228.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 227,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -1.94,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 36,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "083981",
+  "accountNumber": "269074027580",
+  "routingNumber": "992186472",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Elena Mendoza",
+  "amountNumeric": "10.60",
+  "amountWords": "Ten and 60/100",
+  "chequeDate": "2026-08-30"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    42.4,
+    43.6
+   ],
+   [
+    260.8,
+    51.9
+   ],
+   [
+    260.1,
+    71.4
+   ],
+   [
+    41.6,
+    63.2
+   ]
+  ],
+  "chequeNumber": [
+   [
+    680.2,
+    66.5
+   ],
+   [
+    742.8,
+    68.9
+   ],
+   [
+    742.3,
+    86.9
+   ],
+   [
+    679.7,
+    84.5
+   ]
+  ],
+  "chequeDate": [
+   [
+    133.3,
+    128.8
+   ],
+   [
+    230.2,
+    132.4
+   ],
+   [
+    229.5,
+    151.3
+   ],
+   [
+    132.5,
+    147.7
+   ]
+  ],
+  "payeeName": [
+   [
+    132.4,
+    170.1
+   ],
+   [
+    270.2,
+    175.2
+   ],
+   [
+    269.6,
+    192.0
+   ],
+   [
+    131.7,
+    186.9
+   ]
+  ],
+  "amountNumeric": [
+   [
+    153.3,
+    214.4
+   ],
+   [
+    219.8,
+    216.8
+   ],
+   [
+    219.2,
+    232.9
+   ],
+   [
+    152.7,
+    230.5
+   ]
+  ],
+  "amountWords": [
+   [
+    128.4,
+    253.6
+   ],
+   [
+    252.6,
+    258.0
+   ],
+   [
+    251.9,
+    276.3
+   ],
+   [
+    127.7,
+    271.8
+   ]
+  ],
+  "routingNumber": [
+   [
+    58.7,
+    362.6
+   ],
+   [
+    189.2,
+    367.1
+   ],
+   [
+    188.6,
+    384.0
+   ],
+   [
+    58.1,
+    379.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    237.5,
+    368.7
+   ],
+   [
+    413.5,
+    374.8
+   ],
+   [
+    412.9,
+    391.7
+   ],
+   [
+    236.9,
+    385.7
+   ]
+  ]
+ }
+}

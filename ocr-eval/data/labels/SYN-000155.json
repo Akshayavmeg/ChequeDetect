@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000155",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000155.jpg",
+ "tier": "moderate",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 154,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": -0.92,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 78,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "63218",
+  "accountNumber": "125734804258",
+  "routingNumber": "991330481",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Oakwood Property Management",
+  "amountNumeric": "1584.44",
+  "amountWords": "One thousand five hundred eighty-four and 44/100",
+  "chequeDate": "2026-08-21"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    394.5,
+    64.9
+   ],
+   [
+    776.6,
+    69.5
+   ],
+   [
+    775.8,
+    98.1
+   ],
+   [
+    393.6,
+    93.3
+   ]
+  ],
+  "chequeNumber": [
+   [
+    134.2,
+    69.7
+   ],
+   [
+    185.9,
+    70.3
+   ],
+   [
+    185.3,
+    89.0
+   ],
+   [
+    133.7,
+    88.3
+   ]
+  ],
+  "chequeDate": [
+   [
+    848.2,
+    141.1
+   ],
+   [
+    1045.8,
+    143.7
+   ],
+   [
+    1044.9,
+    176.1
+   ],
+   [
+    847.3,
+    173.4
+   ]
+  ],
+  "payeeName": [
+   [
+    190.6,
+    206.3
+   ],
+   [
+    618.8,
+    212.3
+   ],
+   [
+    617.7,
+    252.5
+   ],
+   [
+    189.4,
+    246.3
+   ]
+  ],
+  "amountNumeric": [
+   [
+    143.3,
+    293.6
+   ],
+   [
+    234.4,
+    295.0
+   ],
+   [
+    233.6,
+    321.7
+   ],
+   [
+    142.5,
+    320.3
+   ]
+  ],
+  "amountWords": [
+   [
+    384.9,
+    295.5
+   ],
+   [
+    933.0,
+    303.9
+   ],
+   [
+    932.0,
+    338.0
+   ],
+   [
+    383.9,
+    329.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    111.1,
+    470.2
+   ],
+   [
+    266.6,
+    472.9
+   ],
+   [
+    265.9,
+    494.3
+   ],
+   [
+    110.4,
+    491.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    327.5,
+    474.0
+   ],
+   [
+    542.6,
+    477.8
+   ],
+   [
+    542.0,
+    499.3
+   ],
+   [
+    326.9,
+    495.4
+   ]
+  ]
+ }
+}

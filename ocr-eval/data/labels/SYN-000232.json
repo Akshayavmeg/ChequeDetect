@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000232",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000232.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 231,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -4.09,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 44,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "065605",
+  "accountNumber": "11765583670",
+  "routingNumber": "993889422",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Jordan Rivera",
+  "amountNumeric": "12944.59",
+  "amountWords": "Twelve thousand nine hundred forty-four and 59/100",
+  "chequeDate": "2026-02-27"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "hard",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    811.7,
+    99.9
+   ],
+   [
+    869.6,
+    105.1
+   ],
+   [
+    868.4,
+    122.3
+   ],
+   [
+    810.6,
+    117.2
+   ]
+  ],
+  "chequeDate": [
+   [
+    660.2,
+    132.0
+   ],
+   [
+    785.1,
+    143.1
+   ],
+   [
+    783.8,
+    165.8
+   ],
+   [
+    659.3,
+    154.9
+   ]
+  ],
+  "payeeName": [
+   [
+    215.1,
+    141.0
+   ],
+   [
+    372.3,
+    154.7
+   ],
+   [
+    372.2,
+    182.4
+   ],
+   [
+    215.7,
+    168.8
+   ]
+  ],
+  "amountNumeric": [
+   [
+    741.2,
+    193.4
+   ],
+   [
+    836.2,
+    201.7
+   ],
+   [
+    834.7,
+    224.1
+   ],
+   [
+    740.0,
+    215.8
+   ]
+  ],
+  "amountWords": [
+   [
+    73.4,
+    186.9
+   ],
+   [
+    557.3,
+    228.7
+   ],
+   [
+    556.7,
+    253.8
+   ],
+   [
+    74.5,
+    212.3
+   ]
+  ],
+  "bankName": [
+   [
+    70.3,
+    300.4
+   ],
+   [
+    258.6,
+    316.3
+   ],
+   [
+    258.9,
+    333.3
+   ],
+   [
+    71.0,
+    317.5
+   ]
+  ],
+  "routingNumber": [
+   [
+    100.9,
+    354.5
+   ],
+   [
+    226.9,
+    365.0
+   ],
+   [
+    227.2,
+    381.1
+   ],
+   [
+    101.5,
+    370.6
+   ]
+  ],
+  "accountNumber": [
+   [
+    274.9,
+    369.0
+   ],
+   [
+    429.0,
+    381.9
+   ],
+   [
+    428.8,
+    397.9
+   ],
+   [
+    275.1,
+    385.1
+   ]
+  ]
+ }
+}

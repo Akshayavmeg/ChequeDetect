@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000136",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000136.jpg",
+ "tier": "moderate",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 135,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": -1.08,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 85,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "67387",
+  "accountNumber": "5759718004",
+  "routingNumber": "991644313",
+  "bankName": "Summit Ridge Bank",
+  "payeeName": "Oakwood Property Management",
+  "amountNumeric": "7452.90",
+  "amountWords": "Seven thousand four hundred fifty-two and 90/100",
+  "chequeDate": "2026-08-10"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1010.0,
+    84.1
+   ],
+   [
+    1064.5,
+    85.0
+   ],
+   [
+    1064.4,
+    106.7
+   ],
+   [
+    1009.8,
+    105.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    822.4,
+    143.9
+   ],
+   [
+    925.1,
+    145.5
+   ],
+   [
+    925.0,
+    175.3
+   ],
+   [
+    822.3,
+    173.8
+   ]
+  ],
+  "payeeName": [
+   [
+    267.2,
+    195.4
+   ],
+   [
+    696.1,
+    201.8
+   ],
+   [
+    696.1,
+    256.9
+   ],
+   [
+    267.7,
+    250.6
+   ]
+  ],
+  "amountNumeric": [
+   [
+    928.4,
+    217.0
+   ],
+   [
+    1020.9,
+    218.3
+   ],
+   [
+    1020.8,
+    244.5
+   ],
+   [
+    928.3,
+    243.2
+   ]
+  ],
+  "amountWords": [
+   [
+    86.3,
+    265.9
+   ],
+   [
+    644.4,
+    274.1
+   ],
+   [
+    644.5,
+    316.5
+   ],
+   [
+    86.8,
+    308.3
+   ]
+  ],
+  "bankName": [
+   [
+    79.1,
+    409.7
+   ],
+   [
+    271.9,
+    412.5
+   ],
+   [
+    272.2,
+    439.4
+   ],
+   [
+    79.4,
+    436.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    117.1,
+    478.3
+   ],
+   [
+    278.0,
+    480.6
+   ],
+   [
+    278.2,
+    502.1
+   ],
+   [
+    117.3,
+    499.8
+   ]
+  ],
+  "accountNumber": [
+   [
+    339.4,
+    481.5
+   ],
+   [
+    519.2,
+    484.1
+   ],
+   [
+    519.3,
+    505.6
+   ],
+   [
+    339.6,
+    503.0
+   ]
+  ]
+ }
+}

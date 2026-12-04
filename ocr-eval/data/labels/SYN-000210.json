@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000210",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000210.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 209,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 5.45,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 36,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "73956",
+  "accountNumber": "3642884575",
+  "routingNumber": "994533816",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Sofia Murphy",
+  "amountNumeric": "266.44",
+  "amountWords": "Two hundred sixty-six and 44/100",
+  "chequeDate": "2026-05-07"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    35.4,
+    81.8
+   ],
+   [
+    266.6,
+    60.6
+   ],
+   [
+    268.5,
+    84.0
+   ],
+   [
+    36.9,
+    105.0
+   ]
+  ],
+  "chequeNumber": [
+   [
+    664.5,
+    22.8
+   ],
+   [
+    717.9,
+    17.9
+   ],
+   [
+    719.8,
+    36.0
+   ],
+   [
+    666.4,
+    40.8
+   ]
+  ],
+  "chequeDate": [
+   [
+    131.9,
+    153.8
+   ],
+   [
+    226.6,
+    145.3
+   ],
+   [
+    228.1,
+    164.0
+   ],
+   [
+    133.3,
+    172.4
+   ]
+  ],
+  "payeeName": [
+   [
+    135.6,
+    194.5
+   ],
+   [
+    253.4,
+    184.2
+   ],
+   [
+    255.2,
+    205.8
+   ],
+   [
+    137.1,
+    216.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    159.4,
+    236.5
+   ],
+   [
+    239.7,
+    229.6
+   ],
+   [
+    240.9,
+    245.0
+   ],
+   [
+    160.6,
+    251.9
+   ]
+  ],
+  "amountWords": [
+   [
+    140.8,
+    277.5
+   ],
+   [
+    406.3,
+    254.9
+   ],
+   [
+    408.0,
+    274.0
+   ],
+   [
+    142.2,
+    296.5
+   ]
+  ],
+  "routingNumber": [
+   [
+    84.8,
+    394.2
+   ],
+   [
+    213.1,
+    383.7
+   ],
+   [
+    214.3,
+    400.8
+   ],
+   [
+    85.9,
+    411.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    261.6,
+    379.8
+   ],
+   [
+    407.4,
+    367.9
+   ],
+   [
+    408.9,
+    385.1
+   ],
+   [
+    263.0,
+    396.9
+   ]
+  ]
+ }
+}

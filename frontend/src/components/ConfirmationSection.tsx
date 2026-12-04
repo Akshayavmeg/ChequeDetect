@@ -24,6 +24,7 @@ const LABELS: Record<ConfirmFieldName, string> = {
   IFSC: 'IFSC code',
   PAYEE_NAME: 'Payee name',
   EXPECTED_PAYEE: 'Expected payee (optional)',
+  ACCOUNT_HOLDER_NAME: 'Account holder name (optional)',
 }
 
 const STATUS_LABELS: Record<ConfirmationStatusName | 'UNCONFIRMED', string> = {
@@ -51,6 +52,7 @@ const HINTS: Partial<Record<ConfirmFieldName, string>> = {
   CHEQUE_NUMBER: 'Exactly 6 digits. Kept as text, leading zeros preserved.',
   IFSC: '11 characters: 4 letters, 0, then 6 letters or digits. Case is normalised.',
   EXPECTED_PAYEE: 'The payee this cheque should be made out to, if known. Used only by validation; nothing is assumed when empty.',
+  ACCOUNT_HOLDER_NAME: 'The account holder name printed on the cheque, if any. It is compared only with the bank account-holder record, never with the payee, and a name near the signature is not proof of ownership.',
 }
 
 interface Props {
@@ -119,7 +121,7 @@ export function ConfirmationSection({ chequeId, token, canWrite, onChanged }: Pr
     const label = LABELS[f.field]
     const status = f.current?.status ?? 'UNCONFIRMED'
     const hasOcr = f.ocr?.value != null
-    const isExpected = f.field === 'EXPECTED_PAYEE'
+    const isExpected = f.field === 'EXPECTED_PAYEE' || f.field === 'ACCOUNT_HOLDER_NAME'
     const baseline = f.current?.value ?? f.ocr?.value ?? ''
     const draft = drafts[f.field] ?? baseline
     const msg = messages[f.field]
@@ -208,7 +210,7 @@ export function ConfirmationSection({ chequeId, token, canWrite, onChanged }: Pr
 
   const byName = new Map((fields ?? []).map((f) => [f.field, f]))
   const ocrCards = OCR_FIELDS.map((n) => byName.get(n)).filter((f): f is ConfirmationFieldState => !!f)
-  const expected = byName.get('EXPECTED_PAYEE')
+  const operatorEntered = (['ACCOUNT_HOLDER_NAME', 'EXPECTED_PAYEE'] as ConfirmFieldName[]).map((n) => byName.get(n)).filter((f): f is ConfirmationFieldState => !!f)
 
   return (
     <section aria-label="Confirm extracted values" className="cd-panel">
@@ -230,10 +232,10 @@ export function ConfirmationSection({ chequeId, token, canWrite, onChanged }: Pr
 
       <ul className="grid gap-3 md:grid-cols-2">{ocrCards.map(card)}</ul>
 
-      {expected && (
+      {operatorEntered.length > 0 && (
         <div className="space-y-2">
-          <h4 className="text-sm font-semibold text-text-primary">Validation input (not read from the cheque)</h4>
-          <ul className="grid gap-3 md:grid-cols-2">{card(expected)}</ul>
+          <h4 className="text-sm font-semibold text-text-primary">Validation inputs (entered by you, not read by OCR)</h4>
+          <ul className="grid gap-3 md:grid-cols-2">{operatorEntered.map(card)}</ul>
         </div>
       )}
       {!canWrite && <p className="text-xs text-text-secondary">You have view-only access: confirmations cannot be changed.</p>}

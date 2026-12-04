@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000198",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000198.jpg",
+ "tier": "moderate",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 197,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 0.39,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 76,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "00691",
+  "accountNumber": "27849063809",
+  "routingNumber": "996649041",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Jordan Lee",
+  "amountNumeric": "19.13",
+  "amountWords": "Nineteen and 13/100",
+  "chequeDate": "2026-05-03"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    84.0,
+    81.7
+   ],
+   [
+    328.3,
+    77.4
+   ],
+   [
+    328.6,
+    102.6
+   ],
+   [
+    84.3,
+    106.9
+   ]
+  ],
+  "chequeNumber": [
+   [
+    865.8,
+    66.0
+   ],
+   [
+    929.8,
+    64.9
+   ],
+   [
+    930.1,
+    88.3
+   ],
+   [
+    866.1,
+    89.4
+   ]
+  ],
+  "chequeDate": [
+   [
+    199.7,
+    185.1
+   ],
+   [
+    317.9,
+    183.0
+   ],
+   [
+    318.1,
+    207.3
+   ],
+   [
+    200.0,
+    209.4
+   ]
+  ],
+  "payeeName": [
+   [
+    201.2,
+    238.2
+   ],
+   [
+    324.7,
+    236.0
+   ],
+   [
+    324.9,
+    257.6
+   ],
+   [
+    201.4,
+    259.8
+   ]
+  ],
+  "amountNumeric": [
+   [
+    229.3,
+    293.6
+   ],
+   [
+    308.4,
+    292.2
+   ],
+   [
+    308.6,
+    312.9
+   ],
+   [
+    229.5,
+    314.3
+   ]
+  ],
+  "amountWords": [
+   [
+    203.2,
+    345.4
+   ],
+   [
+    405.7,
+    341.8
+   ],
+   [
+    406.0,
+    365.2
+   ],
+   [
+    203.5,
+    368.8
+   ]
+  ],
+  "routingNumber": [
+   [
+    123.9,
+    489.1
+   ],
+   [
+    278.5,
+    486.4
+   ],
+   [
+    278.7,
+    508.0
+   ],
+   [
+    124.2,
+    510.7
+   ]
+  ],
+  "accountNumber": [
+   [
+    337.1,
+    485.3
+   ],
+   [
+    532.5,
+    481.9
+   ],
+   [
+    532.7,
+    503.5
+   ],
+   [
+    337.3,
+    506.9
+   ]
+  ]
+ }
+}

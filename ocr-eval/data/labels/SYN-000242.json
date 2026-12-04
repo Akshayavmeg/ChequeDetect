@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000242",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000242.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 241,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 5.8,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 40,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "005669",
+  "accountNumber": "07793897201",
+  "routingNumber": "999603152",
+  "bankName": "Ironwood Savings and Loan",
+  "payeeName": "Riverside Dental Group",
+  "amountNumeric": "116.12",
+  "amountWords": "One hundred sixteen and 12/100",
+  "chequeDate": "2026-06-30"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    286.2,
+    69.4
+   ],
+   [
+    624.9,
+    39.7
+   ],
+   [
+    628.8,
+    68.0
+   ],
+   [
+    290.1,
+    98.9
+   ]
+  ],
+  "chequeNumber": [
+   [
+    109.7,
+    91.4
+   ],
+   [
+    163.2,
+    86.7
+   ],
+   [
+    165.2,
+    101.6
+   ],
+   [
+    111.7,
+    106.5
+   ]
+  ],
+  "chequeDate": [
+   [
+    659.1,
+    95.8
+   ],
+   [
+    760.2,
+    86.2
+   ],
+   [
+    762.5,
+    102.8
+   ],
+   [
+    661.4,
+    112.6
+   ]
+  ],
+  "payeeName": [
+   [
+    174.1,
+    201.3
+   ],
+   [
+    420.2,
+    176.1
+   ],
+   [
+    425.2,
+    213.6
+   ],
+   [
+    179.3,
+    239.9
+   ]
+  ],
+  "amountNumeric": [
+   [
+    148.9,
+    275.2
+   ],
+   [
+    181.3,
+    271.6
+   ],
+   [
+    184.0,
+    291.7
+   ],
+   [
+    151.6,
+    295.3
+   ]
+  ],
+  "amountWords": [
+   [
+    337.4,
+    251.5
+   ],
+   [
+    581.5,
+    224.5
+   ],
+   [
+    584.6,
+    247.0
+   ],
+   [
+    340.5,
+    274.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    144.2,
+    417.0
+   ],
+   [
+    271.6,
+    400.7
+   ],
+   [
+    273.9,
+    417.8
+   ],
+   [
+    146.5,
+    434.4
+   ]
+  ],
+  "accountNumber": [
+   [
+    318.6,
+    394.7
+   ],
+   [
+    465.7,
+    375.9
+   ],
+   [
+    468.0,
+    392.6
+   ],
+   [
+    320.9,
+    411.7
+   ]
+  ]
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "absent_field_examples": 0,
+ "bank_by_size": {
+  "2365x1065": {
+   "AXIS BANK": 4
+  },
+  "2365x1079": {
+   "AXIS BANK": 38
+  },
+  "2365x1100": {
+   "AXIS BANK": 22,
+   "CANARA BANK": 7,
+   "SYNDICATE BANK": 3
+  },
+  "2372x1093": {
+   "ICICI BANK": 1,
+   "SYNDICATE BANK": 2
+  },
+  "2387x1093": {
+   "ICICI BANK": 5
+  }
+ },
+ "bank_distribution": {
+  "AXIS BANK": 64,
+  "CANARA BANK": 7,
+  "ICICI BANK": 6,
+  "SYNDICATE BANK": 5
+ },
+ "classes": {
+  "account_number": {
+   "area_fraction_median": 0.0297,
+   "area_fraction_min_max": [
+    0.0235,
+    0.0726
+   ],
+   "aspect_median": 6.63,
+   "existing_human_boxes": 82,
+   "images_with_human_box": 82,
+   "invalid_count": 0,
+   "machine_proposals_in_pilot_images_NOT_GROUND_TRUTH": 0,
+   "status": "EXISTING_HUMAN_BOXES_(original dataset annotation; not yet re-verified against schema v1.0)",
+   "touching_border": 0
+  },
+  "amount_figures": {
+   "area_fraction_median": 0.0355,
+   "area_fraction_min_max": [
+    0.0292,
+    0.049
+   ],
+   "aspect_median": 4.36,
+   "existing_human_boxes": 82,
+   "images_with_human_box": 82,
+   "invalid_count": 0,
+   "machine_proposals_in_pilot_images_NOT_GROUND_TRUTH": 0,
+   "status": "EXISTING_HUMAN_BOXES_(original dataset annotation; not yet re-verified against schema v1.0)",
+   "touching_border": 0
+  },
+  "amount_words": {
+   "area_fraction_median": null,
+   "area_fraction_min_max": null,
+   "aspect_median": null,
+   "existing_human_boxes": 0,
+   "images_with_human_box": 0,
+   "invalid_count": 0,
+   "machine_proposals_in_pilot_images_NOT_GROUND_TRUTH": 17,
+   "status": "MACHINE_PROPOSAL_ONLY_NOT_GROUND_TRUTH",
+   "touching_border": 0
+  },
+  "bank_name": {
+   "area_fraction_median": null,
+   "area_fraction_min_max": null,
+   "aspect_median": null,
+   "existing_human_boxes": 0,
+   "images_with_human_box": 0,
+   "invalid_count": 0,
+   "machine_proposals_in_pilot_images_NOT_GROUND_TRUTH": 20,
+   "status": "MACHINE_PROPOSAL_ONLY_NOT_GROUND_TRUTH",
+   "touching_border": 0
+  },
+  "cheque_number": {
+   "area_fraction_median": null,
+   "area_fraction_min_max": null,
+   "aspect_median": null,
+   "existing_human_boxes": 0,
+   "images_with_human_box": 0,
+   "invalid_count": 0,
+   "machine_proposals_in_pilot_images_NOT_GROUND_TRUTH": 4,
+   "status": "MACHINE_PROPOSAL_ONLY_NOT_GROUND_TRUTH",
+   "touching_border": 0
+  },
+  "date": {
+   "area_fraction_median": 0.0353,
+   "area_fraction_min_max": [
+    0.0265,
+    0.0452
+   ],
+   "aspect_median": 4.29,
+   "existing_human_boxes": 82,
+   "images_with_human_box": 82,
+   "invalid_count": 0,
+   "machine_proposals_in_pilot_images_NOT_GROUND_TRUTH": 0,
+   "status": "EXISTING_HUMAN_BOXES_(original dataset annotation; not yet re-verified against schema v1.0)",
+   "touching_border": 7
+  },
+  "ifsc": {
+   "area_fraction_median": 0.0057,
+   "area_fraction_min_max": [
+    0.0039,
+    0.011
+   ],
+   "aspect_median": 5.89,
+   "existing_human_boxes": 82,
+   "images_with_human_box": 82,
+   "invalid_count": 0,
+   "machine_proposals_in_pilot_images_NOT_GROUND_TRUTH": 0,
+   "status": "EXISTING_HUMAN_BOXES_(original dataset annotation; not yet re-verified against schema v1.0)",
+   "touching_border": 0
+  },
+  "payee": {
+   "area_fraction_median": 0.104,
+   "area_fraction_min_max": [
+    0.0808,
+    0.1292
+   ],
+   "aspect_median": 19.34,
+   "existing_human_boxes": 82,
+   "images_with_human_box": 82,
+   "invalid_count": 0,
+   "machine_proposals_in_pilot_images_NOT_GROUND_TRUTH": 0,
+   "status": "EXISTING_HUMAN_BOXES_(original dataset annotation; not yet re-verified against schema v1.0)",
+   "touching_border": 10
+  }
+ },
+ "classes_not_trainable_until_human_annotation": [
+  "bank_name",
+  "cheque_number",
+  "amount_words"
+ ],
+ "csv_vs_manifest_size_mismatch": [],
+ "dev_images": 82,
+ "dev_without_annotation_row": [],
+ "dpi_values": [
+  [
+   300,
+   300
+  ]
+ ],
+ "duplicate_image_hashes": 0,
+ "image_sizes": {
+  "2365x1065": 4,
+  "2365x1079": 38,
+  "2365x1100": 32,
+  "2372x1093": 3,
+  "2387x1093": 5
+ },
+ "layout_families": "1 effective layout (same template per bank; 5 sizes)",
+ "leakage_groups": {
+  "count": 6,
+  "rule": "same bank + serial gap <= 3 = one group; train/val must never split a group",
+  "sizes": [
+   52,
+   7,
+   6,
+   6,
+   6,
+   5
+  ]
+ },
+ "missing_states_not_represented": [
+  "FIELD_ABSENT_CONFIRMED",
+  "UNCERTAIN",
+  "photo/damaged/rotated/low-quality"
+ ],
+ "modes": [
+  "RGB"
+ ],
+ "overlapping_pairs": {
+  "date|payee": {
+   "images": 30,
+   "max_fraction_of_smaller_box": 0.195
+  },
+  "ifsc|payee": {
+   "images": 8,
+   "max_fraction_of_smaller_box": 0.263
+  }
+ },
+ "risks": [
+  "82 images / one dominant layout: any metric measures memorisation of this template, not generalisation.",
+  "No absent-field, rotated, photographed, damaged or low-quality examples: the detector cannot learn or be tested on them.",
+  "6 leakage groups: a random image-level split leaks near-identical neighbours; use a grouped split.",
+  "Axis Bank dominates (64 of 82): per-bank results for the others rest on 5-7 images.",
+  "Only 5 classes have human boxes; bank_name, cheque_number, amount_words have none (41 machine proposals in the pilot are NOT ground truth).",
+  "40 of the dev images were used for earlier model selection; the sealed 30 are consumed and must never be used here."
+ ],
+ "rows_matched_to_dev": 82,
+ "states_available": [
+  "PRESENT (implicit, existing boxes)"
+ ],
+ "trainable_classes_today": [
+  "date",
+  "payee",
+  "amount_figures",
+  "ifsc",
+  "account_number"
+ ]
+}

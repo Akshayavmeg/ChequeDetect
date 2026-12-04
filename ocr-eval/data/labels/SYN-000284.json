@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000284",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000284.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 283,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -4.99,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 50,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "56333",
+  "accountNumber": "5052669731",
+  "routingNumber": "996093309",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Summit Auto Repair",
+  "amountNumeric": null,
+  "amountWords": "Seventy-two and 77/100",
+  "chequeDate": "2026-08-29"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "missing",
+  "amountWords": "present",
+  "chequeDate": "hard"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    351.6,
+    37.5
+   ],
+   [
+    642.1,
+    68.4
+   ],
+   [
+    637.6,
+    91.2
+   ],
+   [
+    347.3,
+    60.6
+   ]
+  ],
+  "chequeNumber": [
+   [
+    146.2,
+    22.4
+   ],
+   [
+    188.4,
+    26.9
+   ],
+   [
+    185.6,
+    42.1
+   ],
+   [
+    143.4,
+    37.7
+   ]
+  ],
+  "chequeDate": [
+   [
+    684.6,
+    135.9
+   ],
+   [
+    807.8,
+    148.7
+   ],
+   [
+    804.0,
+    167.7
+   ],
+   [
+    680.9,
+    155.0
+   ]
+  ],
+  "payeeName": [
+   [
+    173.9,
+    138.2
+   ],
+   [
+    385.7,
+    159.7
+   ],
+   [
+    379.5,
+    192.6
+   ],
+   [
+    167.9,
+    171.4
+   ]
+  ],
+  "amountWords": [
+   [
+    314.1,
+    223.2
+   ],
+   [
+    515.5,
+    243.0
+   ],
+   [
+    510.8,
+    267.7
+   ],
+   [
+    309.5,
+    248.1
+   ]
+  ],
+  "routingNumber": [
+   [
+    79.8,
+    346.9
+   ],
+   [
+    203.9,
+    358.3
+   ],
+   [
+    200.7,
+    375.4
+   ],
+   [
+    76.7,
+    364.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    250.9,
+    362.7
+   ],
+   [
+    384.2,
+    375.0
+   ],
+   [
+    381.0,
+    391.9
+   ],
+   [
+    247.8,
+    379.7
+   ]
+  ]
+ }
+}

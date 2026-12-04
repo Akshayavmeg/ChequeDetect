@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000225",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000225.jpg",
+ "tier": "severe",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 224,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 3.29,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 52,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "011313",
+  "accountNumber": "373038936641",
+  "routingNumber": "999014385",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Lucas Ferrari",
+  "amountNumeric": null,
+  "amountWords": "Ten thousand two hundred eighteen and 88/100",
+  "chequeDate": "2026-07-23"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "missing",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    52.5,
+    86.6
+   ],
+   [
+    274.3,
+    76.1
+   ],
+   [
+    274.6,
+    99.3
+   ],
+   [
+    52.9,
+    109.4
+   ]
+  ],
+  "chequeNumber": [
+   [
+    661.5,
+    56.5
+   ],
+   [
+    718.9,
+    53.8
+   ],
+   [
+    718.9,
+    71.9
+   ],
+   [
+    661.6,
+    74.6
+   ]
+  ],
+  "chequeDate": [
+   [
+    140.6,
+    161.4
+   ],
+   [
+    230.8,
+    157.5
+   ],
+   [
+    231.0,
+    175.8
+   ],
+   [
+    140.8,
+    179.6
+   ]
+  ],
+  "payeeName": [
+   [
+    141.8,
+    202.4
+   ],
+   [
+    247.7,
+    198.1
+   ],
+   [
+    247.9,
+    212.9
+   ],
+   [
+    142.1,
+    217.2
+   ]
+  ],
+  "amountWords": [
+   [
+    142.4,
+    280.8
+   ],
+   [
+    509.5,
+    267.4
+   ],
+   [
+    509.6,
+    285.8
+   ],
+   [
+    142.6,
+    298.9
+   ]
+  ],
+  "routingNumber": [
+   [
+    84.4,
+    388.1
+   ],
+   [
+    204.6,
+    384.4
+   ],
+   [
+    204.8,
+    400.4
+   ],
+   [
+    84.7,
+    404.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    250.0,
+    383.0
+   ],
+   [
+    410.9,
+    378.0
+   ],
+   [
+    411.0,
+    394.2
+   ],
+   [
+    250.2,
+    399.0
+   ]
+  ]
+ }
+}

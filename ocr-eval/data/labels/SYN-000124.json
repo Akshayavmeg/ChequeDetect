@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000124",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000124.jpg",
+ "tier": "moderate",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 123,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 0.82,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 81,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "84121",
+  "accountNumber": "791103566416",
+  "routingNumber": "995020797",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Maple Street Bakery",
+  "amountNumeric": "3977.83",
+  "amountWords": "Three thousand nine hundred seventy-seven and 83/100",
+  "chequeDate": "2026-09-06"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    994.8,
+    67.2
+   ],
+   [
+    1047.6,
+    66.2
+   ],
+   [
+    1048.0,
+    88.1
+   ],
+   [
+    995.2,
+    89.1
+   ]
+  ],
+  "chequeDate": [
+   [
+    810.0,
+    130.7
+   ],
+   [
+    913.2,
+    128.9
+   ],
+   [
+    913.5,
+    147.0
+   ],
+   [
+    810.4,
+    148.9
+   ]
+  ],
+  "payeeName": [
+   [
+    267.3,
+    191.6
+   ],
+   [
+    535.4,
+    187.1
+   ],
+   [
+    536.2,
+    223.1
+   ],
+   [
+    268.1,
+    227.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    918.1,
+    200.6
+   ],
+   [
+    997.1,
+    199.3
+   ],
+   [
+    997.4,
+    215.7
+   ],
+   [
+    918.4,
+    217.0
+   ]
+  ],
+  "amountWords": [
+   [
+    89.7,
+    269.6
+   ],
+   [
+    641.6,
+    261.2
+   ],
+   [
+    642.3,
+    294.6
+   ],
+   [
+    90.5,
+    302.7
+   ]
+  ],
+  "bankName": [
+   [
+    87.3,
+    420.4
+   ],
+   [
+    319.3,
+    417.6
+   ],
+   [
+    319.9,
+    439.9
+   ],
+   [
+    87.8,
+    442.7
+   ]
+  ],
+  "routingNumber": [
+   [
+    123.9,
+    487.7
+   ],
+   [
+    281.2,
+    485.9
+   ],
+   [
+    281.7,
+    507.4
+   ],
+   [
+    124.5,
+    509.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    340.3,
+    485.3
+   ],
+   [
+    552.4,
+    483.0
+   ],
+   [
+    552.8,
+    504.5
+   ],
+   [
+    340.8,
+    506.7
+   ]
+  ]
+ }
+}

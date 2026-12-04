@@ -1,0 +1,13 @@
+tess/crops: 25/300
+tess/crops: 50/300
+tess/crops: 75/300
+tess/crops: 100/300
+tess/crops: 125/300
+tess/crops: 150/300
+tess/crops: 175/300
+tess/crops: 200/300
+tess/crops: 225/300
+tess/crops: 250/300
+tess/crops: 275/300
+tess/crops: 300/300
+{"engine": "tess", "mode": "crops", "engine_name": "tesseract", "version": "tesseract tesseract 5.5.4 / tesserocr 2.13.0", "n": 300, "threads": 4, "load_s": 0.71, "first_inference_s": 0.09, "rss_before_load_mb": 46.1, "rss_after_load_mb": 78.6, "peak_rss_mb": 86.7, "peak_child_rss_mb": 0.0, "model_mb": 4.1, "python": "3.11.18"}

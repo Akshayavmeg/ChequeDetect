@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useState } from 'react'
-import { Copy, Eye, MoreHorizontal, ThumbsDown, ThumbsUp } from 'lucide-react'
+import { Copy, Eye, MoreHorizontal, ThumbsDown, ThumbsUp, Trash2 } from 'lucide-react'
+import { DeleteChequeDialog } from './DeleteChequeDialog'
 import { useAuth } from '../auth/AuthContext'
 import { DecisionDialog } from './ReviewerDecision'
 import { getChequeReviewState, type ReviewDecision } from '../lib/api'
@@ -17,11 +18,13 @@ export const STATUS_FILTERS = [
   { id: 'OCR_FAILED', label: 'Read failed' },
 ] as const
 
-function RowMenu({ row }: { row: ChequeRecord }) {
+function RowMenu({ row, onDeleted }: { row: ChequeRecord; onDeleted: () => void }) {
   const { open, setOpen, ref } = usePopover()
   const { token, user } = useAuth()
   const [decision, setDecision] = useState<ReviewDecision | null>(null)
   const [final, setFinal] = useState<string | null>(null)
+  const [deleting, setDeleting] = useState(false)
+  const canDelete = user?.role === 'OPERATOR' && row.uploadedBy === user.username
   const eligible = user?.role === 'REVIEWER' && !!token && row.status === 'OCR_COMPLETED'
   const toggle = () => {
     setOpen((v) => !v)
@@ -43,11 +46,13 @@ function RowMenu({ row }: { row: ChequeRecord }) {
               <button type="button" onClick={() => { setOpen(false); setDecision('REJECTED') }} className="flex w-full items-center gap-2 rounded-sm px-3 py-2 text-sm hover:bg-surface-subtle"><ThumbsDown className="h-4 w-4" aria-hidden="true" /> Reject</button>
             </>
           ))}
+          {canDelete && <button type="button" onClick={() => { setOpen(false); setDeleting(true) }} className="flex w-full items-center gap-2 rounded-sm px-3 py-2 text-sm text-danger hover:bg-surface-subtle"><Trash2 className="h-4 w-4" aria-hidden="true" /> Delete cheque</button>}
           <button type="button" onClick={() => { setOpen(false); void navigator.clipboard?.writeText(row.chequeId) }} className="flex w-full items-center gap-2 rounded-sm px-3 py-2 text-sm hover:bg-surface-subtle">
             <Copy className="h-4 w-4" aria-hidden="true" /> Copy cheque ID
           </button>
         </div>
       )}
+      {deleting && token && <DeleteChequeDialog chequeId={row.chequeId} name={row.originalFilename} token={token} onClose={() => setDeleting(false)} onDeleted={() => { setDeleting(false); onDeleted() }} />}
       {decision && token && user && (
         <DecisionDialog chequeId={row.chequeId} token={token} me={user.username} decision={decision} onClose={() => setDecision(null)} onDone={() => { setDecision(null); setFinal(null) }} />
       )}
@@ -57,6 +62,8 @@ function RowMenu({ row }: { row: ChequeRecord }) {
 
 /** The list endpoint returns upload and reading status only, so account, payee and amount are not shown here; they are in the cheque details (behind the existing permissions). */
 export function ChequeTable({ rows }: { rows: ChequeRecord[] }) {
+  const [gone, setGone] = useState<string[]>([]) // deleted cheques leave the list at once; other users see it on their next request
+  rows = rows.filter((r) => !gone.includes(r.chequeId))
   return (
     <div className="relative overflow-x-auto">
       <table className="w-full min-w-[640px] text-sm">
@@ -76,7 +83,7 @@ export function ChequeTable({ rows }: { rows: ChequeRecord[] }) {
               <td className="px-4 py-3.5"><Badge status={r.status as 'UPLOADED'} /></td>
               <td className="px-4 py-3.5">{r.uploadedBy}</td>
               <td className="whitespace-nowrap px-4 py-3.5 text-text-secondary">{formatDateTime(r.uploadedAt)}</td>
-              <td className="px-4 py-3.5 text-right"><RowMenu row={r} /></td>
+              <td className="px-4 py-3.5 text-right"><RowMenu row={r} onDeleted={() => setGone((g) => [...g, r.chequeId])} /></td>
             </tr>
           ))}
         </tbody>

@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000058",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000058.png",
+ "tier": "clean",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 57,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.01,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "075387",
+  "accountNumber": "352300417829",
+  "routingNumber": "994628705",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Mateo Bennett",
+  "amountNumeric": "24.43",
+  "amountWords": "Twenty-four and 43/100",
+  "chequeDate": "2026-06-04"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1071.9,
+    41.9
+   ],
+   [
+    1144.9,
+    41.9
+   ],
+   [
+    1144.9,
+    65.9
+   ],
+   [
+    1071.9,
+    65.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    866.0,
+    109.9
+   ],
+   [
+    1034.0,
+    109.9
+   ],
+   [
+    1034.0,
+    140.9
+   ],
+   [
+    866.0,
+    140.9
+   ]
+  ],
+  "payeeName": [
+   [
+    257.0,
+    177.1
+   ],
+   [
+    521.0,
+    177.0
+   ],
+   [
+    521.0,
+    208.0
+   ],
+   [
+    257.0,
+    208.1
+   ]
+  ],
+  "amountNumeric": [
+   [
+    984.0,
+    185.9
+   ],
+   [
+    1072.0,
+    185.9
+   ],
+   [
+    1072.0,
+    214.9
+   ],
+   [
+    984.0,
+    214.9
+   ]
+  ],
+  "amountWords": [
+   [
+    57.0,
+    256.1
+   ],
+   [
+    402.0,
+    256.1
+   ],
+   [
+    402.0,
+    295.1
+   ],
+   [
+    57.0,
+    295.1
+   ]
+  ],
+  "bankName": [
+   [
+    46.0,
+    418.1
+   ],
+   [
+    345.0,
+    418.1
+   ],
+   [
+    345.0,
+    447.1
+   ],
+   [
+    46.0,
+    447.1
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.1,
+    494.1
+   ],
+   [
+    265.1,
+    494.1
+   ],
+   [
+    265.1,
+    518.1
+   ],
+   [
+    86.1,
+    518.1
+   ]
+  ],
+  "accountNumber": [
+   [
+    332.1,
+    494.1
+   ],
+   [
+    571.1,
+    494.0
+   ],
+   [
+    571.1,
+    518.0
+   ],
+   [
+    332.1,
+    518.1
+   ]
+  ]
+ }
+}

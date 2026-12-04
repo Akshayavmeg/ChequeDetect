@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000096",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000096.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 95,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.08,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "79158",
+  "accountNumber": "5392198209",
+  "routingNumber": "993256974",
+  "bankName": "Ironwood Savings and Loan",
+  "payeeName": "Riley Sullivan",
+  "amountNumeric": "10.09",
+  "amountWords": "Ten and 09/100",
+  "chequeDate": "2026-06-02"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    46.3,
+    40.2
+   ],
+   [
+    373.3,
+    40.7
+   ],
+   [
+    373.3,
+    74.7
+   ],
+   [
+    46.3,
+    74.2
+   ]
+  ],
+  "chequeNumber": [
+   [
+    925.3,
+    39.5
+   ],
+   [
+    995.3,
+    39.6
+   ],
+   [
+    995.3,
+    65.6
+   ],
+   [
+    925.3,
+    65.5
+   ]
+  ],
+  "chequeDate": [
+   [
+    175.2,
+    157.4
+   ],
+   [
+    308.2,
+    157.6
+   ],
+   [
+    308.1,
+    184.6
+   ],
+   [
+    175.1,
+    184.4
+   ]
+  ],
+  "payeeName": [
+   [
+    176.1,
+    216.4
+   ],
+   [
+    339.1,
+    216.6
+   ],
+   [
+    339.0,
+    247.6
+   ],
+   [
+    176.0,
+    247.4
+   ]
+  ],
+  "amountNumeric": [
+   [
+    207.0,
+    278.4
+   ],
+   [
+    297.0,
+    278.6
+   ],
+   [
+    297.0,
+    301.6
+   ],
+   [
+    207.0,
+    301.4
+   ]
+  ],
+  "amountWords": [
+   [
+    174.9,
+    335.4
+   ],
+   [
+    344.9,
+    335.6
+   ],
+   [
+    344.9,
+    361.6
+   ],
+   [
+    174.9,
+    361.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.7,
+    493.3
+   ],
+   [
+    264.7,
+    493.5
+   ],
+   [
+    264.6,
+    517.5
+   ],
+   [
+    85.6,
+    517.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    332.7,
+    493.6
+   ],
+   [
+    530.7,
+    493.9
+   ],
+   [
+    530.6,
+    517.9
+   ],
+   [
+    332.6,
+    517.6
+   ]
+  ]
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000045",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000045.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 44,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.22,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "62176",
+  "accountNumber": "89386458289",
+  "routingNumber": "993369052",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Taylor Nguyen",
+  "amountNumeric": "7482.23",
+  "amountWords": "Seven thousand four hundred eighty-two and 23/100",
+  "chequeDate": "2026-10-15"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    46.9,
+    38.9
+   ],
+   [
+    346.9,
+    40.0
+   ],
+   [
+    346.8,
+    68.0
+   ],
+   [
+    46.8,
+    66.9
+   ]
+  ],
+  "chequeNumber": [
+   [
+    926.9,
+    40.3
+   ],
+   [
+    994.9,
+    40.5
+   ],
+   [
+    994.8,
+    66.5
+   ],
+   [
+    926.8,
+    66.3
+   ]
+  ],
+  "chequeDate": [
+   [
+    176.5,
+    156.4
+   ],
+   [
+    308.5,
+    156.9
+   ],
+   [
+    308.4,
+    183.9
+   ],
+   [
+    176.4,
+    183.4
+   ]
+  ],
+  "payeeName": [
+   [
+    175.2,
+    215.4
+   ],
+   [
+    353.2,
+    216.0
+   ],
+   [
+    353.1,
+    247.0
+   ],
+   [
+    175.1,
+    246.4
+   ]
+  ],
+  "amountNumeric": [
+   [
+    206.0,
+    278.5
+   ],
+   [
+    334.0,
+    279.0
+   ],
+   [
+    333.9,
+    301.0
+   ],
+   [
+    205.9,
+    300.5
+   ]
+  ],
+  "amountWords": [
+   [
+    174.8,
+    334.4
+   ],
+   [
+    759.8,
+    336.6
+   ],
+   [
+    759.7,
+    363.6
+   ],
+   [
+    174.7,
+    361.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.2,
+    492.0
+   ],
+   [
+    263.2,
+    492.7
+   ],
+   [
+    263.1,
+    516.7
+   ],
+   [
+    85.1,
+    516.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    331.2,
+    493.0
+   ],
+   [
+    549.2,
+    493.8
+   ],
+   [
+    549.1,
+    517.8
+   ],
+   [
+    331.1,
+    517.0
+   ]
+  ]
+ }
+}

@@ -53,4 +53,9 @@ public interface ChequeRepository extends JpaRepository<Cheque, UUID> {
 
     @Query("select c from Cheque c join fetch c.uploadedBy where c.id in :ids order by c.uploadedAt desc")
     java.util.List<Cheque> findAllWithUploader(@Param("ids") java.util.Collection<UUID> ids);
+
+    /** Soft delete: one atomic UPDATE (native, so the entity's deleted_at filter does not hide the row). Only a not-yet-deleted cheque can be deleted. */
+    @Modifying(clearAutomatically = true, flushAutomatically = true)
+    @Query(value = "update cheques set deleted_at = :at, deleted_by = :by, deletion_reason = :reason where id = :id and deleted_at is null", nativeQuery = true)
+    int softDelete(@Param("id") UUID id, @Param("at") OffsetDateTime at, @Param("by") UUID by, @Param("reason") String reason);
 }

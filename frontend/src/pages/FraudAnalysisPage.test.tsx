@@ -37,17 +37,17 @@ describe('FraudAnalysisPage', () => {
     expect(await screen.findByText('first.png')).toBeInTheDocument()
     expect(screen.queryByText('second.png')).not.toBeInTheDocument()
     await userEvent.click(screen.getByRole('button', { name: 'Open analysis for first.png' }))
-    expect(await screen.findByText(/No analysis has been run/)).toBeInTheDocument()
+    expect(await screen.findByText(/No fraud analysis has been run/)).toBeInTheDocument()
     expect(getRun).toHaveBeenCalledWith('t', 'c1')
-    expect(screen.getByRole('button', { name: 'Run analysis' })).toBeInTheDocument()
+    expect(screen.getByRole('button', { name: 'Run fraud checks' })).toBeInTheDocument()
   })
 
   it('an administrator can view findings but is offered no way to run an analysis', async () => {
     listCheques.mockResolvedValue({ content: [rec('c1', 'first.png', 'OCR_COMPLETED')], page: 0, size: 20, totalElements: 1, totalPages: 1 })
     renderAs('ADMIN')
     await userEvent.click(await screen.findByRole('button', { name: 'Open analysis for first.png' }))
-    expect(await screen.findByText(/No analysis has been run/)).toBeInTheDocument()
-    expect(screen.queryByRole('button', { name: 'Run analysis' })).not.toBeInTheDocument()
+    expect(await screen.findByText(/No fraud analysis has been run/)).toBeInTheDocument()
+    expect(screen.queryByRole('button', { name: 'Run fraud checks' })).not.toBeInTheDocument()
   })
 
   it('shows a load error', async () => {

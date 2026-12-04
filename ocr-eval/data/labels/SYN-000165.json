@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000165",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000165.jpg",
+ "tier": "moderate",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 164,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 1.51,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 78,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "8059",
+  "accountNumber": "72938382897",
+  "routingNumber": "990416209",
+  "bankName": "Summit Ridge Bank",
+  "payeeName": "Jamie Ferrari",
+  "amountNumeric": "115.18",
+  "amountWords": "One hundred fifteen and 18/100",
+  "chequeDate": "2026-09-14"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "hard",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    65.1,
+    84.8
+   ],
+   [
+    284.7,
+    80.3
+   ],
+   [
+    286.1,
+    110.5
+   ],
+   [
+    66.3,
+    115.1
+   ]
+  ],
+  "chequeNumber": [
+   [
+    859.3,
+    66.7
+   ],
+   [
+    912.5,
+    65.6
+   ],
+   [
+    914.0,
+    88.5
+   ],
+   [
+    860.7,
+    89.6
+   ]
+  ],
+  "chequeDate": [
+   [
+    188.3,
+    186.8
+   ],
+   [
+    309.5,
+    184.1
+   ],
+   [
+    310.7,
+    208.2
+   ],
+   [
+    189.4,
+    211.0
+   ]
+  ],
+  "payeeName": [
+   [
+    191.6,
+    241.5
+   ],
+   [
+    338.5,
+    238.0
+   ],
+   [
+    339.4,
+    257.7
+   ],
+   [
+    192.5,
+    261.2
+   ]
+  ],
+  "amountNumeric": [
+   [
+    222.3,
+    294.7
+   ],
+   [
+    323.7,
+    292.3
+   ],
+   [
+    324.7,
+    312.9
+   ],
+   [
+    223.3,
+    315.5
+   ]
+  ],
+  "amountWords": [
+   [
+    195.3,
+    346.9
+   ],
+   [
+    515.4,
+    338.7
+   ],
+   [
+    516.6,
+    362.1
+   ],
+   [
+    196.3,
+    370.4
+   ]
+  ],
+  "routingNumber": [
+   [
+    119.4,
+    492.5
+   ],
+   [
+    283.3,
+    487.9
+   ],
+   [
+    284.3,
+    509.7
+   ],
+   [
+    120.3,
+    514.4
+   ]
+  ],
+  "accountNumber": [
+   [
+    344.8,
+    486.2
+   ],
+   [
+    545.6,
+    480.5
+   ],
+   [
+    546.8,
+    502.3
+   ],
+   [
+    345.8,
+    508.0
+   ]
+  ]
+ }
+}

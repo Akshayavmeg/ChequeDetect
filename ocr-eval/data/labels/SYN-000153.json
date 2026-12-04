@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000153",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000153.jpg",
+ "tier": "moderate",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 152,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": -0.56,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 80,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "095117",
+  "accountNumber": "1229245189",
+  "routingNumber": "995594142",
+  "bankName": "Cedar Valley Savings",
+  "payeeName": "Taylor Murphy",
+  "amountNumeric": "246.02",
+  "amountWords": "Two hundred forty-six and 02/100",
+  "chequeDate": "2026-04-04"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "hard"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    73.3,
+    72.3
+   ],
+   [
+    296.2,
+    74.3
+   ],
+   [
+    296.9,
+    104.8
+   ],
+   [
+    74.1,
+    102.7
+   ]
+  ],
+  "chequeNumber": [
+   [
+    862.3,
+    77.5
+   ],
+   [
+    935.5,
+    78.2
+   ],
+   [
+    935.9,
+    101.6
+   ],
+   [
+    862.7,
+    101.0
+   ]
+  ],
+  "chequeDate": [
+   [
+    190.8,
+    178.1
+   ],
+   [
+    309.4,
+    179.3
+   ],
+   [
+    310.0,
+    203.5
+   ],
+   [
+    191.4,
+    202.3
+   ]
+  ],
+  "payeeName": [
+   [
+    192.1,
+    230.9
+   ],
+   [
+    351.7,
+    232.6
+   ],
+   [
+    352.3,
+    260.3
+   ],
+   [
+    192.8,
+    258.6
+   ]
+  ],
+  "amountNumeric": [
+   [
+    220.2,
+    287.5
+   ],
+   [
+    319.1,
+    288.5
+   ],
+   [
+    319.5,
+    308.2
+   ],
+   [
+    220.7,
+    307.1
+   ]
+  ],
+  "amountWords": [
+   [
+    194.7,
+    337.1
+   ],
+   [
+    524.7,
+    340.9
+   ],
+   [
+    525.2,
+    365.0
+   ],
+   [
+    195.3,
+    361.2
+   ]
+  ],
+  "routingNumber": [
+   [
+    119.2,
+    476.7
+   ],
+   [
+    277.2,
+    478.7
+   ],
+   [
+    277.7,
+    500.1
+   ],
+   [
+    119.8,
+    498.0
+   ]
+  ],
+  "accountNumber": [
+   [
+    337.7,
+    479.5
+   ],
+   [
+    514.3,
+    481.8
+   ],
+   [
+    514.7,
+    503.2
+   ],
+   [
+    338.2,
+    500.9
+   ]
+  ]
+ }
+}

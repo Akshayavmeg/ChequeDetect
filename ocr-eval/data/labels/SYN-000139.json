@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000139",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000139.jpg",
+ "tier": "moderate",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 138,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": -0.79,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 78,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "023665",
+  "accountNumber": "992278813640",
+  "routingNumber": "991549502",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Greenfield Landscaping",
+  "amountNumeric": "170.60",
+  "amountWords": "One hundred seventy and 60/100",
+  "chequeDate": "2026-02-10"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1009.9,
+    78.6
+   ],
+   [
+    1083.0,
+    79.1
+   ],
+   [
+    1082.0,
+    101.1
+   ],
+   [
+    1008.9,
+    100.6
+   ]
+  ],
+  "chequeDate": [
+   [
+    818.9,
+    134.7
+   ],
+   [
+    976.9,
+    135.9
+   ],
+   [
+    975.7,
+    164.2
+   ],
+   [
+    817.9,
+    162.9
+   ]
+  ],
+  "payeeName": [
+   [
+    263.9,
+    189.8
+   ],
+   [
+    582.7,
+    192.6
+   ],
+   [
+    581.5,
+    234.0
+   ],
+   [
+    263.0,
+    231.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    921.6,
+    205.5
+   ],
+   [
+    1014.4,
+    206.3
+   ],
+   [
+    1013.2,
+    233.5
+   ],
+   [
+    920.5,
+    232.7
+   ]
+  ],
+  "amountWords": [
+   [
+    84.3,
+    261.3
+   ],
+   [
+    464.1,
+    265.2
+   ],
+   [
+    463.2,
+    300.0
+   ],
+   [
+    83.8,
+    296.0
+   ]
+  ],
+  "bankName": [
+   [
+    73.3,
+    407.2
+   ],
+   [
+    307.4,
+    410.2
+   ],
+   [
+    306.9,
+    432.3
+   ],
+   [
+    73.0,
+    429.2
+   ]
+  ],
+  "routingNumber": [
+   [
+    107.6,
+    474.5
+   ],
+   [
+    265.1,
+    476.7
+   ],
+   [
+    264.6,
+    497.9
+   ],
+   [
+    107.2,
+    495.6
+   ]
+  ],
+  "accountNumber": [
+   [
+    324.6,
+    477.6
+   ],
+   [
+    538.9,
+    480.6
+   ],
+   [
+    538.3,
+    501.8
+   ],
+   [
+    324.1,
+    498.7
+   ]
+  ]
+ }
+}

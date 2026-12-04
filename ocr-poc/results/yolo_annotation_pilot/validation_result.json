@@ -1,0 +1,29 @@
+{
+ "problems": [],
+ "pending_attribute_values": {
+  "fill_state": 141,
+  "truncation": 141,
+  "legibility": 141,
+  "label_in_box": 141,
+  "lines": 141
+ },
+ "annotation_counts": {
+  "bank_name": 20,
+  "cheque_number": 4,
+  "date": 20,
+  "payee": 20,
+  "amount_figures": 20,
+  "amount_words": 17,
+  "ifsc": 20,
+  "account_number": 20,
+  "state:PRESENT": 141,
+  "state:UNCERTAIN": 19
+ },
+ "field_box_overlaps_violating_v1_0": {
+  "payee|amount_words": 16,
+  "amount_figures|amount_words": 3,
+  "date|payee": 8,
+  "payee|ifsc": 6
+ },
+ "overlap_cases": 33
+}

@@ -35,13 +35,15 @@ public class ValidationController {
     private final com.massmutual.cheque.validation.FieldComparisonService comparison;
     private final com.massmutual.cheque.fraud.FraudAnalysisService analysis;
     private final com.massmutual.cheque.fraud.FraudProperties fraudProps;
+    private final com.massmutual.cheque.validation.FieldValidationService fieldValidation;
     private final boolean autoAfterValidation;
 
-    public ValidationController(ConfirmationService confirmations, ValidationService validation, com.massmutual.cheque.validation.FieldComparisonService comparison, com.massmutual.cheque.fraud.FraudAnalysisService analysis,
+    public ValidationController(ConfirmationService confirmations, ValidationService validation, com.massmutual.cheque.validation.FieldComparisonService comparison, com.massmutual.cheque.validation.FieldValidationService fieldValidation, com.massmutual.cheque.fraud.FraudAnalysisService analysis,
             com.massmutual.cheque.fraud.FraudProperties fraudProps, @org.springframework.beans.factory.annotation.Value("${app.fraud.auto-after-validation:false}") boolean autoAfterValidation) {
         this.confirmations = confirmations;
         this.validation = validation;
         this.comparison = comparison;
+        this.fieldValidation = fieldValidation;
         this.analysis = analysis;
         this.fraudProps = fraudProps;
         this.autoAfterValidation = autoAfterValidation;
@@ -69,8 +71,19 @@ public class ValidationController {
     @PreAuthorize("hasRole('OPERATOR')")
     public ValidationRunResponse validate(@PathVariable UUID id, Authentication authentication, HttpServletRequest request) {
         ValidationRunResponse out = validation.run(id, authentication.getName(), request.getRemoteAddr());
+        autoFieldValidate(id, out, authentication.getName(), request.getRemoteAddr());
         autoAnalyse(id, out, authentication.getName(), request.getRemoteAddr());
         return out;
+    }
+
+    /** The eight-field comparison runs with every M5 validation (one workflow, no second pipeline). It can never fail the M5 response. */
+    private void autoFieldValidate(UUID id, ValidationRunResponse out, String user, String ip) {
+        if (out == null || !"COMPLETED".equals(out.status())) return;
+        try {
+            fieldValidation.run(id, user, ip);
+        } catch (RuntimeException e) {
+            log.warn("eight-field validation not stored type={}", e.getClass().getSimpleName());
+        }
     }
 
     /**
@@ -94,6 +107,25 @@ public class ValidationController {
     @GetMapping("/field-comparison")
     public com.massmutual.cheque.validation.FieldComparisonService.Comparison fieldComparison(@PathVariable UUID id) {
         return comparison.compare(id);
+    }
+
+    /** Runs (or re-uses, when nothing changed) the stored eight-field validation. OPERATOR only, like the M5 run. */
+    @PostMapping("/field-validation")
+    @PreAuthorize("hasRole('OPERATOR')")
+    public com.massmutual.cheque.validation.FieldValidationService.Response runFieldValidation(@PathVariable UUID id, Authentication authentication, HttpServletRequest request) {
+        return fieldValidation.run(id, authentication.getName(), request.getRemoteAddr());
+    }
+
+    /** Latest stored eight-field validation; 204 when none has been run yet. */
+    @GetMapping("/field-validation")
+    public org.springframework.http.ResponseEntity<com.massmutual.cheque.validation.FieldValidationService.Response> latestFieldValidation(@PathVariable UUID id) {
+        return fieldValidation.latest(id).map(org.springframework.http.ResponseEntity::ok).orElseGet(() -> org.springframework.http.ResponseEntity.noContent().build());
+    }
+
+    @GetMapping("/field-validation/history")
+    @PreAuthorize("hasAnyRole('ADMIN','REVIEWER')")
+    public List<com.massmutual.cheque.validation.FieldValidationService.Response> fieldValidationHistory(@PathVariable UUID id) {
+        return fieldValidation.history(id);
     }
 
     @GetMapping("/validation")

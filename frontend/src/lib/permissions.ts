@@ -16,6 +16,8 @@ export const ROUTE_ROLES = {
   cheques: ALL_ROLES,
   manualReview: ['ADMIN', 'REVIEWER'],
   fraud: ALL_ROLES,
+  signature: ALL_ROLES,
+  funds: ALL_ROLES,
   reports: ['ADMIN'],
   auditLogs: ['ADMIN'],
   users: ['ADMIN'],

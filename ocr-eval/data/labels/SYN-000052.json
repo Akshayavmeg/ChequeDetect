@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000052",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000052.png",
+ "tier": "clean",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 51,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.05,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "071034",
+  "accountNumber": "2150527023",
+  "routingNumber": "991484968",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Greenfield Landscaping",
+  "amountNumeric": "17.74",
+  "amountWords": "Seventeen and 74/100",
+  "chequeDate": "2026-07-27"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1072.2,
+    42.4
+   ],
+   [
+    1147.2,
+    42.5
+   ],
+   [
+    1147.2,
+    66.5
+   ],
+   [
+    1072.2,
+    66.4
+   ]
+  ],
+  "chequeDate": [
+   [
+    866.1,
+    109.2
+   ],
+   [
+    1031.1,
+    109.4
+   ],
+   [
+    1031.1,
+    140.4
+   ],
+   [
+    866.1,
+    140.2
+   ]
+  ],
+  "payeeName": [
+   [
+    257.1,
+    173.7
+   ],
+   [
+    657.1,
+    174.0
+   ],
+   [
+    657.0,
+    220.0
+   ],
+   [
+    257.0,
+    219.7
+   ]
+  ],
+  "amountNumeric": [
+   [
+    984.1,
+    186.3
+   ],
+   [
+    1055.1,
+    186.4
+   ],
+   [
+    1055.1,
+    215.4
+   ],
+   [
+    984.1,
+    215.3
+   ]
+  ],
+  "amountWords": [
+   [
+    55.0,
+    256.5
+   ],
+   [
+    366.0,
+    256.8
+   ],
+   [
+    366.0,
+    288.8
+   ],
+   [
+    55.0,
+    288.5
+   ]
+  ],
+  "bankName": [
+   [
+    45.9,
+    417.5
+   ],
+   [
+    344.9,
+    417.8
+   ],
+   [
+    344.8,
+    446.8
+   ],
+   [
+    45.9,
+    446.5
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.8,
+    493.6
+   ],
+   [
+    264.8,
+    493.7
+   ],
+   [
+    264.8,
+    517.7
+   ],
+   [
+    85.8,
+    517.6
+   ]
+  ],
+  "accountNumber": [
+   [
+    330.8,
+    493.8
+   ],
+   [
+    530.8,
+    493.9
+   ],
+   [
+    530.8,
+    517.9
+   ],
+   [
+    330.8,
+    517.8
+   ]
+  ]
+ }
+}

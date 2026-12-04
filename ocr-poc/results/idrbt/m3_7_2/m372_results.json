@@ -1,0 +1,2247 @@
+{
+ "protocol": "M3.7-2",
+ "evaluated_at": "2026-11-28T04:35:58",
+ "frozen_hash_check": "passed",
+ "pipelines": {
+  "hybrid": {
+   "dev": {
+    "cheque_number": {
+     "exact_match": {
+      "k": 76,
+      "n": 82,
+      "rate": 0.927,
+      "ci95": [
+       0.849,
+       0.966
+      ]
+     },
+     "predicted": {
+      "k": 82,
+      "n": 82,
+      "rate": 1.0,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     },
+     "precision_when_predicted": {
+      "k": 76,
+      "n": 82,
+      "rate": 0.927,
+      "ci95": [
+       0.849,
+       0.966
+      ]
+     },
+     "correct_number_present_in_OCR_output": {
+      "k": 77,
+      "n": 82,
+      "rate": 0.939,
+      "ci95": [
+       0.865,
+       0.974
+      ]
+     },
+     "failure_breakdown": {
+      "correct": 76,
+      "wrong_selected__correct_number_present": 1,
+      "wrong_selected__correct_number_absent_from_OCR": 5
+     },
+     "presence_categories": {
+      "A_standalone_6digit_run": 65,
+      "B_inside_longer_run": 12,
+      "E_absent_from_OCR": 5
+     },
+     "confidence": {
+      "mean_correct": 0.947,
+      "mean_wrong": 0.845
+     },
+     "per_bank": {
+      "AXIS BANK": {
+       "k": 64,
+       "n": 64,
+       "rate": 1.0,
+       "ci95": [
+        0.943,
+        1.0
+       ]
+      },
+      "CANARA BANK": {
+       "k": 2,
+       "n": 7,
+       "rate": 0.286,
+       "ci95": [
+        0.082,
+        0.641
+       ]
+      },
+      "ICICI BANK": {
+       "k": 6,
+       "n": 6,
+       "rate": 1.0,
+       "ci95": [
+        0.61,
+        1.0
+       ]
+      },
+      "SYNDICATE BANK": {
+       "k": 4,
+       "n": 5,
+       "rate": 0.8,
+       "ci95": [
+        0.376,
+        0.964
+       ]
+      }
+     }
+    },
+    "ifsc_strict": {
+     "strict_format_found_page": {
+      "k": 82,
+      "n": 82,
+      "rate": 1.0,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     },
+     "not_found_unknown": 0,
+     "strict_found_in_annotated_IFSC_box": {
+      "k": 82,
+      "n": 82,
+      "rate": 1.0,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     },
+     "selected_candidate_inside_box": {
+      "k": 82,
+      "n": 82,
+      "rate": 1.0,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     },
+     "FP_indicator_pages_with_candidate_outside_box": {
+      "k": 0,
+      "n": 82,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.045
+      ]
+     },
+     "FP_indicator_pages_with_more_than_one_distinct_candidate": {
+      "k": 0,
+      "n": 82,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.045
+      ]
+     },
+     "BANK_CODE_CONSISTENT_PROXY_not_verified_IFSC_accuracy": {
+      "k": 81,
+      "n": 82,
+      "rate": 0.988,
+      "ci95": [
+       0.934,
+       0.998
+      ]
+     },
+     "consistent_among_found": {
+      "k": 81,
+      "n": 82,
+      "rate": 0.988,
+      "ci95": [
+       0.934,
+       0.998
+      ]
+     },
+     "prefix_known_but_other_bank": 0,
+     "prefix_unmapped_not_one_of_4_known": 1,
+     "per_bank_consistent": {
+      "AXIS BANK": {
+       "k": 63,
+       "n": 64,
+       "rate": 0.984,
+       "ci95": [
+        0.917,
+        0.997
+       ]
+      },
+      "CANARA BANK": {
+       "k": 7,
+       "n": 7,
+       "rate": 1.0,
+       "ci95": [
+        0.646,
+        1.0
+       ]
+      },
+      "ICICI BANK": {
+       "k": 6,
+       "n": 6,
+       "rate": 1.0,
+       "ci95": [
+        0.61,
+        1.0
+       ]
+      },
+      "SYNDICATE BANK": {
+       "k": 5,
+       "n": 5,
+       "rate": 1.0,
+       "ci95": [
+        0.566,
+        1.0
+       ]
+      }
+     }
+    },
+    "bank_name_verified_GT_with_strict_ifsc_prefix_circularity_noted": {
+     "K": {
+      "accuracy": {
+       "k": 76,
+       "n": 82,
+       "rate": 0.927,
+       "ci95": [
+        0.849,
+        0.966
+       ]
+      },
+      "unknown": 6,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 64,
+        "n": 64,
+        "rate": 1.0,
+        "ci95": [
+         0.943,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "ci95": [
+         0.646,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 0,
+        "n": 6,
+        "rate": 0.0,
+        "ci95": [
+         0.0,
+         0.39
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "ci95": [
+         0.566,
+         1.0
+        ]
+       }
+      }
+     },
+     "I": {
+      "accuracy": {
+       "k": 81,
+       "n": 82,
+       "rate": 0.988,
+       "ci95": [
+        0.934,
+        0.998
+       ]
+      },
+      "unknown": 1,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 63,
+        "n": 64,
+        "rate": 0.984,
+        "ci95": [
+         0.917,
+         0.997
+        ]
+       },
+       "CANARA BANK": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "ci95": [
+         0.646,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 6,
+        "n": 6,
+        "rate": 1.0,
+        "ci95": [
+         0.61,
+         1.0
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "ci95": [
+         0.566,
+         1.0
+        ]
+       }
+      }
+     },
+     "KI": {
+      "accuracy": {
+       "k": 82,
+       "n": 82,
+       "rate": 1.0,
+       "ci95": [
+        0.955,
+        1.0
+       ]
+      },
+      "unknown": 0,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 64,
+        "n": 64,
+        "rate": 1.0,
+        "ci95": [
+         0.943,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "ci95": [
+         0.646,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 6,
+        "n": 6,
+        "rate": 1.0,
+        "ci95": [
+         0.61,
+         1.0
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "ci95": [
+         0.566,
+         1.0
+        ]
+       }
+      }
+     },
+     "majority_baseline": 0.78
+    }
+   },
+   "test": {
+    "cheque_number": {
+     "exact_match": {
+      "k": 29,
+      "n": 30,
+      "rate": 0.967,
+      "ci95": [
+       0.833,
+       0.994
+      ]
+     },
+     "predicted": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.886,
+       1.0
+      ]
+     },
+     "precision_when_predicted": {
+      "k": 29,
+      "n": 30,
+      "rate": 0.967,
+      "ci95": [
+       0.833,
+       0.994
+      ]
+     },
+     "correct_number_present_in_OCR_output": {
+      "k": 29,
+      "n": 30,
+      "rate": 0.967,
+      "ci95": [
+       0.833,
+       0.994
+      ]
+     },
+     "failure_breakdown": {
+      "correct": 29,
+      "wrong_selected__correct_number_absent_from_OCR": 1
+     },
+     "presence_categories": {
+      "A_standalone_6digit_run": 26,
+      "E_absent_from_OCR": 1,
+      "B_inside_longer_run": 3
+     },
+     "confidence": {
+      "mean_correct": 0.944,
+      "mean_wrong": 0.774
+     },
+     "per_bank": {
+      "AXIS BANK": {
+       "k": 23,
+       "n": 23,
+       "rate": 1.0,
+       "ci95": [
+        0.857,
+        1.0
+       ]
+      },
+      "CANARA BANK": {
+       "k": 2,
+       "n": 3,
+       "rate": 0.667,
+       "ci95": [
+        0.208,
+        0.939
+       ]
+      },
+      "ICICI BANK": {
+       "k": 2,
+       "n": 2,
+       "rate": 1.0,
+       "ci95": [
+        0.342,
+        1.0
+       ]
+      },
+      "SYNDICATE BANK": {
+       "k": 2,
+       "n": 2,
+       "rate": 1.0,
+       "ci95": [
+        0.342,
+        1.0
+       ]
+      }
+     }
+    },
+    "ifsc_strict": {
+     "strict_format_found_page": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.886,
+       1.0
+      ]
+     },
+     "not_found_unknown": 0,
+     "strict_found_in_annotated_IFSC_box": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.886,
+       1.0
+      ]
+     },
+     "selected_candidate_inside_box": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.886,
+       1.0
+      ]
+     },
+     "FP_indicator_pages_with_candidate_outside_box": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       -0.0,
+       0.114
+      ]
+     },
+     "FP_indicator_pages_with_more_than_one_distinct_candidate": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       -0.0,
+       0.114
+      ]
+     },
+     "BANK_CODE_CONSISTENT_PROXY_not_verified_IFSC_accuracy": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.886,
+       1.0
+      ]
+     },
+     "consistent_among_found": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.886,
+       1.0
+      ]
+     },
+     "prefix_known_but_other_bank": 0,
+     "prefix_unmapped_not_one_of_4_known": 0,
+     "per_bank_consistent": {
+      "AXIS BANK": {
+       "k": 23,
+       "n": 23,
+       "rate": 1.0,
+       "ci95": [
+        0.857,
+        1.0
+       ]
+      },
+      "CANARA BANK": {
+       "k": 3,
+       "n": 3,
+       "rate": 1.0,
+       "ci95": [
+        0.438,
+        1.0
+       ]
+      },
+      "ICICI BANK": {
+       "k": 2,
+       "n": 2,
+       "rate": 1.0,
+       "ci95": [
+        0.342,
+        1.0
+       ]
+      },
+      "SYNDICATE BANK": {
+       "k": 2,
+       "n": 2,
+       "rate": 1.0,
+       "ci95": [
+        0.342,
+        1.0
+       ]
+      }
+     }
+    },
+    "bank_name_verified_GT_with_strict_ifsc_prefix_circularity_noted": {
+     "K": {
+      "accuracy": {
+       "k": 28,
+       "n": 30,
+       "rate": 0.933,
+       "ci95": [
+        0.787,
+        0.982
+       ]
+      },
+      "unknown": 2,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 23,
+        "n": 23,
+        "rate": 1.0,
+        "ci95": [
+         0.857,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 3,
+        "n": 3,
+        "rate": 1.0,
+        "ci95": [
+         0.438,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0,
+        "ci95": [
+         0.0,
+         0.658
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "ci95": [
+         0.342,
+         1.0
+        ]
+       }
+      }
+     },
+     "I": {
+      "accuracy": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.886,
+        1.0
+       ]
+      },
+      "unknown": 0,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 23,
+        "n": 23,
+        "rate": 1.0,
+        "ci95": [
+         0.857,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 3,
+        "n": 3,
+        "rate": 1.0,
+        "ci95": [
+         0.438,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "ci95": [
+         0.342,
+         1.0
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "ci95": [
+         0.342,
+         1.0
+        ]
+       }
+      }
+     },
+     "KI": {
+      "accuracy": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.886,
+        1.0
+       ]
+      },
+      "unknown": 0,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 23,
+        "n": 23,
+        "rate": 1.0,
+        "ci95": [
+         0.857,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 3,
+        "n": 3,
+        "rate": 1.0,
+        "ci95": [
+         0.438,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "ci95": [
+         0.342,
+         1.0
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "ci95": [
+         0.342,
+         1.0
+        ]
+       }
+      }
+     },
+     "majority_baseline": 0.767
+    }
+   },
+   "all": {
+    "cheque_number": {
+     "exact_match": {
+      "k": 105,
+      "n": 112,
+      "rate": 0.938,
+      "ci95": [
+       0.877,
+       0.969
+      ]
+     },
+     "predicted": {
+      "k": 112,
+      "n": 112,
+      "rate": 1.0,
+      "ci95": [
+       0.967,
+       1.0
+      ]
+     },
+     "precision_when_predicted": {
+      "k": 105,
+      "n": 112,
+      "rate": 0.938,
+      "ci95": [
+       0.877,
+       0.969
+      ]
+     },
+     "correct_number_present_in_OCR_output": {
+      "k": 106,
+      "n": 112,
+      "rate": 0.946,
+      "ci95": [
+       0.888,
+       0.975
+      ]
+     },
+     "failure_breakdown": {
+      "correct": 105,
+      "wrong_selected__correct_number_present": 1,
+      "wrong_selected__correct_number_absent_from_OCR": 6
+     },
+     "presence_categories": {
+      "A_standalone_6digit_run": 91,
+      "B_inside_longer_run": 15,
+      "E_absent_from_OCR": 6
+     },
+     "confidence": {
+      "mean_correct": 0.946,
+      "mean_wrong": 0.835
+     },
+     "per_bank": {
+      "AXIS BANK": {
+       "k": 87,
+       "n": 87,
+       "rate": 1.0,
+       "ci95": [
+        0.958,
+        1.0
+       ]
+      },
+      "CANARA BANK": {
+       "k": 4,
+       "n": 10,
+       "rate": 0.4,
+       "ci95": [
+        0.168,
+        0.687
+       ]
+      },
+      "ICICI BANK": {
+       "k": 8,
+       "n": 8,
+       "rate": 1.0,
+       "ci95": [
+        0.676,
+        1.0
+       ]
+      },
+      "SYNDICATE BANK": {
+       "k": 6,
+       "n": 7,
+       "rate": 0.857,
+       "ci95": [
+        0.487,
+        0.974
+       ]
+      }
+     }
+    },
+    "ifsc_strict": {
+     "strict_format_found_page": {
+      "k": 112,
+      "n": 112,
+      "rate": 1.0,
+      "ci95": [
+       0.967,
+       1.0
+      ]
+     },
+     "not_found_unknown": 0,
+     "strict_found_in_annotated_IFSC_box": {
+      "k": 112,
+      "n": 112,
+      "rate": 1.0,
+      "ci95": [
+       0.967,
+       1.0
+      ]
+     },
+     "selected_candidate_inside_box": {
+      "k": 112,
+      "n": 112,
+      "rate": 1.0,
+      "ci95": [
+       0.967,
+       1.0
+      ]
+     },
+     "FP_indicator_pages_with_candidate_outside_box": {
+      "k": 0,
+      "n": 112,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.033
+      ]
+     },
+     "FP_indicator_pages_with_more_than_one_distinct_candidate": {
+      "k": 0,
+      "n": 112,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.033
+      ]
+     },
+     "BANK_CODE_CONSISTENT_PROXY_not_verified_IFSC_accuracy": {
+      "k": 111,
+      "n": 112,
+      "rate": 0.991,
+      "ci95": [
+       0.951,
+       0.998
+      ]
+     },
+     "consistent_among_found": {
+      "k": 111,
+      "n": 112,
+      "rate": 0.991,
+      "ci95": [
+       0.951,
+       0.998
+      ]
+     },
+     "prefix_known_but_other_bank": 0,
+     "prefix_unmapped_not_one_of_4_known": 1,
+     "per_bank_consistent": {
+      "AXIS BANK": {
+       "k": 86,
+       "n": 87,
+       "rate": 0.989,
+       "ci95": [
+        0.938,
+        0.998
+       ]
+      },
+      "CANARA BANK": {
+       "k": 10,
+       "n": 10,
+       "rate": 1.0,
+       "ci95": [
+        0.722,
+        1.0
+       ]
+      },
+      "ICICI BANK": {
+       "k": 8,
+       "n": 8,
+       "rate": 1.0,
+       "ci95": [
+        0.676,
+        1.0
+       ]
+      },
+      "SYNDICATE BANK": {
+       "k": 7,
+       "n": 7,
+       "rate": 1.0,
+       "ci95": [
+        0.646,
+        1.0
+       ]
+      }
+     }
+    },
+    "bank_name_verified_GT_with_strict_ifsc_prefix_circularity_noted": {
+     "K": {
+      "accuracy": {
+       "k": 104,
+       "n": 112,
+       "rate": 0.929,
+       "ci95": [
+        0.865,
+        0.963
+       ]
+      },
+      "unknown": 8,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 87,
+        "n": 87,
+        "rate": 1.0,
+        "ci95": [
+         0.958,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "ci95": [
+         0.722,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 0,
+        "n": 8,
+        "rate": 0.0,
+        "ci95": [
+         0.0,
+         0.324
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "ci95": [
+         0.646,
+         1.0
+        ]
+       }
+      }
+     },
+     "I": {
+      "accuracy": {
+       "k": 111,
+       "n": 112,
+       "rate": 0.991,
+       "ci95": [
+        0.951,
+        0.998
+       ]
+      },
+      "unknown": 1,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 86,
+        "n": 87,
+        "rate": 0.989,
+        "ci95": [
+         0.938,
+         0.998
+        ]
+       },
+       "CANARA BANK": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "ci95": [
+         0.722,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "ci95": [
+         0.676,
+         1.0
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "ci95": [
+         0.646,
+         1.0
+        ]
+       }
+      }
+     },
+     "KI": {
+      "accuracy": {
+       "k": 112,
+       "n": 112,
+       "rate": 1.0,
+       "ci95": [
+        0.967,
+        1.0
+       ]
+      },
+      "unknown": 0,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 87,
+        "n": 87,
+        "rate": 1.0,
+        "ci95": [
+         0.958,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "ci95": [
+         0.722,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "ci95": [
+         0.676,
+         1.0
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "ci95": [
+         0.646,
+         1.0
+        ]
+       }
+      }
+     },
+     "majority_baseline": 0.777
+    }
+   }
+  },
+  "standard": {
+   "dev": {
+    "cheque_number": {
+     "exact_match": {
+      "k": 76,
+      "n": 82,
+      "rate": 0.927,
+      "ci95": [
+       0.849,
+       0.966
+      ]
+     },
+     "predicted": {
+      "k": 80,
+      "n": 82,
+      "rate": 0.976,
+      "ci95": [
+       0.915,
+       0.993
+      ]
+     },
+     "precision_when_predicted": {
+      "k": 76,
+      "n": 80,
+      "rate": 0.95,
+      "ci95": [
+       0.878,
+       0.98
+      ]
+     },
+     "correct_number_present_in_OCR_output": {
+      "k": 77,
+      "n": 82,
+      "rate": 0.939,
+      "ci95": [
+       0.865,
+       0.974
+      ]
+     },
+     "failure_breakdown": {
+      "correct": 76,
+      "wrong_selected__correct_number_present": 1,
+      "wrong_selected__correct_number_absent_from_OCR": 3,
+      "no_candidate_in_band": 2
+     },
+     "presence_categories": {
+      "A_standalone_6digit_run": 63,
+      "B_inside_longer_run": 14,
+      "E_absent_from_OCR": 5
+     },
+     "confidence": {
+      "mean_correct": 0.94,
+      "mean_wrong": 0.855
+     },
+     "per_bank": {
+      "AXIS BANK": {
+       "k": 64,
+       "n": 64,
+       "rate": 1.0,
+       "ci95": [
+        0.943,
+        1.0
+       ]
+      },
+      "CANARA BANK": {
+       "k": 2,
+       "n": 7,
+       "rate": 0.286,
+       "ci95": [
+        0.082,
+        0.641
+       ]
+      },
+      "ICICI BANK": {
+       "k": 6,
+       "n": 6,
+       "rate": 1.0,
+       "ci95": [
+        0.61,
+        1.0
+       ]
+      },
+      "SYNDICATE BANK": {
+       "k": 4,
+       "n": 5,
+       "rate": 0.8,
+       "ci95": [
+        0.376,
+        0.964
+       ]
+      }
+     }
+    },
+    "ifsc_strict": {
+     "strict_format_found_page": {
+      "k": 82,
+      "n": 82,
+      "rate": 1.0,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     },
+     "not_found_unknown": 0,
+     "strict_found_in_annotated_IFSC_box": {
+      "k": 82,
+      "n": 82,
+      "rate": 1.0,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     },
+     "selected_candidate_inside_box": {
+      "k": 82,
+      "n": 82,
+      "rate": 1.0,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     },
+     "FP_indicator_pages_with_candidate_outside_box": {
+      "k": 0,
+      "n": 82,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.045
+      ]
+     },
+     "FP_indicator_pages_with_more_than_one_distinct_candidate": {
+      "k": 0,
+      "n": 82,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.045
+      ]
+     },
+     "BANK_CODE_CONSISTENT_PROXY_not_verified_IFSC_accuracy": {
+      "k": 82,
+      "n": 82,
+      "rate": 1.0,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     },
+     "consistent_among_found": {
+      "k": 82,
+      "n": 82,
+      "rate": 1.0,
+      "ci95": [
+       0.955,
+       1.0
+      ]
+     },
+     "prefix_known_but_other_bank": 0,
+     "prefix_unmapped_not_one_of_4_known": 0,
+     "per_bank_consistent": {
+      "AXIS BANK": {
+       "k": 64,
+       "n": 64,
+       "rate": 1.0,
+       "ci95": [
+        0.943,
+        1.0
+       ]
+      },
+      "CANARA BANK": {
+       "k": 7,
+       "n": 7,
+       "rate": 1.0,
+       "ci95": [
+        0.646,
+        1.0
+       ]
+      },
+      "ICICI BANK": {
+       "k": 6,
+       "n": 6,
+       "rate": 1.0,
+       "ci95": [
+        0.61,
+        1.0
+       ]
+      },
+      "SYNDICATE BANK": {
+       "k": 5,
+       "n": 5,
+       "rate": 1.0,
+       "ci95": [
+        0.566,
+        1.0
+       ]
+      }
+     }
+    },
+    "bank_name_verified_GT_with_strict_ifsc_prefix_circularity_noted": {
+     "K": {
+      "accuracy": {
+       "k": 76,
+       "n": 82,
+       "rate": 0.927,
+       "ci95": [
+        0.849,
+        0.966
+       ]
+      },
+      "unknown": 6,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 64,
+        "n": 64,
+        "rate": 1.0,
+        "ci95": [
+         0.943,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "ci95": [
+         0.646,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 0,
+        "n": 6,
+        "rate": 0.0,
+        "ci95": [
+         0.0,
+         0.39
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "ci95": [
+         0.566,
+         1.0
+        ]
+       }
+      }
+     },
+     "I": {
+      "accuracy": {
+       "k": 82,
+       "n": 82,
+       "rate": 1.0,
+       "ci95": [
+        0.955,
+        1.0
+       ]
+      },
+      "unknown": 0,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 64,
+        "n": 64,
+        "rate": 1.0,
+        "ci95": [
+         0.943,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "ci95": [
+         0.646,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 6,
+        "n": 6,
+        "rate": 1.0,
+        "ci95": [
+         0.61,
+         1.0
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "ci95": [
+         0.566,
+         1.0
+        ]
+       }
+      }
+     },
+     "KI": {
+      "accuracy": {
+       "k": 82,
+       "n": 82,
+       "rate": 1.0,
+       "ci95": [
+        0.955,
+        1.0
+       ]
+      },
+      "unknown": 0,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 64,
+        "n": 64,
+        "rate": 1.0,
+        "ci95": [
+         0.943,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "ci95": [
+         0.646,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 6,
+        "n": 6,
+        "rate": 1.0,
+        "ci95": [
+         0.61,
+         1.0
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "ci95": [
+         0.566,
+         1.0
+        ]
+       }
+      }
+     },
+     "majority_baseline": 0.78
+    }
+   },
+   "test": {
+    "cheque_number": {
+     "exact_match": {
+      "k": 29,
+      "n": 30,
+      "rate": 0.967,
+      "ci95": [
+       0.833,
+       0.994
+      ]
+     },
+     "predicted": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.886,
+       1.0
+      ]
+     },
+     "precision_when_predicted": {
+      "k": 29,
+      "n": 30,
+      "rate": 0.967,
+      "ci95": [
+       0.833,
+       0.994
+      ]
+     },
+     "correct_number_present_in_OCR_output": {
+      "k": 29,
+      "n": 30,
+      "rate": 0.967,
+      "ci95": [
+       0.833,
+       0.994
+      ]
+     },
+     "failure_breakdown": {
+      "correct": 29,
+      "wrong_selected__correct_number_absent_from_OCR": 1
+     },
+     "presence_categories": {
+      "A_standalone_6digit_run": 22,
+      "E_absent_from_OCR": 1,
+      "B_inside_longer_run": 7
+     },
+     "confidence": {
+      "mean_correct": 0.94,
+      "mean_wrong": 0.774
+     },
+     "per_bank": {
+      "AXIS BANK": {
+       "k": 23,
+       "n": 23,
+       "rate": 1.0,
+       "ci95": [
+        0.857,
+        1.0
+       ]
+      },
+      "CANARA BANK": {
+       "k": 2,
+       "n": 3,
+       "rate": 0.667,
+       "ci95": [
+        0.208,
+        0.939
+       ]
+      },
+      "ICICI BANK": {
+       "k": 2,
+       "n": 2,
+       "rate": 1.0,
+       "ci95": [
+        0.342,
+        1.0
+       ]
+      },
+      "SYNDICATE BANK": {
+       "k": 2,
+       "n": 2,
+       "rate": 1.0,
+       "ci95": [
+        0.342,
+        1.0
+       ]
+      }
+     }
+    },
+    "ifsc_strict": {
+     "strict_format_found_page": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.886,
+       1.0
+      ]
+     },
+     "not_found_unknown": 0,
+     "strict_found_in_annotated_IFSC_box": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.886,
+       1.0
+      ]
+     },
+     "selected_candidate_inside_box": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.886,
+       1.0
+      ]
+     },
+     "FP_indicator_pages_with_candidate_outside_box": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       -0.0,
+       0.114
+      ]
+     },
+     "FP_indicator_pages_with_more_than_one_distinct_candidate": {
+      "k": 0,
+      "n": 30,
+      "rate": 0.0,
+      "ci95": [
+       -0.0,
+       0.114
+      ]
+     },
+     "BANK_CODE_CONSISTENT_PROXY_not_verified_IFSC_accuracy": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.886,
+       1.0
+      ]
+     },
+     "consistent_among_found": {
+      "k": 30,
+      "n": 30,
+      "rate": 1.0,
+      "ci95": [
+       0.886,
+       1.0
+      ]
+     },
+     "prefix_known_but_other_bank": 0,
+     "prefix_unmapped_not_one_of_4_known": 0,
+     "per_bank_consistent": {
+      "AXIS BANK": {
+       "k": 23,
+       "n": 23,
+       "rate": 1.0,
+       "ci95": [
+        0.857,
+        1.0
+       ]
+      },
+      "CANARA BANK": {
+       "k": 3,
+       "n": 3,
+       "rate": 1.0,
+       "ci95": [
+        0.438,
+        1.0
+       ]
+      },
+      "ICICI BANK": {
+       "k": 2,
+       "n": 2,
+       "rate": 1.0,
+       "ci95": [
+        0.342,
+        1.0
+       ]
+      },
+      "SYNDICATE BANK": {
+       "k": 2,
+       "n": 2,
+       "rate": 1.0,
+       "ci95": [
+        0.342,
+        1.0
+       ]
+      }
+     }
+    },
+    "bank_name_verified_GT_with_strict_ifsc_prefix_circularity_noted": {
+     "K": {
+      "accuracy": {
+       "k": 28,
+       "n": 30,
+       "rate": 0.933,
+       "ci95": [
+        0.787,
+        0.982
+       ]
+      },
+      "unknown": 2,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 23,
+        "n": 23,
+        "rate": 1.0,
+        "ci95": [
+         0.857,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 3,
+        "n": 3,
+        "rate": 1.0,
+        "ci95": [
+         0.438,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 0,
+        "n": 2,
+        "rate": 0.0,
+        "ci95": [
+         0.0,
+         0.658
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "ci95": [
+         0.342,
+         1.0
+        ]
+       }
+      }
+     },
+     "I": {
+      "accuracy": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.886,
+        1.0
+       ]
+      },
+      "unknown": 0,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 23,
+        "n": 23,
+        "rate": 1.0,
+        "ci95": [
+         0.857,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 3,
+        "n": 3,
+        "rate": 1.0,
+        "ci95": [
+         0.438,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "ci95": [
+         0.342,
+         1.0
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "ci95": [
+         0.342,
+         1.0
+        ]
+       }
+      }
+     },
+     "KI": {
+      "accuracy": {
+       "k": 30,
+       "n": 30,
+       "rate": 1.0,
+       "ci95": [
+        0.886,
+        1.0
+       ]
+      },
+      "unknown": 0,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 23,
+        "n": 23,
+        "rate": 1.0,
+        "ci95": [
+         0.857,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 3,
+        "n": 3,
+        "rate": 1.0,
+        "ci95": [
+         0.438,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "ci95": [
+         0.342,
+         1.0
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "ci95": [
+         0.342,
+         1.0
+        ]
+       }
+      }
+     },
+     "majority_baseline": 0.767
+    }
+   },
+   "all": {
+    "cheque_number": {
+     "exact_match": {
+      "k": 105,
+      "n": 112,
+      "rate": 0.938,
+      "ci95": [
+       0.877,
+       0.969
+      ]
+     },
+     "predicted": {
+      "k": 110,
+      "n": 112,
+      "rate": 0.982,
+      "ci95": [
+       0.937,
+       0.995
+      ]
+     },
+     "precision_when_predicted": {
+      "k": 105,
+      "n": 110,
+      "rate": 0.955,
+      "ci95": [
+       0.898,
+       0.98
+      ]
+     },
+     "correct_number_present_in_OCR_output": {
+      "k": 106,
+      "n": 112,
+      "rate": 0.946,
+      "ci95": [
+       0.888,
+       0.975
+      ]
+     },
+     "failure_breakdown": {
+      "correct": 105,
+      "wrong_selected__correct_number_present": 1,
+      "wrong_selected__correct_number_absent_from_OCR": 4,
+      "no_candidate_in_band": 2
+     },
+     "presence_categories": {
+      "A_standalone_6digit_run": 85,
+      "B_inside_longer_run": 21,
+      "E_absent_from_OCR": 6
+     },
+     "confidence": {
+      "mean_correct": 0.94,
+      "mean_wrong": 0.839
+     },
+     "per_bank": {
+      "AXIS BANK": {
+       "k": 87,
+       "n": 87,
+       "rate": 1.0,
+       "ci95": [
+        0.958,
+        1.0
+       ]
+      },
+      "CANARA BANK": {
+       "k": 4,
+       "n": 10,
+       "rate": 0.4,
+       "ci95": [
+        0.168,
+        0.687
+       ]
+      },
+      "ICICI BANK": {
+       "k": 8,
+       "n": 8,
+       "rate": 1.0,
+       "ci95": [
+        0.676,
+        1.0
+       ]
+      },
+      "SYNDICATE BANK": {
+       "k": 6,
+       "n": 7,
+       "rate": 0.857,
+       "ci95": [
+        0.487,
+        0.974
+       ]
+      }
+     }
+    },
+    "ifsc_strict": {
+     "strict_format_found_page": {
+      "k": 112,
+      "n": 112,
+      "rate": 1.0,
+      "ci95": [
+       0.967,
+       1.0
+      ]
+     },
+     "not_found_unknown": 0,
+     "strict_found_in_annotated_IFSC_box": {
+      "k": 112,
+      "n": 112,
+      "rate": 1.0,
+      "ci95": [
+       0.967,
+       1.0
+      ]
+     },
+     "selected_candidate_inside_box": {
+      "k": 112,
+      "n": 112,
+      "rate": 1.0,
+      "ci95": [
+       0.967,
+       1.0
+      ]
+     },
+     "FP_indicator_pages_with_candidate_outside_box": {
+      "k": 0,
+      "n": 112,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.033
+      ]
+     },
+     "FP_indicator_pages_with_more_than_one_distinct_candidate": {
+      "k": 0,
+      "n": 112,
+      "rate": 0.0,
+      "ci95": [
+       0.0,
+       0.033
+      ]
+     },
+     "BANK_CODE_CONSISTENT_PROXY_not_verified_IFSC_accuracy": {
+      "k": 112,
+      "n": 112,
+      "rate": 1.0,
+      "ci95": [
+       0.967,
+       1.0
+      ]
+     },
+     "consistent_among_found": {
+      "k": 112,
+      "n": 112,
+      "rate": 1.0,
+      "ci95": [
+       0.967,
+       1.0
+      ]
+     },
+     "prefix_known_but_other_bank": 0,
+     "prefix_unmapped_not_one_of_4_known": 0,
+     "per_bank_consistent": {
+      "AXIS BANK": {
+       "k": 87,
+       "n": 87,
+       "rate": 1.0,
+       "ci95": [
+        0.958,
+        1.0
+       ]
+      },
+      "CANARA BANK": {
+       "k": 10,
+       "n": 10,
+       "rate": 1.0,
+       "ci95": [
+        0.722,
+        1.0
+       ]
+      },
+      "ICICI BANK": {
+       "k": 8,
+       "n": 8,
+       "rate": 1.0,
+       "ci95": [
+        0.676,
+        1.0
+       ]
+      },
+      "SYNDICATE BANK": {
+       "k": 7,
+       "n": 7,
+       "rate": 1.0,
+       "ci95": [
+        0.646,
+        1.0
+       ]
+      }
+     }
+    },
+    "bank_name_verified_GT_with_strict_ifsc_prefix_circularity_noted": {
+     "K": {
+      "accuracy": {
+       "k": 104,
+       "n": 112,
+       "rate": 0.929,
+       "ci95": [
+        0.865,
+        0.963
+       ]
+      },
+      "unknown": 8,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 87,
+        "n": 87,
+        "rate": 1.0,
+        "ci95": [
+         0.958,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "ci95": [
+         0.722,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 0,
+        "n": 8,
+        "rate": 0.0,
+        "ci95": [
+         0.0,
+         0.324
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "ci95": [
+         0.646,
+         1.0
+        ]
+       }
+      }
+     },
+     "I": {
+      "accuracy": {
+       "k": 112,
+       "n": 112,
+       "rate": 1.0,
+       "ci95": [
+        0.967,
+        1.0
+       ]
+      },
+      "unknown": 0,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 87,
+        "n": 87,
+        "rate": 1.0,
+        "ci95": [
+         0.958,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "ci95": [
+         0.722,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "ci95": [
+         0.676,
+         1.0
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "ci95": [
+         0.646,
+         1.0
+        ]
+       }
+      }
+     },
+     "KI": {
+      "accuracy": {
+       "k": 112,
+       "n": 112,
+       "rate": 1.0,
+       "ci95": [
+        0.967,
+        1.0
+       ]
+      },
+      "unknown": 0,
+      "per_bank_recall": {
+       "AXIS BANK": {
+        "k": 87,
+        "n": 87,
+        "rate": 1.0,
+        "ci95": [
+         0.958,
+         1.0
+        ]
+       },
+       "CANARA BANK": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "ci95": [
+         0.722,
+         1.0
+        ]
+       },
+       "ICICI BANK": {
+        "k": 8,
+        "n": 8,
+        "rate": 1.0,
+        "ci95": [
+         0.676,
+         1.0
+        ]
+       },
+       "SYNDICATE BANK": {
+        "k": 7,
+        "n": 7,
+        "rate": 1.0,
+        "ci95": [
+         0.646,
+         1.0
+        ]
+       }
+      }
+     },
+     "majority_baseline": 0.777
+    }
+   }
+  }
+ },
+ "hybrid_vs_standard_same_rule": {
+  "dev": {
+   "cheque_number_correct": {
+    "both": 76,
+    "only_hybrid": 0,
+    "only_standard": 0,
+    "neither": 6,
+    "mcnemar_exact_p": 1.0
+   },
+   "ifsc_bank_code_consistent": {
+    "both": 81,
+    "only_hybrid": 0,
+    "only_standard": 1,
+    "neither": 0,
+    "mcnemar_exact_p": 1.0
+   },
+   "ifsc_strict_found": {
+    "both": 82,
+    "only_hybrid": 0,
+    "only_standard": 0,
+    "neither": 0,
+    "mcnemar_exact_p": 1.0
+   },
+   "same_cheque_number_prediction_share": 0.976
+  },
+  "test": {
+   "cheque_number_correct": {
+    "both": 29,
+    "only_hybrid": 0,
+    "only_standard": 0,
+    "neither": 1,
+    "mcnemar_exact_p": 1.0
+   },
+   "ifsc_bank_code_consistent": {
+    "both": 30,
+    "only_hybrid": 0,
+    "only_standard": 0,
+    "neither": 0,
+    "mcnemar_exact_p": 1.0
+   },
+   "ifsc_strict_found": {
+    "both": 30,
+    "only_hybrid": 0,
+    "only_standard": 0,
+    "neither": 0,
+    "mcnemar_exact_p": 1.0
+   },
+   "same_cheque_number_prediction_share": 1.0
+  },
+  "all": {
+   "cheque_number_correct": {
+    "both": 105,
+    "only_hybrid": 0,
+    "only_standard": 0,
+    "neither": 7,
+    "mcnemar_exact_p": 1.0
+   },
+   "ifsc_bank_code_consistent": {
+    "both": 111,
+    "only_hybrid": 0,
+    "only_standard": 1,
+    "neither": 0,
+    "mcnemar_exact_p": 1.0
+   },
+   "ifsc_strict_found": {
+    "both": 112,
+    "only_hybrid": 0,
+    "only_standard": 0,
+    "neither": 0,
+    "mcnemar_exact_p": 1.0
+   },
+   "same_cheque_number_prediction_share": 0.982
+  }
+ },
+ "generalisation_check_preregistered": {
+  "hybrid": {
+   "dev_rate": 0.927,
+   "test_rate": 0.967,
+   "test_ci95": [
+    0.833,
+    0.994
+   ],
+   "dev_inside_test_ci": true,
+   "test_at_least_50pct": true,
+   "generalises_by_preregistered_criterion": true
+  },
+  "standard": {
+   "dev_rate": 0.927,
+   "test_rate": 0.967,
+   "test_ci95": [
+    0.833,
+    0.994
+   ],
+   "dev_inside_test_ci": true,
+   "test_at_least_50pct": true,
+   "generalises_by_preregistered_criterion": true
+  }
+ },
+ "processing_stats_from_M3_7_runs": {
+  "hybrid": {
+   "failure_count": 0,
+   "images_with_zero_lines": 0,
+   "latency_s": {
+    "mean": 7.2,
+    "median": 6.76,
+    "p95": 10.57,
+    "max": 11.79
+   },
+   "peak_rss_mb": 1636,
+   "determinism": {
+    "images": 10,
+    "identical_text_on_rerun": 10
+   }
+  },
+  "standard": {
+   "failure_count": 0,
+   "images_with_zero_lines": 0,
+   "latency_s": {
+    "mean": 13.38,
+    "median": 11.7,
+    "p95": 25.36,
+    "max": 31.75
+   },
+   "peak_rss_mb": 1562,
+   "determinism": {
+    "images": 10,
+    "identical_text_on_rerun": 10
+   }
+  }
+ }
+}

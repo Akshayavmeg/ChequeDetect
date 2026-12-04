@@ -1,0 +1,15 @@
+{'impl': 'standard', 'img': 'A', 'threads': 2, 'size': [900, 220], 'n': 20, 'mean': 0.76, 'median': 0.761, 'p95': 0.886, 'cpu_cores_used': 2.05, 'peak_rss_mb': 590, 'detections': 2}
+{'impl': 'separate', 'img': 'A', 'threads': 2, 'size': [900, 220], 'n': 20, 'mean': 0.525, 'median': 0.511, 'p95': 0.604, 'cpu_cores_used': 2.07, 'peak_rss_mb': 580, 'detections': 2}
+{'impl': 'hybrid', 'img': 'A', 'threads': 2, 'size': [900, 220], 'n': 20, 'mean': 0.362, 'median': 0.352, 'p95': 0.486, 'cpu_cores_used': 2.08, 'peak_rss_mb': 623, 'detections': 2}
+{'impl': 'standard', 'img': 'B', 'threads': 2, 'size': [1800, 800], 'n': 20, 'mean': 5.199, 'median': 5.078, 'p95': 7.07, 'cpu_cores_used': 1.99, 'peak_rss_mb': 1061, 'detections': 8}
+{'impl': 'separate', 'img': 'B', 'threads': 2, 'size': [1800, 800], 'n': 20, 'mean': 2.188, 'median': 2.156, 'p95': 2.509, 'cpu_cores_used': 2.05, 'peak_rss_mb': 680, 'detections': 8}
+{'impl': 'hybrid', 'img': 'B', 'threads': 2, 'size': [1800, 800], 'n': 20, 'mean': 2.883, 'median': 2.792, 'p95': 3.269, 'cpu_cores_used': 2.03, 'peak_rss_mb': 1157, 'detections': 8}
+{'impl': 'standard', 'img': 'R', 'threads': 2, 'size': [928, 404], 'n': 20, 'mean': 1.466, 'median': 1.476, 'p95': 2.086, 'cpu_cores_used': 2.03, 'peak_rss_mb': 668, 'detections': 2}
+{'impl': 'separate', 'img': 'R', 'threads': 2, 'size': [928, 404], 'n': 20, 'mean': 0.915, 'median': 0.899, 'p95': 1.18, 'cpu_cores_used': 2.06, 'peak_rss_mb': 650, 'detections': 2}
+{'impl': 'hybrid', 'img': 'R', 'threads': 2, 'size': [928, 404], 'n': 20, 'mean': 0.936, 'median': 0.859, 'p95': 1.203, 'cpu_cores_used': 2.06, 'peak_rss_mb': 703, 'detections': 2}
+{'impl': 'standard', 'img': 'V', 'threads': 2, 'size': [220, 900], 'n': 20, 'mean': 1.023, 'median': 1.021, 'p95': 1.148, 'cpu_cores_used': 2.04, 'peak_rss_mb': 602, 'detections': 2}
+{'impl': 'separate', 'img': 'V', 'threads': 2, 'size': [220, 900], 'n': 20, 'mean': 0.748, 'median': 0.668, 'p95': 1.132, 'cpu_cores_used': 2.07, 'peak_rss_mb': 577, 'detections': 2}
+{'impl': 'hybrid', 'img': 'V', 'threads': 2, 'size': [220, 900], 'n': 20, 'mean': 0.417, 'median': 0.413, 'p95': 0.542, 'cpu_cores_used': 2.08, 'peak_rss_mb': 629, 'detections': 2}
+{'impl': 'hybrid', 'img': 'A', 'threads': 1, 'size': [900, 220], 'n': 20, 'mean': 0.381, 'median': 0.383, 'p95': 0.453, 'cpu_cores_used': 1.06, 'peak_rss_mb': 633, 'detections': 2}
+{'impl': 'hybrid', 'img': 'B', 'threads': 1, 'size': [1800, 800], 'n': 20, 'mean': 4.684, 'median': 4.013, 'p95': 8.306, 'cpu_cores_used': 1.04, 'peak_rss_mb': 1097, 'detections': 8}
+{'impl': 'hybrid', 'img': 'A', 'threads': 4, 'size': [900, 220], 'n': 20, 'mean': 0.409, 'median': 0.407, 'p95': 0.433, 'cpu_cores_used': 4.09, 'peak_rss_mb': 643, 'detections': 2}

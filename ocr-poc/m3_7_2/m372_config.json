@@ -1,0 +1,11 @@
+{
+  "protocol": "M3.7-2",
+  "split_file": "results/idrbt/proposed_split.json (82 dev / 30 test; verified reproducible from its seed; frozen here by SHA-256)",
+  "cheque_number_rule": {"band_y_min": 0.80, "min_run_digits": 6, "take_digits": 6, "selection": "leftmost candidate (smallest line-centre x, then text order)", "confidence": "reported only, not used", "missing_candidate": "extraction failure (no prediction, counted wrong)"},
+  "ifsc_rule": "strict format ^[A-Z]{4}0[A-Z0-9]{6} on alphanumeric-normalised upper-case line text; highest confidence; NO relaxed rule",
+  "ifsc_false_positive_indicators": ["pages with >1 distinct strict candidates", "selected candidate outside the annotated IFSC box (>=50% of line area outside)", "selected prefix not among the 4 known bank codes", "selected prefix known but != verified bank"],
+  "bank_codes_used_for_proxy": {"AXIS BANK": "UTIB", "CANARA BANK": "CNRB", "ICICI BANK": "ICIC", "SYNDICATE BANK": "SYNB"},
+  "generalisation_criterion": "the rule is judged to generalise if the DEV exact-match point estimate lies inside the TEST 95% Wilson interval (per pipeline), and no pipeline's test exact-match is below 50%",
+  "test_evaluation": "exactly once; script creates an exclusive lock file and refuses to run again; frozen hashes verified first",
+  "no_new_ocr": true
+}

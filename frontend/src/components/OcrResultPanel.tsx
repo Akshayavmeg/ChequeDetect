@@ -245,7 +245,6 @@ export function OcrResultPanel({ chequeId, token, canStart, onChanged }: Props) 
           <div className="grid grid-cols-1 items-start gap-4 xl:grid-cols-2 [&>*]:min-w-0">
           <div className="min-w-0 space-y-4">
           <ConfirmationSection key={dualVersion} chequeId={chequeId} token={token} canWrite={canStart} onChanged={() => setConfirmationsVersion((v) => v + 1)} />
-          <ValidationSection chequeId={chequeId} token={token} canRun={canStart} refreshKey={confirmationsVersion} />
           </div>
           <div className="min-w-0 space-y-4">
           <DualOcrPanel chequeId={chequeId} token={token} canWrite={canStart} onChanged={() => { setDualVersion((v) => v + 1); setConfirmationsVersion((v) => v + 1) }} />
@@ -255,6 +254,8 @@ export function OcrResultPanel({ chequeId, token, canStart, onChanged }: Props) 
           {canStart && <ReferForReview chequeId={chequeId} token={token} />}
           </div>
           </div>
+          {/* the Validation section spans the full content width, below the two-column panels */}
+          <ValidationSection key={chequeId} chequeId={chequeId} token={token} canRun={canStart} refreshKey={confirmationsVersion} />
         </>
       )}
     </div>

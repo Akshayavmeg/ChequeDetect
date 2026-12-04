@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000177",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000177.jpg",
+ "tier": "moderate",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 176,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": -1.62,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 85,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "45661",
+  "accountNumber": "39613802311",
+  "routingNumber": "993552872",
+  "bankName": "Ironwood Savings and Loan",
+  "payeeName": null,
+  "amountNumeric": "355.25",
+  "amountWords": "Three hundred fifty-five and 25/100",
+  "chequeDate": "2026-09-26"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "missing",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    74.6,
+    55.0
+   ],
+   [
+    372.3,
+    63.7
+   ],
+   [
+    371.2,
+    94.7
+   ],
+   [
+    73.7,
+    86.0
+   ]
+  ],
+  "chequeNumber": [
+   [
+    878.0,
+    76.5
+   ],
+   [
+    943.3,
+    78.4
+   ],
+   [
+    942.3,
+    102.3
+   ],
+   [
+    877.0,
+    100.4
+   ]
+  ],
+  "chequeDate": [
+   [
+    188.4,
+    165.0
+   ],
+   [
+    309.3,
+    168.6
+   ],
+   [
+    308.5,
+    193.2
+   ],
+   [
+    187.6,
+    189.6
+   ]
+  ],
+  "amountNumeric": [
+   [
+    211.9,
+    276.7
+   ],
+   [
+    313.7,
+    279.8
+   ],
+   [
+    313.0,
+    299.8
+   ],
+   [
+    211.3,
+    296.6
+   ]
+  ],
+  "amountWords": [
+   [
+    183.0,
+    326.6
+   ],
+   [
+    534.0,
+    337.5
+   ],
+   [
+    533.1,
+    362.1
+   ],
+   [
+    182.2,
+    351.1
+   ]
+  ],
+  "routingNumber": [
+   [
+    97.8,
+    466.9
+   ],
+   [
+    258.9,
+    472.1
+   ],
+   [
+    258.2,
+    493.8
+   ],
+   [
+    97.1,
+    488.6
+   ]
+  ],
+  "accountNumber": [
+   [
+    319.7,
+    474.1
+   ],
+   [
+    515.0,
+    480.4
+   ],
+   [
+    514.2,
+    502.1
+   ],
+   [
+    318.9,
+    495.8
+   ]
+  ]
+ }
+}

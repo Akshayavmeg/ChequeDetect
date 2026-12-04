@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000209",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000209.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 208,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 5.75,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 46,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "035134",
+  "accountNumber": "39403745163",
+  "routingNumber": "995211292",
+  "bankName": "Summit Ridge Bank",
+  "payeeName": "Greenfield Landscaping",
+  "amountNumeric": "1406.34",
+  "amountWords": "One thousand four hundred six and 34/100",
+  "chequeDate": "2026-08-15"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "hard",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    307.9,
+    71.7
+   ],
+   [
+    563.9,
+    46.1
+   ],
+   [
+    564.5,
+    74.8
+   ],
+   [
+    308.6,
+    99.9
+   ]
+  ],
+  "chequeNumber": [
+   [
+    83.7,
+    100.0
+   ],
+   [
+    131.7,
+    95.2
+   ],
+   [
+    132.1,
+    109.2
+   ],
+   [
+    84.2,
+    113.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    646.2,
+    97.6
+   ],
+   [
+    781.0,
+    84.6
+   ],
+   [
+    781.3,
+    103.2
+   ],
+   [
+    646.6,
+    116.0
+   ]
+  ],
+  "payeeName": [
+   [
+    133.5,
+    197.6
+   ],
+   [
+    379.6,
+    174.5
+   ],
+   [
+    380.4,
+    203.4
+   ],
+   [
+    134.4,
+    226.0
+   ]
+  ],
+  "amountNumeric": [
+   [
+    103.5,
+    268.5
+   ],
+   [
+    197.5,
+    260.1
+   ],
+   [
+    198.0,
+    276.0
+   ],
+   [
+    104.1,
+    284.3
+   ]
+  ],
+  "amountWords": [
+   [
+    287.5,
+    248.0
+   ],
+   [
+    652.1,
+    215.2
+   ],
+   [
+    652.5,
+    237.7
+   ],
+   [
+    288.1,
+    270.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.2,
+    397.8
+   ],
+   [
+    206.8,
+    387.7
+   ],
+   [
+    207.3,
+    403.5
+   ],
+   [
+    85.7,
+    413.4
+   ]
+  ],
+  "accountNumber": [
+   [
+    253.0,
+    383.9
+   ],
+   [
+    405.8,
+    371.3
+   ],
+   [
+    406.2,
+    387.3
+   ],
+   [
+    253.5,
+    399.8
+   ]
+  ]
+ }
+}

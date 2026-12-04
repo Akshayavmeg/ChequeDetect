@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000195",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000195.jpg",
+ "tier": "moderate",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 194,
+ "size": [
+  1152,
+  567
+ ],
+ "degradation": {
+  "rotation_deg": 0.39,
+  "perspective_jitter": 0.012,
+  "scale": 0.9,
+  "jpeg_quality": 73,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "072988",
+  "accountNumber": "074348919010",
+  "routingNumber": "997631540",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Parker Bennett",
+  "amountNumeric": "2835.12",
+  "amountWords": "Two thousand eight hundred thirty-five and 12/100",
+  "chequeDate": "2026-10-18"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "hard"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    77.4,
+    71.6
+   ],
+   [
+    376.8,
+    71.2
+   ],
+   [
+    377.2,
+    102.3
+   ],
+   [
+    77.9,
+    102.8
+   ]
+  ],
+  "chequeNumber": [
+   [
+    878.1,
+    68.7
+   ],
+   [
+    958.2,
+    68.6
+   ],
+   [
+    958.4,
+    92.2
+   ],
+   [
+    878.3,
+    92.3
+   ]
+  ],
+  "chequeDate": [
+   [
+    198.2,
+    178.5
+   ],
+   [
+    318.9,
+    178.1
+   ],
+   [
+    319.2,
+    202.8
+   ],
+   [
+    198.6,
+    203.1
+   ]
+  ],
+  "payeeName": [
+   [
+    199.0,
+    232.4
+   ],
+   [
+    367.9,
+    231.8
+   ],
+   [
+    368.2,
+    253.7
+   ],
+   [
+    199.3,
+    254.3
+   ]
+  ],
+  "amountNumeric": [
+   [
+    226.3,
+    288.8
+   ],
+   [
+    344.9,
+    288.4
+   ],
+   [
+    345.2,
+    309.3
+   ],
+   [
+    226.6,
+    309.8
+   ]
+  ],
+  "amountWords": [
+   [
+    199.6,
+    340.9
+   ],
+   [
+    710.1,
+    338.6
+   ],
+   [
+    710.3,
+    363.0
+   ],
+   [
+    200.0,
+    365.5
+   ]
+  ],
+  "routingNumber": [
+   [
+    120.3,
+    485.3
+   ],
+   [
+    283.7,
+    484.2
+   ],
+   [
+    284.0,
+    506.0
+   ],
+   [
+    120.7,
+    507.1
+   ]
+  ],
+  "accountNumber": [
+   [
+    344.7,
+    483.8
+   ],
+   [
+    562.5,
+    482.5
+   ],
+   [
+    562.7,
+    504.2
+   ],
+   [
+    345.0,
+    505.6
+   ]
+  ]
+ }
+}

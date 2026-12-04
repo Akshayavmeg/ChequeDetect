@@ -19,16 +19,18 @@ const ROUTES: { path: string; heading: string | RegExp; roles: Role[] }[] = [
   { path: '/upload', heading: 'Upload Cheque', roles: ['OPERATOR'] },
   { path: '/cheques', heading: 'Cheque Processing', roles: ['ADMIN', 'OPERATOR', 'REVIEWER'] },
   { path: '/manual-review', heading: 'Manual Review', roles: ['ADMIN', 'REVIEWER'] },
-  { path: '/fraud-analysis', heading: 'Fraud Analysis', roles: ['ADMIN', 'OPERATOR', 'REVIEWER'] },
+  { path: '/fraud-analysis', heading: 'Fraud Detection', roles: ['ADMIN', 'OPERATOR', 'REVIEWER'] },
+  { path: '/funds-availability', heading: 'Funds Availability', roles: ['ADMIN', 'OPERATOR', 'REVIEWER'] },
+  { path: '/signature-analysis', heading: 'Signature Analysis', roles: ['ADMIN', 'OPERATOR', 'REVIEWER'] },
   { path: '/reports', heading: 'Reports', roles: ['ADMIN'] },
   { path: '/audit-logs', heading: 'Audit Logs', roles: ['ADMIN'] },
   { path: '/users', heading: 'Users & Roles', roles: ['ADMIN'] },
   { path: '/settings', heading: 'Settings', roles: ['ADMIN'] },
 ]
 const SIDEBAR: Record<Role, string[]> = {
-  ADMIN: ['Overview', 'Cheque Processing', 'Manual Review', 'Fraud Analysis', 'Reports', 'Audit Logs', 'Users & Roles', 'Settings'],
-  OPERATOR: ['Overview', 'Upload Cheque', 'Cheque Processing', 'Fraud Analysis'],
-  REVIEWER: ['Overview', 'Cheque Processing', 'Manual Review', 'Fraud Analysis'],
+  ADMIN: ['Overview', 'Cheque Processing', 'Manual Review', 'Fraud Detection', 'Funds Availability', 'Signature Analysis', 'Reports', 'Audit Logs', 'Users & Roles', 'Settings'],
+  OPERATOR: ['Overview', 'Upload Cheque', 'Cheque Processing', 'Fraud Detection', 'Funds Availability', 'Signature Analysis'],
+  REVIEWER: ['Overview', 'Cheque Processing', 'Manual Review', 'Fraud Detection', 'Funds Availability', 'Signature Analysis'],
 }
 
 function renderAs(role: Role, path: string) {
@@ -99,7 +101,7 @@ describe('separation of duties in the UI', () => {
     m('getDecision').mockResolvedValue({ chequeId: 'c1', runNumber: null, status: 'NOT_RUN', recommendation: null, riskCategory: null, notice: 'n', reasons: [], limitations: [], evidenceStatus: null, stale: null, completedAt: null, errorCode: null })
     const u = renderAs('OPERATOR', '/fraud-analysis')
     await screen.findByText('a.png')
-    expect(screen.getByRole('heading', { name: 'Fraud Analysis' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Fraud Detection' })).toBeInTheDocument()
     expect(screen.queryByRole('heading', { name: 'Recommendation' })).not.toBeInTheDocument()
     expect(m('getDecision')).not.toHaveBeenCalled()
     u.unmount(); sessionStorage.clear()

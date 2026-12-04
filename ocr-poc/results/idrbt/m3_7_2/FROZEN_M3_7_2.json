@@ -1,0 +1,18 @@
+{
+ "frozen_at": "2026-11-28T10:05:21",
+ "note": "Written BEFORE any TEST-image result was read for M3.7-2. Rule designed on the 82 DEV images only.",
+ "files": {
+  "/poc/m372/m372_rules.py": "40edc03ec7ed04a52f108780aee7cb039e98c0674655db31d479b3d5367e828d",
+  "/poc/m372/m372_common.py": "d0dab91fdc0cb557cedeaa38f25087d0cba4e1897524f544fa03b27b535a5e39",
+  "/poc/m372/m372_config.json": "f95aedc8a18c05118a26cbeb5dd0aa7b2285d460c97ca565de4d742afc93f0ac",
+  "/poc/m372/m372_04_eval_once.py": "06b76c5683fcafd7fcb29f4ca7f965394d6fa38484969295a721acc8c9b6ef0b",
+  "/poc/scripts/idrbt_text_lib.py": "87b2998adcb5ea6e6933388cda204b274e1a77d8a42e0be03020340766028647"
+ },
+ "data_files": {
+  "/out/proposed_split.json": "d1d5a49e521e057b782987aa3307908604077db1dbcebfbdc41fe9d3185fb986",
+  "/out/text_eval/run_hybrid.json": "4432c12b5e469798a8b038e7239c8e68218e7ee02a968881561dd2744e0b5ade",
+  "/out/text_eval/run_standard.json": "704dd19dbd6c63d510857c46c729813f27b53b1f8e7a33f64e02818ccd846ce7",
+  "/raw/hybrid.jsonl": "52c0016e6cb7f8274409693ae896b82b6aeefdaf11b16d81a04053bcbf752c8e",
+  "/raw/standard.jsonl": "bca24666774a0fa9f85e7ef9ba396fe2f41b0187484fcf097aa98f5e79d42990"
+ }
+}

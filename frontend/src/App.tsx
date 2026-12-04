@@ -5,6 +5,8 @@ import { DashboardLayout } from './layouts/DashboardLayout'
 import { LoginPage } from './pages/LoginPage'
 import { OverviewPage } from './pages/OverviewPage'
 import { FraudAnalysisPage } from './pages/FraudAnalysisPage'
+import { SignatureAnalysisPage } from './pages/SignatureAnalysisPage'
+import { FundsAvailabilityPage } from './pages/FundsAvailabilityPage'
 import { ManualReviewPage } from './pages/ManualReviewPage'
 import { UploadPage } from './pages/UploadPage'
 import { ChequeProcessingPage } from './pages/ChequeProcessingPage'
@@ -43,6 +45,18 @@ export function App() {
         <Route element={<ProtectedRoute allowedRoles={ROUTE_ROLES.fraud} />}>
           <Route element={<DashboardLayout />}>
             <Route path="/fraud-analysis" element={<FraudAnalysisPage />} />
+          </Route>
+        </Route>
+
+        <Route element={<ProtectedRoute allowedRoles={ROUTE_ROLES.funds} />}>
+          <Route element={<DashboardLayout />}>
+            <Route path="/funds-availability" element={<FundsAvailabilityPage />} />
+          </Route>
+        </Route>
+
+        <Route element={<ProtectedRoute allowedRoles={ROUTE_ROLES.signature} />}>
+          <Route element={<DashboardLayout />}>
+            <Route path="/signature-analysis" element={<SignatureAnalysisPage />} />
           </Route>
         </Route>
 

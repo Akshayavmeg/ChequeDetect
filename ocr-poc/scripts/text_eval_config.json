@@ -1,0 +1,14 @@
+{
+  "protocol_version": "M3.7-1",
+  "dataset_images": 112,
+  "pipelines": ["hybrid", "standard"],
+  "cpu_threads": 2,
+  "warmup_images": 3,
+  "per_image_timeout_s": 180,
+  "determinism_check_images": 10,
+  "hit_rule": "detection counted inside a GT box if >=50% of its own area lies in the box",
+  "diagnostic_presence_threshold": 0.8,
+  "diagnostic_control": "same-type part of cheque (k+5) mod 112 in filename order",
+  "pen_note": "no tuning of rules after seeing results; any later change = new protocol version and a fresh run",
+  "split_for_descriptive_reporting": "results/idrbt/proposed_split.json (descriptive only; no tuning, so nothing is sealed in this run)"
+}

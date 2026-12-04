@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000238",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000238.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 237,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -3.81,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 42,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "088411",
+  "accountNumber": "911637605830",
+  "routingNumber": "991754481",
+  "bankName": "Bluewater Community Bank",
+  "payeeName": "Sam Patel",
+  "amountNumeric": "97.64",
+  "amountWords": "Ninety-seven and 64/100",
+  "chequeDate": null
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "hard",
+  "amountNumeric": "present",
+  "amountWords": "hard",
+  "chequeDate": "missing"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    803.1,
+    88.1
+   ],
+   [
+    853.4,
+    91.2
+   ],
+   [
+    851.0,
+    108.2
+   ],
+   [
+    800.9,
+    105.1
+   ]
+  ],
+  "payeeName": [
+   [
+    204.2,
+    147.8
+   ],
+   [
+    333.8,
+    155.1
+   ],
+   [
+    332.3,
+    177.2
+   ],
+   [
+    203.0,
+    170.2
+   ]
+  ],
+  "amountNumeric": [
+   [
+    728.1,
+    186.3
+   ],
+   [
+    772.5,
+    188.8
+   ],
+   [
+    770.4,
+    205.3
+   ],
+   [
+    726.0,
+    202.9
+   ]
+  ],
+  "amountWords": [
+   [
+    52.3,
+    198.9
+   ],
+   [
+    298.5,
+    211.7
+   ],
+   [
+    296.7,
+    240.6
+   ],
+   [
+    51.4,
+    228.2
+   ]
+  ],
+  "bankName": [
+   [
+    40.8,
+    313.1
+   ],
+   [
+    260.3,
+    323.0
+   ],
+   [
+    259.1,
+    342.8
+   ],
+   [
+    40.2,
+    333.3
+   ]
+  ],
+  "routingNumber": [
+   [
+    68.8,
+    366.9
+   ],
+   [
+    195.9,
+    372.2
+   ],
+   [
+    195.1,
+    388.5
+   ],
+   [
+    68.3,
+    383.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    244.3,
+    374.2
+   ],
+   [
+    415.2,
+    381.4
+   ],
+   [
+    413.9,
+    397.4
+   ],
+   [
+    243.4,
+    390.4
+   ]
+  ]
+ }
+}

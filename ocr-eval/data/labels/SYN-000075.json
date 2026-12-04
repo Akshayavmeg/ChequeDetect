@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000075",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000075.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 74,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.14,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "067432",
+  "accountNumber": "67494034597",
+  "routingNumber": "994837169",
+  "bankName": "Harborview Trust Company",
+  "payeeName": "Summit Auto Repair",
+  "amountNumeric": "3560.26",
+  "amountWords": "Three thousand five hundred sixty and 26/100",
+  "chequeDate": "2026-10-18"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    45.4,
+    42.4
+   ],
+   [
+    372.4,
+    41.6
+   ],
+   [
+    372.5,
+    75.6
+   ],
+   [
+    45.5,
+    76.4
+   ]
+  ],
+  "chequeNumber": [
+   [
+    925.4,
+    38.2
+   ],
+   [
+    1011.4,
+    38.0
+   ],
+   [
+    1011.5,
+    64.0
+   ],
+   [
+    925.5,
+    64.2
+   ]
+  ],
+  "chequeDate": [
+   [
+    175.7,
+    159.1
+   ],
+   [
+    307.7,
+    158.7
+   ],
+   [
+    307.8,
+    185.7
+   ],
+   [
+    175.8,
+    186.1
+   ]
+  ],
+  "payeeName": [
+   [
+    175.9,
+    220.1
+   ],
+   [
+    428.9,
+    219.4
+   ],
+   [
+    428.9,
+    248.4
+   ],
+   [
+    175.9,
+    249.1
+   ]
+  ],
+  "amountNumeric": [
+   [
+    205.0,
+    281.0
+   ],
+   [
+    335.0,
+    280.7
+   ],
+   [
+    335.1,
+    302.7
+   ],
+   [
+    205.1,
+    303.0
+   ]
+  ],
+  "amountWords": [
+   [
+    175.2,
+    337.1
+   ],
+   [
+    680.2,
+    335.8
+   ],
+   [
+    680.2,
+    362.8
+   ],
+   [
+    175.2,
+    364.1
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.6,
+    495.3
+   ],
+   [
+    264.6,
+    494.8
+   ],
+   [
+    264.6,
+    518.8
+   ],
+   [
+    86.6,
+    519.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    331.6,
+    494.7
+   ],
+   [
+    551.6,
+    494.1
+   ],
+   [
+    551.6,
+    518.1
+   ],
+   [
+    331.6,
+    518.7
+   ]
+  ]
+ }
+}

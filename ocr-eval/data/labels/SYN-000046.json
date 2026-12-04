@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000046",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000046.png",
+ "tier": "clean",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 45,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.26,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "088754",
+  "accountNumber": "4421582539",
+  "routingNumber": "999599842",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Bright Path Tutoring",
+  "amountNumeric": "106.09",
+  "amountWords": "One hundred six and 09/100",
+  "chequeDate": "2026-11-05"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1070.9,
+    39.9
+   ],
+   [
+    1148.9,
+    39.5
+   ],
+   [
+    1149.0,
+    63.5
+   ],
+   [
+    1071.0,
+    63.9
+   ]
+  ],
+  "chequeDate": [
+   [
+    869.2,
+    105.8
+   ],
+   [
+    1010.2,
+    105.1
+   ],
+   [
+    1010.4,
+    134.1
+   ],
+   [
+    869.4,
+    134.8
+   ]
+  ],
+  "payeeName": [
+   [
+    257.6,
+    178.6
+   ],
+   [
+    553.6,
+    177.2
+   ],
+   [
+    553.7,
+    218.2
+   ],
+   [
+    257.7,
+    219.6
+   ]
+  ],
+  "amountNumeric": [
+   [
+    988.6,
+    187.2
+   ],
+   [
+    1073.6,
+    186.8
+   ],
+   [
+    1073.7,
+    209.8
+   ],
+   [
+    988.7,
+    210.2
+   ]
+  ],
+  "amountWords": [
+   [
+    57.9,
+    257.5
+   ],
+   [
+    385.9,
+    256.0
+   ],
+   [
+    386.0,
+    285.0
+   ],
+   [
+    58.0,
+    286.5
+   ]
+  ],
+  "bankName": [
+   [
+    46.7,
+    420.5
+   ],
+   [
+    310.7,
+    419.3
+   ],
+   [
+    310.8,
+    444.3
+   ],
+   [
+    46.8,
+    445.5
+   ]
+  ],
+  "routingNumber": [
+   [
+    87.0,
+    496.3
+   ],
+   [
+    265.0,
+    495.5
+   ],
+   [
+    265.1,
+    519.5
+   ],
+   [
+    87.1,
+    520.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    331.0,
+    495.2
+   ],
+   [
+    531.0,
+    494.3
+   ],
+   [
+    531.1,
+    518.3
+   ],
+   [
+    331.1,
+    519.2
+   ]
+  ]
+ }
+}

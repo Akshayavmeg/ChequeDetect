@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000009",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000009.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 8,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": 0.24,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "23513",
+  "accountNumber": "5996394875",
+  "routingNumber": "995361977",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Dana Haddad",
+  "amountNumeric": "1979.99",
+  "amountWords": "One thousand nine hundred seventy-nine and 99/100",
+  "chequeDate": "2026-04-21"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    45.0,
+    43.3
+   ],
+   [
+    356.0,
+    42.0
+   ],
+   [
+    356.2,
+    76.0
+   ],
+   [
+    45.2,
+    77.3
+   ]
+  ],
+  "chequeNumber": [
+   [
+    924.0,
+    37.6
+   ],
+   [
+    995.0,
+    37.3
+   ],
+   [
+    995.1,
+    63.3
+   ],
+   [
+    924.1,
+    63.6
+   ]
+  ],
+  "chequeDate": [
+   [
+    174.5,
+    159.8
+   ],
+   [
+    307.5,
+    159.2
+   ],
+   [
+    307.6,
+    186.2
+   ],
+   [
+    174.6,
+    186.8
+   ]
+  ],
+  "payeeName": [
+   [
+    175.8,
+    218.8
+   ],
+   [
+    346.8,
+    218.1
+   ],
+   [
+    346.9,
+    242.1
+   ],
+   [
+    175.9,
+    242.8
+   ]
+  ],
+  "amountNumeric": [
+   [
+    207.0,
+    280.7
+   ],
+   [
+    335.0,
+    280.1
+   ],
+   [
+    335.1,
+    303.1
+   ],
+   [
+    207.1,
+    303.7
+   ]
+  ],
+  "amountWords": [
+   [
+    175.3,
+    337.8
+   ],
+   [
+    767.3,
+    335.3
+   ],
+   [
+    767.4,
+    362.3
+   ],
+   [
+    175.4,
+    364.8
+   ]
+  ],
+  "routingNumber": [
+   [
+    86.9,
+    496.2
+   ],
+   [
+    265.9,
+    495.4
+   ],
+   [
+    266.0,
+    519.4
+   ],
+   [
+    87.0,
+    520.2
+   ]
+  ],
+  "accountNumber": [
+   [
+    333.9,
+    495.1
+   ],
+   [
+    532.9,
+    494.3
+   ],
+   [
+    533.0,
+    518.3
+   ],
+   [
+    334.0,
+    519.1
+   ]
+  ]
+ }
+}

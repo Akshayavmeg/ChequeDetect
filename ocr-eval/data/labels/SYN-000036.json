@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000036",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000036.png",
+ "tier": "clean",
+ "layout": "C",
+ "seed": 20261127,
+ "index": 35,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.3,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "78085",
+  "accountNumber": "628784464589",
+  "routingNumber": "995339491",
+  "bankName": "Lakeshore National Bank",
+  "payeeName": "Lucas Brooks",
+  "amountNumeric": "9090.48",
+  "amountWords": "Nine thousand ninety and 48/100",
+  "chequeDate": "2026-01-25"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    47.2,
+    38.1
+   ],
+   [
+    347.2,
+    39.7
+   ],
+   [
+    347.1,
+    67.7
+   ],
+   [
+    47.1,
+    66.1
+   ]
+  ],
+  "chequeNumber": [
+   [
+    926.2,
+    40.7
+   ],
+   [
+    1000.2,
+    41.1
+   ],
+   [
+    1000.1,
+    67.1
+   ],
+   [
+    926.1,
+    66.7
+   ]
+  ],
+  "chequeDate": [
+   [
+    175.6,
+    155.8
+   ],
+   [
+    308.6,
+    156.5
+   ],
+   [
+    308.5,
+    183.5
+   ],
+   [
+    175.5,
+    182.8
+   ]
+  ],
+  "payeeName": [
+   [
+    176.3,
+    214.8
+   ],
+   [
+    342.3,
+    215.7
+   ],
+   [
+    342.2,
+    239.7
+   ],
+   [
+    176.2,
+    238.8
+   ]
+  ],
+  "amountNumeric": [
+   [
+    206.0,
+    277.9
+   ],
+   [
+    337.0,
+    278.6
+   ],
+   [
+    336.9,
+    300.6
+   ],
+   [
+    205.9,
+    299.9
+   ]
+  ],
+  "amountWords": [
+   [
+    176.7,
+    333.8
+   ],
+   [
+    542.7,
+    335.7
+   ],
+   [
+    542.5,
+    362.7
+   ],
+   [
+    176.5,
+    360.8
+   ]
+  ],
+  "routingNumber": [
+   [
+    84.9,
+    491.3
+   ],
+   [
+    258.9,
+    492.2
+   ],
+   [
+    258.7,
+    516.2
+   ],
+   [
+    84.7,
+    515.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    325.9,
+    492.6
+   ],
+   [
+    564.9,
+    493.8
+   ],
+   [
+    564.7,
+    517.8
+   ],
+   [
+    325.7,
+    516.6
+   ]
+  ]
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "dataset_112_images_hash_identical": {
+  "ok": true
+ },
+ "annotations_112": {
+  "ok": true
+ },
+ "raw_hybrid_112_unique_images_match_dataset": {
+  "ok": true
+ },
+ "raw_hybrid_no_errors_and_all_have_lines": {
+  "ok": true,
+  "detail": {
+   "total_lines": 4006
+  }
+ },
+ "raw_hybrid_line_schema": {
+  "ok": true
+ },
+ "raw_standard_112_unique_images_match_dataset": {
+  "ok": true
+ },
+ "raw_standard_no_errors_and_all_have_lines": {
+  "ok": true,
+  "detail": {
+   "total_lines": 4006
+  }
+ },
+ "raw_standard_line_schema": {
+  "ok": true
+ },
+ "raw_file_sha256": {
+  "hybrid": "52c0016e6cb7f8274409693ae896b82b6aeefdaf11b16d81a04053bcbf752c8e",
+  "standard": "bca24666774a0fa9f85e7ef9ba396fe2f41b0187484fcf097aa98f5e79d42990"
+ },
+ "split_sizes_30_82": {
+  "ok": true
+ },
+ "split_disjoint_and_complete": {
+  "ok": true
+ },
+ "split_reproduces_from_seed": {
+  "ok": true,
+  "detail": {
+   "seed": 20261128
+  }
+ },
+ "split_bank_quota_in_test": {
+  "ok": true,
+  "detail": {
+   "test": {
+    "SYNDICATE BANK": 2,
+    "ICICI BANK": 2,
+    "CANARA BANK": 3,
+    "AXIS BANK": 23
+   },
+   "dev": {
+    "SYNDICATE BANK": 5,
+    "ICICI BANK": 6,
+    "CANARA BANK": 7,
+    "AXIS BANK": 64
+   }
+  }
+ },
+ "split_sha256": "d1d5a49e521e057b782987aa3307908604077db1dbcebfbdc41fe9d3185fb986",
+ "split_status_field": "PROPOSED - NOT FROZEN",
+ "gt_cheque_number_equals_filename_digits_112": true,
+ "ALL_CHECKS_PASSED": true,
+ "failed": []
+}

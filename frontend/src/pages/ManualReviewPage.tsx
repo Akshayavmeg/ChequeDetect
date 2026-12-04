@@ -1,3 +1,4 @@
+import { AssessmentReportView } from '../components/AssessmentReportView'
 import { useCallback, useEffect, useState } from 'react'
 import { ClipboardCheck, Search } from 'lucide-react'
 import { useAuth } from '../auth/AuthContext'
@@ -38,7 +39,8 @@ const TABS: { id: ReviewStatus | 'SUGGESTED'; label: string }[] = [
 const OUTCOMES: { id: ReviewOutcome; label: string }[] = [
   { id: 'REVIEWED_NO_CONCERN', label: 'Reviewed: no concern identified (my assessment)' },
   { id: 'CONCERN_RECORDED', label: 'Concern recorded' },
-  { id: 'ESCALATED', label: 'Escalate to someone else' },
+  { id: 'ESCALATED', label: 'Forward to Admin (escalate)' },
+  { id: 'RETURNED_FOR_CORRECTION', label: 'Return to the operator for correction (a comment is required)' },
   { id: 'UNRESOLVED_DISPUTED', label: 'Unresolved: a field is disputed' },
 ]
 const FIELDS = ['bank_name', 'cheque_number', 'date', 'payee', 'amount_figures', 'amount_words', 'ifsc', 'account_number']
@@ -179,6 +181,7 @@ export function ManualReviewPage() {
       {detail && s && f && (
         <Card>
           <CardHeader title={`Case ${s.caseNumber}: ${detail.cheque?.file ?? s.chequeId}`} />
+          {token && <AssessmentReportView key={s.chequeId} chequeId={s.chequeId} token={token} />}
           <p className="mb-3 text-sm text-text-secondary">Status {s.status}{s.assignedTo ? `, assigned to ${s.assignedTo}` : ' (unassigned)'} · opened by {s.openedBy} ({s.openedReason}){s.outcome ? ` · outcome ${s.outcome}` : ''}</p>
 
           <section aria-label="Evidence freshness" className={`mb-4 rounded-md px-4 py-3 text-sm ${f.noConcernAllowed ? 'bg-accent-light' : 'bg-warning-bg text-warning'}`}>

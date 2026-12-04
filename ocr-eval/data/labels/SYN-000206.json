@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000206",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000206.jpg",
+ "tier": "severe",
+ "layout": "B",
+ "seed": 20261127,
+ "index": 205,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": 5.78,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 38,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "61936",
+  "accountNumber": "5496274958",
+  "routingNumber": "995199660",
+  "bankName": "Ironwood Savings and Loan",
+  "payeeName": "Mateo Rivera",
+  "amountNumeric": "57.27",
+  "amountWords": "Fifty-seven and 27/100",
+  "chequeDate": "2026-04-20"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "hard"
+ },
+ "field_polygons": {
+  "bankName": [
+   [
+    226.6,
+    73.5
+   ],
+   [
+    584.3,
+    38.4
+   ],
+   [
+    588.8,
+    67.6
+   ],
+   [
+    231.9,
+    102.2
+   ]
+  ],
+  "chequeNumber": [
+   [
+    55.7,
+    96.5
+   ],
+   [
+    95.6,
+    92.6
+   ],
+   [
+    98.4,
+    106.9
+   ],
+   [
+    58.6,
+    110.8
+   ]
+  ],
+  "chequeDate": [
+   [
+    621.8,
+    94.0
+   ],
+   [
+    734.3,
+    83.2
+   ],
+   [
+    737.3,
+    104.0
+   ],
+   [
+    624.9,
+    114.7
+   ]
+  ],
+  "payeeName": [
+   [
+    123.5,
+    194.4
+   ],
+   [
+    251.8,
+    182.4
+   ],
+   [
+    255.8,
+    203.9
+   ],
+   [
+    127.7,
+    215.8
+   ]
+  ],
+  "amountNumeric": [
+   [
+    104.8,
+    267.2
+   ],
+   [
+    170.6,
+    261.2
+   ],
+   [
+    173.7,
+    277.0
+   ],
+   [
+    108.0,
+    283.0
+   ]
+  ],
+  "amountWords": [
+   [
+    285.2,
+    242.0
+   ],
+   [
+    449.9,
+    226.9
+   ],
+   [
+    453.4,
+    247.7
+   ],
+   [
+    289.0,
+    262.6
+   ]
+  ],
+  "routingNumber": [
+   [
+    108.1,
+    395.4
+   ],
+   [
+    228.4,
+    385.1
+   ],
+   [
+    231.3,
+    400.6
+   ],
+   [
+    111.3,
+    410.8
+   ]
+  ],
+  "accountNumber": [
+   [
+    274.4,
+    381.2
+   ],
+   [
+    409.9,
+    369.5
+   ],
+   [
+    412.6,
+    385.2
+   ],
+   [
+    277.3,
+    396.7
+   ]
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+tess/page: 25/300
+tess/page: 50/300
+tess/page: 75/300
+tess/page: 100/300
+tess/page: 125/300
+tess/page: 150/300
+tess/page: 175/300
+tess/page: 200/300
+tess/page: 225/300
+tess/page: 250/300
+tess/page: 275/300
+Error in boxClipToRectangle: box outside rectangle
+Error in pixScanForForeground: invalid box
+tess/page: 300/300
+{"engine": "tess", "mode": "page", "engine_name": "tesseract", "version": "tesseract tesseract 5.5.4 / tesserocr 2.13.0", "n": 300, "threads": 4, "load_s": 0.29, "first_inference_s": 0.29, "rss_before_load_mb": 45.8, "rss_after_load_mb": 89.1, "peak_rss_mb": 102.5, "peak_child_rss_mb": 0.0, "model_mb": 4.1, "python": "3.11.18"}

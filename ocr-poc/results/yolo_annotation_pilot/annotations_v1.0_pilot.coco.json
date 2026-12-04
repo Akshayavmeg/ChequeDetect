@@ -1,0 +1,4956 @@
+{
+ "info": {
+  "schema_version": "1.0",
+  "pilot": true,
+  "status": "PRE_ANNOTATION_PENDING_HUMAN_REVIEW",
+  "note": "Boxes for 5 classes come from the existing human annotation file; boxes for 3 classes are MACHINE PROPOSALS from existing OCR output (text extent only) and are UNVERIFIED. No image was viewed to produce this file. Signature is excluded."
+ },
+ "categories": [
+  {
+   "id": 0,
+   "name": "bank_name",
+   "supercategory": "field"
+  },
+  {
+   "id": 1,
+   "name": "cheque_number",
+   "supercategory": "field"
+  },
+  {
+   "id": 2,
+   "name": "date",
+   "supercategory": "field"
+  },
+  {
+   "id": 3,
+   "name": "payee",
+   "supercategory": "field"
+  },
+  {
+   "id": 4,
+   "name": "amount_figures",
+   "supercategory": "field"
+  },
+  {
+   "id": 5,
+   "name": "amount_words",
+   "supercategory": "field"
+  },
+  {
+   "id": 6,
+   "name": "ifsc",
+   "supercategory": "field"
+  },
+  {
+   "id": 7,
+   "name": "account_number",
+   "supercategory": "field"
+  },
+  {
+   "id": 8,
+   "name": "printed_label",
+   "supercategory": "distractor"
+  },
+  {
+   "id": 9,
+   "name": "micr_band",
+   "supercategory": "distractor"
+  },
+  {
+   "id": 10,
+   "name": "stamp_or_watermark",
+   "supercategory": "distractor"
+  }
+ ],
+ "images": [
+  {
+   "id": 1,
+   "file_name": "Cheque 083655.tif",
+   "width": 2372,
+   "height": 1093,
+   "sha256": "552f167a35157f6bd76745ac58f141f1eab80ceba08518c449fe9add9e205322",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 083655.tif",
+   "attributes": {
+    "bank": "SYNDICATE BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": true
+   }
+  },
+  {
+   "id": 2,
+   "file_name": "Cheque 083656.tif",
+   "width": 2365,
+   "height": 1100,
+   "sha256": "75e3a3a5a13615e657e99226553e057a54e41cf8623b9028bbb5d8d173aaf71c",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 083656.tif",
+   "attributes": {
+    "bank": "SYNDICATE BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": true
+   }
+  },
+  {
+   "id": 3,
+   "file_name": "Cheque 083658.tif",
+   "width": 2365,
+   "height": 1100,
+   "sha256": "96a118f01701cd05acee0b37a015567dacfcd77b12cdc3007932498ad3698d7f",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 083658.tif",
+   "attributes": {
+    "bank": "SYNDICATE BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": true
+   }
+  },
+  {
+   "id": 4,
+   "file_name": "Cheque 083659.tif",
+   "width": 2372,
+   "height": 1093,
+   "sha256": "d5a319b38cfe372e2ecfb652ef3fe1673e66984cdd7019c0c99896eef9ad172d",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 083659.tif",
+   "attributes": {
+    "bank": "SYNDICATE BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": true
+   }
+  },
+  {
+   "id": 5,
+   "file_name": "Cheque 100828.tif",
+   "width": 2387,
+   "height": 1093,
+   "sha256": "14d18af6d8ae68a625ec7f4246a7f15d451b813e6be73b99cd869e40eea6419a",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 100828.tif",
+   "attributes": {
+    "bank": "ICICI BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": true
+   }
+  },
+  {
+   "id": 6,
+   "file_name": "Cheque 100829.tif",
+   "width": 2387,
+   "height": 1093,
+   "sha256": "8a3b5559de57178fea4e2cf455350b7f09af977f9aa87f37c2731338f3780c81",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 100829.tif",
+   "attributes": {
+    "bank": "ICICI BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": true
+   }
+  },
+  {
+   "id": 7,
+   "file_name": "Cheque 100832.tif",
+   "width": 2387,
+   "height": 1093,
+   "sha256": "95423455a3a00bf2664e879335a61705098abf1ed2a8e3384a98e31321a04900",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 100832.tif",
+   "attributes": {
+    "bank": "ICICI BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": false
+   }
+  },
+  {
+   "id": 8,
+   "file_name": "Cheque 100835.tif",
+   "width": 2372,
+   "height": 1093,
+   "sha256": "eee04c4d7588a00a4d1841fd052a205e5611fd1dac1f565021c2b15d93982910",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 100835.tif",
+   "attributes": {
+    "bank": "ICICI BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": true
+   }
+  },
+  {
+   "id": 9,
+   "file_name": "Cheque 120611.tif",
+   "width": 2365,
+   "height": 1100,
+   "sha256": "fc206cf5ee8040fb3099bc908abcb1d1ab6787d1615f3d215dda190c51d78922",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 120611.tif",
+   "attributes": {
+    "bank": "CANARA BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": true
+   }
+  },
+  {
+   "id": 10,
+   "file_name": "Cheque 120614.tif",
+   "width": 2365,
+   "height": 1100,
+   "sha256": "e414553e30654d28bac2d2f9731874bfda40d79c8be2f29f27d348b085510292",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 120614.tif",
+   "attributes": {
+    "bank": "CANARA BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": false
+   }
+  },
+  {
+   "id": 11,
+   "file_name": "Cheque 120615.tif",
+   "width": 2365,
+   "height": 1100,
+   "sha256": "eadef150eb66d184f0e0655b2e8f63411cf9de19a0ecd2350e707e4c79ad5522",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 120615.tif",
+   "attributes": {
+    "bank": "CANARA BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": false
+   }
+  },
+  {
+   "id": 12,
+   "file_name": "Cheque 120616.tif",
+   "width": 2365,
+   "height": 1100,
+   "sha256": "de882fa4c92b62f2826e26f3b6ef8a9d218564059da6447dee69706b2038c1e6",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 120616.tif",
+   "attributes": {
+    "bank": "CANARA BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": true
+   }
+  },
+  {
+   "id": 13,
+   "file_name": "Cheque 309091.tif",
+   "width": 2365,
+   "height": 1100,
+   "sha256": "8a9b1c200a51eaf0d7e0f1beb60035d893eb23367fc653cd857b6cd3bebb9e3b",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309091.tif",
+   "attributes": {
+    "bank": "AXIS BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": true
+   }
+  },
+  {
+   "id": 14,
+   "file_name": "Cheque 309094.tif",
+   "width": 2365,
+   "height": 1100,
+   "sha256": "6a6060c5720d23fb2ac97e30caace87e977dc18eb7fc5acaf0a09fb58578a9b2",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309094.tif",
+   "attributes": {
+    "bank": "AXIS BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": false
+   }
+  },
+  {
+   "id": 15,
+   "file_name": "Cheque 309101.tif",
+   "width": 2365,
+   "height": 1079,
+   "sha256": "4c5f8e5c129b45e1d4effa64d9a61eb59ddbaf4a5eca4ec2b76552d0408aaa97",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309101.tif",
+   "attributes": {
+    "bank": "AXIS BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": true
+   }
+  },
+  {
+   "id": 16,
+   "file_name": "Cheque 309102.tif",
+   "width": 2365,
+   "height": 1079,
+   "sha256": "0859f2a93089ae6e1ca6ed263a048c331715bafbdbb5a65c3a5c632274793bb6",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309102.tif",
+   "attributes": {
+    "bank": "AXIS BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": false
+   }
+  },
+  {
+   "id": 17,
+   "file_name": "Cheque 309107.tif",
+   "width": 2365,
+   "height": 1079,
+   "sha256": "dc922ae9bb74e2c7edae94f294cded6d1c0bdfef3851a25c545e000b9c657bb4",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309107.tif",
+   "attributes": {
+    "bank": "AXIS BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": false
+   }
+  },
+  {
+   "id": 18,
+   "file_name": "Cheque 309112.tif",
+   "width": 2365,
+   "height": 1100,
+   "sha256": "8d7e9852577a8a9589b4bc5c294ac3755a66b33d26b77aefb6da9dc3022610a3",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309112.tif",
+   "attributes": {
+    "bank": "AXIS BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": true
+   }
+  },
+  {
+   "id": 19,
+   "file_name": "Cheque 309119.tif",
+   "width": 2365,
+   "height": 1079,
+   "sha256": "82d53a48fca7b39101c02dbc02fa53e7199f04fbd87f1b71147d2e8ea04df22a",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309119.tif",
+   "attributes": {
+    "bank": "AXIS BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": true
+   }
+  },
+  {
+   "id": 20,
+   "file_name": "Cheque 309129.tif",
+   "width": 2365,
+   "height": 1079,
+   "sha256": "a7b8c9ba4d3c5ca4a1f30f0265c8224da1e8934aee2f46ba7deea1cff0e7e7f0",
+   "path": "C:\\Users\\aksha\\datasets\\idrbt-dualocr-input\\300\\Cheque 309129.tif",
+   "attributes": {
+    "bank": "AXIS BANK",
+    "capture": "PENDING_HUMAN",
+    "orientation_deg": "PENDING_HUMAN",
+    "image_quality": "PENDING_HUMAN",
+    "layout_family": "PENDING_HUMAN",
+    "language": "PENDING_HUMAN",
+    "material_source": "EXISTING_DEV_DATASET_PILOT_ONLY",
+    "in_dev40_labelled": true
+   }
+  }
+ ],
+ "annotations": [
+  {
+   "id": 1,
+   "image_id": 1,
+   "category_id": 0,
+   "bbox": [
+    324.0,
+    106.0,
+    297.0,
+    52.0
+   ],
+   "area": 15444.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 2,
+   "image_id": 1,
+   "category_id": 1,
+   "bbox": [
+    113.0,
+    794.0,
+    581.0,
+    83.0
+   ],
+   "area": 48223.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 3,
+   "image_id": 1,
+   "category_id": 2,
+   "bbox": [
+    1760.0,
+    65.0,
+    564.0,
+    128.0
+   ],
+   "area": 72192.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 4,
+   "image_id": 1,
+   "category_id": 3,
+   "bbox": [
+    86.0,
+    201.0,
+    2231.0,
+    119.0
+   ],
+   "area": 265489.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 5,
+   "image_id": 1,
+   "category_id": 4,
+   "bbox": [
+    1693.0,
+    379.0,
+    628.0,
+    145.0
+   ],
+   "area": 91060.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 6,
+   "image_id": 1,
+   "category_id": 5,
+   "bbox": [
+    467.0,
+    298.0,
+    1362.0,
+    138.0
+   ],
+   "area": 187956.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 1
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 7,
+   "image_id": 1,
+   "category_id": 6,
+   "bbox": [
+    781.0,
+    139.0,
+    329.0,
+    62.0
+   ],
+   "area": 20398.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 8,
+   "image_id": 1,
+   "category_id": 7,
+   "bbox": [
+    119.0,
+    503.0,
+    1110.0,
+    136.0
+   ],
+   "area": 150960.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 9,
+   "image_id": 2,
+   "category_id": 0,
+   "bbox": [
+    319.0,
+    117.0,
+    294.0,
+    48.0
+   ],
+   "area": 14112.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 10,
+   "image_id": 2,
+   "category_id": 1,
+   "bbox": [
+    106.0,
+    802.0,
+    580.0,
+    86.0
+   ],
+   "area": 49880.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 11,
+   "image_id": 2,
+   "category_id": 2,
+   "bbox": [
+    1739.0,
+    71.0,
+    598.0,
+    150.0
+   ],
+   "area": 89700.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 12,
+   "image_id": 2,
+   "category_id": 3,
+   "bbox": [
+    79.0,
+    217.0,
+    2272.0,
+    102.0
+   ],
+   "area": 231744.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 13,
+   "image_id": 2,
+   "category_id": 4,
+   "bbox": [
+    1679.0,
+    390.0,
+    622.0,
+    129.0
+   ],
+   "area": 80238.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 14,
+   "image_id": 2,
+   "category_id": 5,
+   "bbox": [
+    437.0,
+    308.0,
+    714.0,
+    137.0
+   ],
+   "area": 97818.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 15,
+   "image_id": 2,
+   "category_id": 6,
+   "bbox": [
+    770.0,
+    150.0,
+    331.0,
+    64.0
+   ],
+   "area": 21184.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 16,
+   "image_id": 2,
+   "category_id": 7,
+   "bbox": [
+    108.0,
+    483.0,
+    1112.0,
+    162.0
+   ],
+   "area": 180144.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 17,
+   "image_id": 3,
+   "category_id": 0,
+   "bbox": [
+    321.0,
+    109.0,
+    291.0,
+    46.0
+   ],
+   "area": 13386.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 18,
+   "image_id": 3,
+   "category_id": 1,
+   "bbox": [
+    106.0,
+    794.0,
+    579.0,
+    83.0
+   ],
+   "area": 48057.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 19,
+   "image_id": 3,
+   "category_id": 2,
+   "bbox": [
+    1734.0,
+    55.0,
+    614.0,
+    145.0
+   ],
+   "area": 89030.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 20,
+   "image_id": 3,
+   "category_id": 3,
+   "bbox": [
+    79.0,
+    217.0,
+    2269.0,
+    100.0
+   ],
+   "area": 226900.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 21,
+   "image_id": 3,
+   "category_id": 4,
+   "bbox": [
+    1684.0,
+    381.0,
+    633.0,
+    143.0
+   ],
+   "area": 90519.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 22,
+   "image_id": 3,
+   "category_id": 5,
+   "bbox": [
+    498.0,
+    294.0,
+    1178.0,
+    146.0
+   ],
+   "area": 171988.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 1
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 23,
+   "image_id": 3,
+   "category_id": 6,
+   "bbox": [
+    763.0,
+    140.0,
+    326.0,
+    72.0
+   ],
+   "area": 23472.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 24,
+   "image_id": 3,
+   "category_id": 7,
+   "bbox": [
+    101.0,
+    500.0,
+    1264.0,
+    140.0
+   ],
+   "area": 176960.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 25,
+   "image_id": 4,
+   "category_id": 0,
+   "bbox": [
+    326.0,
+    111.0,
+    292.0,
+    45.0
+   ],
+   "area": 13140.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 26,
+   "image_id": 4,
+   "category_id": 1,
+   "bbox": [
+    112.0,
+    795.0,
+    582.0,
+    82.0
+   ],
+   "area": 47724.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 27,
+   "image_id": 4,
+   "category_id": 2,
+   "bbox": [
+    1757.0,
+    43.0,
+    567.0,
+    162.0
+   ],
+   "area": 91854.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 28,
+   "image_id": 4,
+   "category_id": 3,
+   "bbox": [
+    81.0,
+    205.0,
+    2243.0,
+    124.0
+   ],
+   "area": 278132.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 29,
+   "image_id": 4,
+   "category_id": 4,
+   "bbox": [
+    1688.0,
+    379.0,
+    626.0,
+    143.0
+   ],
+   "area": 89518.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 30,
+   "image_id": 4,
+   "category_id": 5,
+   "bbox": [
+    487.0,
+    313.0,
+    840.0,
+    117.0
+   ],
+   "area": 98280.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 31,
+   "image_id": 4,
+   "category_id": 6,
+   "bbox": [
+    776.0,
+    143.0,
+    315.0,
+    65.0
+   ],
+   "area": 20475.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 32,
+   "image_id": 4,
+   "category_id": 7,
+   "bbox": [
+    102.0,
+    493.0,
+    1191.0,
+    158.0
+   ],
+   "area": 188178.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 33,
+   "image_id": 5,
+   "category_id": 0,
+   "bbox": [
+    196.0,
+    68.0,
+    290.0,
+    48.0
+   ],
+   "area": 13920.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 1
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 34,
+   "image_id": 5,
+   "category_id": 2,
+   "bbox": [
+    1809.0,
+    32.0,
+    539.0,
+    188.0
+   ],
+   "area": 101332.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 35,
+   "image_id": 5,
+   "category_id": 3,
+   "bbox": [
+    83.0,
+    222.0,
+    2276.0,
+    126.0
+   ],
+   "area": 286776.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 36,
+   "image_id": 5,
+   "category_id": 4,
+   "bbox": [
+    1719.0,
+    379.0,
+    626.0,
+    153.0
+   ],
+   "area": 95778.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 37,
+   "image_id": 5,
+   "category_id": 5,
+   "bbox": [
+    525.0,
+    275.0,
+    1211.0,
+    188.0
+   ],
+   "area": 227668.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 2
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 38,
+   "image_id": 5,
+   "category_id": 6,
+   "bbox": [
+    362.0,
+    172.0,
+    312.0,
+    60.0
+   ],
+   "area": 18720.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 39,
+   "image_id": 5,
+   "category_id": 7,
+   "bbox": [
+    150.0,
+    510.0,
+    695.0,
+    133.0
+   ],
+   "area": 92435.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 40,
+   "image_id": 6,
+   "category_id": 0,
+   "bbox": [
+    188.0,
+    70.0,
+    297.0,
+    49.0
+   ],
+   "area": 14553.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 2
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 41,
+   "image_id": 6,
+   "category_id": 2,
+   "bbox": [
+    1802.0,
+    43.0,
+    543.0,
+    196.0
+   ],
+   "area": 106428.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 42,
+   "image_id": 6,
+   "category_id": 3,
+   "bbox": [
+    88.0,
+    232.0,
+    2274.0,
+    114.0
+   ],
+   "area": 259236.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 43,
+   "image_id": 6,
+   "category_id": 4,
+   "bbox": [
+    1719.0,
+    393.0,
+    636.0,
+    146.0
+   ],
+   "area": 92856.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 44,
+   "image_id": 6,
+   "category_id": 5,
+   "bbox": [
+    864.0,
+    316.0,
+    736.0,
+    140.0
+   ],
+   "area": 103040.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 2
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 45,
+   "image_id": 6,
+   "category_id": 6,
+   "bbox": [
+    352.0,
+    182.0,
+    305.0,
+    59.0
+   ],
+   "area": 17995.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 46,
+   "image_id": 6,
+   "category_id": 7,
+   "bbox": [
+    148.0,
+    527.0,
+    685.0,
+    124.0
+   ],
+   "area": 84940.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 47,
+   "image_id": 7,
+   "category_id": 0,
+   "bbox": [
+    189.0,
+    60.0,
+    297.0,
+    52.0
+   ],
+   "area": 15444.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 1
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 48,
+   "image_id": 7,
+   "category_id": 2,
+   "bbox": [
+    1817.0,
+    34.0,
+    531.0,
+    169.0
+   ],
+   "area": 89739.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 49,
+   "image_id": 7,
+   "category_id": 3,
+   "bbox": [
+    59.0,
+    205.0,
+    2296.0,
+    119.0
+   ],
+   "area": 273224.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 50,
+   "image_id": 7,
+   "category_id": 4,
+   "bbox": [
+    1702.0,
+    384.0,
+    653.0,
+    140.0
+   ],
+   "area": 91420.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 51,
+   "image_id": 7,
+   "category_id": 5,
+   "bbox": [
+    499.0,
+    284.0,
+    1019.0,
+    167.0
+   ],
+   "area": 170173.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 2
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 52,
+   "image_id": 7,
+   "category_id": 6,
+   "bbox": [
+    357.0,
+    163.0,
+    319.0,
+    57.0
+   ],
+   "area": 18183.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 53,
+   "image_id": 7,
+   "category_id": 7,
+   "bbox": [
+    136.0,
+    508.0,
+    688.0,
+    140.0
+   ],
+   "area": 96320.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 54,
+   "image_id": 8,
+   "category_id": 0,
+   "bbox": [
+    179.0,
+    63.0,
+    292.0,
+    52.0
+   ],
+   "area": 15184.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 1
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 55,
+   "image_id": 8,
+   "category_id": 2,
+   "bbox": [
+    1793.0,
+    32.0,
+    528.0,
+    183.0
+   ],
+   "area": 96624.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 56,
+   "image_id": 8,
+   "category_id": 3,
+   "bbox": [
+    64.0,
+    205.0,
+    2267.0,
+    127.0
+   ],
+   "area": 287909.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 57,
+   "image_id": 8,
+   "category_id": 4,
+   "bbox": [
+    1695.0,
+    374.0,
+    648.0,
+    167.0
+   ],
+   "area": 108216.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 58,
+   "image_id": 8,
+   "category_id": 5,
+   "bbox": [
+    864.0,
+    306.0,
+    586.0,
+    119.0
+   ],
+   "area": 69734.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 2
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 59,
+   "image_id": 8,
+   "category_id": 6,
+   "bbox": [
+    343.0,
+    167.0,
+    305.0,
+    43.0
+   ],
+   "area": 13115.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 60,
+   "image_id": 8,
+   "category_id": 7,
+   "bbox": [
+    136.0,
+    517.0,
+    664.0,
+    124.0
+   ],
+   "area": 82336.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 61,
+   "image_id": 9,
+   "category_id": 0,
+   "bbox": [
+    505.0,
+    98.0,
+    340.0,
+    71.0
+   ],
+   "area": 24140.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 62,
+   "image_id": 9,
+   "category_id": 2,
+   "bbox": [
+    1658.0,
+    78.0,
+    667.0,
+    146.0
+   ],
+   "area": 97382.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 63,
+   "image_id": 9,
+   "category_id": 3,
+   "bbox": [
+    101.0,
+    212.0,
+    2243.0,
+    131.0
+   ],
+   "area": 293833.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 64,
+   "image_id": 9,
+   "category_id": 4,
+   "bbox": [
+    1675.0,
+    383.0,
+    652.0,
+    164.0
+   ],
+   "area": 106928.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 65,
+   "image_id": 9,
+   "category_id": 5,
+   "bbox": [
+    951.0,
+    348.0,
+    436.0,
+    72.0
+   ],
+   "area": 31392.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 2
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 66,
+   "image_id": 9,
+   "category_id": 6,
+   "bbox": [
+    1241.0,
+    140.0,
+    307.0,
+    62.0
+   ],
+   "area": 19034.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 67,
+   "image_id": 9,
+   "category_id": 7,
+   "bbox": [
+    125.0,
+    538.0,
+    978.0,
+    126.0
+   ],
+   "area": 123228.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 68,
+   "image_id": 10,
+   "category_id": 0,
+   "bbox": [
+    507.0,
+    89.0,
+    341.0,
+    67.0
+   ],
+   "area": 22847.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 69,
+   "image_id": 10,
+   "category_id": 2,
+   "bbox": [
+    1665.0,
+    74.0,
+    660.0,
+    138.0
+   ],
+   "area": 91080.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 70,
+   "image_id": 10,
+   "category_id": 3,
+   "bbox": [
+    103.0,
+    195.0,
+    2260.0,
+    145.0
+   ],
+   "area": 327700.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 71,
+   "image_id": 10,
+   "category_id": 4,
+   "bbox": [
+    1677.0,
+    383.0,
+    652.0,
+    153.0
+   ],
+   "area": 99756.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 72,
+   "image_id": 10,
+   "category_id": 6,
+   "bbox": [
+    1232.0,
+    126.0,
+    350.0,
+    74.0
+   ],
+   "area": 25900.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 73,
+   "image_id": 10,
+   "category_id": 7,
+   "bbox": [
+    120.0,
+    519.0,
+    983.0,
+    136.0
+   ],
+   "area": 133688.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 74,
+   "image_id": 11,
+   "category_id": 0,
+   "bbox": [
+    505.0,
+    79.0,
+    342.0,
+    67.0
+   ],
+   "area": 22914.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 75,
+   "image_id": 11,
+   "category_id": 2,
+   "bbox": [
+    1663.0,
+    69.0,
+    662.0,
+    114.0
+   ],
+   "area": 75468.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 76,
+   "image_id": 11,
+   "category_id": 3,
+   "bbox": [
+    94.0,
+    200.0,
+    2245.0,
+    105.0
+   ],
+   "area": 235725.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 77,
+   "image_id": 11,
+   "category_id": 4,
+   "bbox": [
+    1670.0,
+    362.0,
+    659.0,
+    169.0
+   ],
+   "area": 111371.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 78,
+   "image_id": 11,
+   "category_id": 6,
+   "bbox": [
+    1232.0,
+    109.0,
+    340.0,
+    84.0
+   ],
+   "area": 28560.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 79,
+   "image_id": 11,
+   "category_id": 7,
+   "bbox": [
+    122.0,
+    519.0,
+    972.0,
+    136.0
+   ],
+   "area": 132192.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 80,
+   "image_id": 12,
+   "category_id": 0,
+   "bbox": [
+    508.0,
+    97.0,
+    342.0,
+    72.0
+   ],
+   "area": 24624.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 81,
+   "image_id": 12,
+   "category_id": 2,
+   "bbox": [
+    1648.0,
+    88.0,
+    686.0,
+    129.0
+   ],
+   "area": 88494.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 82,
+   "image_id": 12,
+   "category_id": 3,
+   "bbox": [
+    96.0,
+    217.0,
+    2238.0,
+    121.0
+   ],
+   "area": 270798.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 83,
+   "image_id": 12,
+   "category_id": 4,
+   "bbox": [
+    1679.0,
+    390.0,
+    660.0,
+    155.0
+   ],
+   "area": 102300.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 84,
+   "image_id": 12,
+   "category_id": 5,
+   "bbox": [
+    522.0,
+    316.0,
+    400.0,
+    113.0
+   ],
+   "area": 45200.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 2
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 85,
+   "image_id": 12,
+   "category_id": 6,
+   "bbox": [
+    1229.0,
+    143.0,
+    315.0,
+    64.0
+   ],
+   "area": 20160.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 86,
+   "image_id": 12,
+   "category_id": 7,
+   "bbox": [
+    120.0,
+    524.0,
+    995.0,
+    147.0
+   ],
+   "area": 146265.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 87,
+   "image_id": 13,
+   "category_id": 0,
+   "bbox": [
+    234.0,
+    61.0,
+    418.0,
+    64.0
+   ],
+   "area": 26752.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 88,
+   "image_id": 13,
+   "category_id": 2,
+   "bbox": [
+    1706.0,
+    67.0,
+    638.0,
+    152.0
+   ],
+   "area": 96976.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 89,
+   "image_id": 13,
+   "category_id": 3,
+   "bbox": [
+    72.0,
+    224.0,
+    2255.0,
+    135.0
+   ],
+   "area": 304425.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 90,
+   "image_id": 13,
+   "category_id": 4,
+   "bbox": [
+    1689.0,
+    390.0,
+    602.0,
+    146.0
+   ],
+   "area": 87892.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 91,
+   "image_id": 13,
+   "category_id": 5,
+   "bbox": [
+    593.0,
+    329.0,
+    569.0,
+    128.0
+   ],
+   "area": 72832.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 2
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 92,
+   "image_id": 13,
+   "category_id": 6,
+   "bbox": [
+    263.0,
+    147.0,
+    295.0,
+    55.0
+   ],
+   "area": 16225.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 93,
+   "image_id": 13,
+   "category_id": 7,
+   "bbox": [
+    115.0,
+    519.0,
+    707.0,
+    109.0
+   ],
+   "area": 77063.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 94,
+   "image_id": 14,
+   "category_id": 0,
+   "bbox": [
+    235.0,
+    52.0,
+    420.0,
+    69.0
+   ],
+   "area": 28980.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 95,
+   "image_id": 14,
+   "category_id": 2,
+   "bbox": [
+    1706.0,
+    69.0,
+    645.0,
+    164.0
+   ],
+   "area": 105780.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 96,
+   "image_id": 14,
+   "category_id": 3,
+   "bbox": [
+    72.0,
+    209.0,
+    2293.0,
+    126.0
+   ],
+   "area": 288918.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 97,
+   "image_id": 14,
+   "category_id": 4,
+   "bbox": [
+    1672.0,
+    388.0,
+    657.0,
+    150.0
+   ],
+   "area": 98550.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 98,
+   "image_id": 14,
+   "category_id": 5,
+   "bbox": [
+    516.0,
+    325.0,
+    578.0,
+    133.0
+   ],
+   "area": 76874.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 99,
+   "image_id": 14,
+   "category_id": 6,
+   "bbox": [
+    265.0,
+    150.0,
+    283.0,
+    40.0
+   ],
+   "area": 11320.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 100,
+   "image_id": 14,
+   "category_id": 7,
+   "bbox": [
+    103.0,
+    512.0,
+    750.0,
+    128.0
+   ],
+   "area": 96000.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 101,
+   "image_id": 15,
+   "category_id": 0,
+   "bbox": [
+    240.0,
+    40.0,
+    416.0,
+    67.0
+   ],
+   "area": 27872.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 102,
+   "image_id": 15,
+   "category_id": 2,
+   "bbox": [
+    1719.0,
+    51.0,
+    607.0,
+    138.0
+   ],
+   "area": 83766.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 103,
+   "image_id": 15,
+   "category_id": 3,
+   "bbox": [
+    77.0,
+    201.0,
+    2264.0,
+    145.0
+   ],
+   "area": 328280.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 104,
+   "image_id": 15,
+   "category_id": 4,
+   "bbox": [
+    1691.0,
+    384.0,
+    619.0,
+    145.0
+   ],
+   "area": 89755.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 105,
+   "image_id": 15,
+   "category_id": 6,
+   "bbox": [
+    270.0,
+    136.0,
+    274.0,
+    36.0
+   ],
+   "area": 9864.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 106,
+   "image_id": 15,
+   "category_id": 7,
+   "bbox": [
+    127.0,
+    508.0,
+    686.0,
+    105.0
+   ],
+   "area": 72030.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 107,
+   "image_id": 16,
+   "category_id": 0,
+   "bbox": [
+    242.0,
+    42.0,
+    415.0,
+    64.0
+   ],
+   "area": 26560.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 108,
+   "image_id": 16,
+   "category_id": 2,
+   "bbox": [
+    1706.0,
+    58.0,
+    614.0,
+    140.0
+   ],
+   "area": 85960.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 109,
+   "image_id": 16,
+   "category_id": 3,
+   "bbox": [
+    77.0,
+    210.0,
+    2264.0,
+    129.0
+   ],
+   "area": 292056.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 110,
+   "image_id": 16,
+   "category_id": 4,
+   "bbox": [
+    1696.0,
+    379.0,
+    617.0,
+    138.0
+   ],
+   "area": 85146.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 111,
+   "image_id": 16,
+   "category_id": 5,
+   "bbox": [
+    280.0,
+    306.0,
+    1467.0,
+    157.0
+   ],
+   "area": 230319.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 1
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 112,
+   "image_id": 16,
+   "category_id": 6,
+   "bbox": [
+    272.0,
+    132.0,
+    376.0,
+    47.0
+   ],
+   "area": 17672.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 113,
+   "image_id": 16,
+   "category_id": 7,
+   "bbox": [
+    134.0,
+    513.0,
+    736.0,
+    97.0
+   ],
+   "area": 71392.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 114,
+   "image_id": 17,
+   "category_id": 0,
+   "bbox": [
+    246.0,
+    46.0,
+    419.0,
+    73.0
+   ],
+   "area": 30587.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 115,
+   "image_id": 17,
+   "category_id": 2,
+   "bbox": [
+    1713.0,
+    89.0,
+    600.0,
+    136.0
+   ],
+   "area": 81600.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 116,
+   "image_id": 17,
+   "category_id": 3,
+   "bbox": [
+    87.0,
+    227.0,
+    2230.0,
+    131.0
+   ],
+   "area": 292130.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 117,
+   "image_id": 17,
+   "category_id": 4,
+   "bbox": [
+    1679.0,
+    408.0,
+    619.0,
+    143.0
+   ],
+   "area": 88517.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 118,
+   "image_id": 17,
+   "category_id": 5,
+   "bbox": [
+    403.0,
+    319.0,
+    812.0,
+    171.0
+   ],
+   "area": 138852.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 1
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 119,
+   "image_id": 17,
+   "category_id": 6,
+   "bbox": [
+    270.0,
+    156.0,
+    271.0,
+    40.0
+   ],
+   "area": 10840.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 120,
+   "image_id": 17,
+   "category_id": 7,
+   "bbox": [
+    125.0,
+    522.0,
+    697.0,
+    114.0
+   ],
+   "area": 79458.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 121,
+   "image_id": 18,
+   "category_id": 0,
+   "bbox": [
+    236.0,
+    48.0,
+    420.0,
+    72.0
+   ],
+   "area": 30240.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 122,
+   "image_id": 18,
+   "category_id": 2,
+   "bbox": [
+    1706.0,
+    76.0,
+    604.0,
+    145.0
+   ],
+   "area": 87580.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 123,
+   "image_id": 18,
+   "category_id": 3,
+   "bbox": [
+    39.0,
+    209.0,
+    2271.0,
+    148.0
+   ],
+   "area": 336108.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 124,
+   "image_id": 18,
+   "category_id": 4,
+   "bbox": [
+    1675.0,
+    400.0,
+    628.0,
+    133.0
+   ],
+   "area": 83524.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 125,
+   "image_id": 18,
+   "category_id": 5,
+   "bbox": [
+    398.0,
+    333.0,
+    377.0,
+    113.0
+   ],
+   "area": 42601.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 1
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 126,
+   "image_id": 18,
+   "category_id": 6,
+   "bbox": [
+    251.0,
+    150.0,
+    302.0,
+    50.0
+   ],
+   "area": 15100.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 127,
+   "image_id": 18,
+   "category_id": 7,
+   "bbox": [
+    120.0,
+    533.0,
+    705.0,
+    119.0
+   ],
+   "area": 83895.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 128,
+   "image_id": 19,
+   "category_id": 0,
+   "bbox": [
+    243.0,
+    43.0,
+    419.0,
+    70.0
+   ],
+   "area": 29330.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 129,
+   "image_id": 19,
+   "category_id": 2,
+   "bbox": [
+    1679.0,
+    89.0,
+    684.0,
+    139.0
+   ],
+   "area": 95076.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 130,
+   "image_id": 19,
+   "category_id": 3,
+   "bbox": [
+    79.0,
+    236.0,
+    2286.0,
+    108.0
+   ],
+   "area": 246888.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 131,
+   "image_id": 19,
+   "category_id": 4,
+   "bbox": [
+    1679.0,
+    413.0,
+    619.0,
+    147.0
+   ],
+   "area": 90993.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 132,
+   "image_id": 19,
+   "category_id": 5,
+   "bbox": [
+    363.0,
+    307.0,
+    856.0,
+    168.0
+   ],
+   "area": 143808.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 133,
+   "image_id": 19,
+   "category_id": 6,
+   "bbox": [
+    263.0,
+    153.0,
+    309.0,
+    47.0
+   ],
+   "area": 14523.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 134,
+   "image_id": 19,
+   "category_id": 7,
+   "bbox": [
+    101.0,
+    515.0,
+    769.0,
+    124.0
+   ],
+   "area": 95356.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 135,
+   "image_id": 20,
+   "category_id": 0,
+   "bbox": [
+    234.0,
+    38.0,
+    421.0,
+    70.0
+   ],
+   "area": 29470.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 3
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 136,
+   "image_id": 20,
+   "category_id": 2,
+   "bbox": [
+    1687.0,
+    56.0,
+    678.0,
+    170.0
+   ],
+   "area": 115260.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 137,
+   "image_id": 20,
+   "category_id": 3,
+   "bbox": [
+    72.0,
+    217.0,
+    2293.0,
+    121.0
+   ],
+   "area": 277453.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 138,
+   "image_id": 20,
+   "category_id": 4,
+   "bbox": [
+    1675.0,
+    398.0,
+    623.0,
+    131.0
+   ],
+   "area": 81613.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 139,
+   "image_id": 20,
+   "category_id": 5,
+   "bbox": [
+    471.0,
+    302.0,
+    939.0,
+    115.0
+   ],
+   "area": 107985.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED",
+    "human_verified": false,
+    "sources_agreeing": 1
+   },
+   "attributes": {
+    "writing_type": "HANDWRITTEN",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 140,
+   "image_id": 20,
+   "category_id": 6,
+   "bbox": [
+    253.0,
+    153.0,
+    279.0,
+    38.0
+   ],
+   "area": 10602.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  },
+  {
+   "id": 141,
+   "image_id": 20,
+   "category_id": 7,
+   "bbox": [
+    120.0,
+    520.0,
+    702.0,
+    107.0
+   ],
+   "area": 75114.0,
+   "iscrowd": 0,
+   "provenance": {
+    "source": "EXISTING_HUMAN_BOX",
+    "human_verified": false,
+    "sources_agreeing": null
+   },
+   "attributes": {
+    "writing_type": "PRINTED",
+    "writing_type_status": "UNVERIFIED_DEFAULT",
+    "fill_state": "PENDING_HUMAN",
+    "truncation": "PENDING_HUMAN",
+    "legibility": "PENDING_HUMAN",
+    "label_in_box": "PENDING_HUMAN",
+    "lines": "PENDING_HUMAN"
+   }
+  }
+ ],
+ "field_states": {
+  "Cheque 083655.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 083656.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 083658.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 083659.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 100828.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 100829.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 100832.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 100835.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 120611.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 120614.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 120615.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 120616.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 309091.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 309094.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 309101.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 309102.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 309107.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 309112.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 309119.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  },
+  "Cheque 309129.tif": {
+   "bank_name": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "cheque_number": {
+    "state": "UNCERTAIN",
+    "basis": "NO_BOX_AND_NO_OCR_EVIDENCE_FOUND",
+    "evidence_of_absence": false,
+    "note": "No automatic evidence of this field. This is NOT evidence of absence."
+   },
+   "date": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "payee": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_figures": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "amount_words": {
+    "state": "PRESENT",
+    "basis": "MACHINE_PROPOSAL_TEXT_EXTENT_UNVERIFIED"
+   },
+   "ifsc": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   },
+   "account_number": {
+    "state": "PRESENT",
+    "basis": "EXISTING_HUMAN_BOX"
+   }
+  }
+ }
+}

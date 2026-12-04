@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000085",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000085.png",
+ "tier": "clean",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 84,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.29,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "30955",
+  "accountNumber": "96897638324",
+  "routingNumber": "996407306",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Victor Nguyen",
+  "amountNumeric": "72.95",
+  "amountWords": "Seventy-two and 95/100",
+  "chequeDate": "2026-11-30"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1072.2,
+    44.4
+   ],
+   [
+    1138.2,
+    44.8
+   ],
+   [
+    1138.1,
+    68.8
+   ],
+   [
+    1072.1,
+    68.4
+   ]
+  ],
+  "chequeDate": [
+   [
+    865.9,
+    109.4
+   ],
+   [
+    1000.9,
+    110.1
+   ],
+   [
+    1000.7,
+    137.1
+   ],
+   [
+    865.7,
+    136.4
+   ]
+  ],
+  "payeeName": [
+   [
+    255.5,
+    173.2
+   ],
+   [
+    495.5,
+    174.5
+   ],
+   [
+    495.3,
+    225.5
+   ],
+   [
+    255.3,
+    224.2
+   ]
+  ],
+  "amountNumeric": [
+   [
+    984.4,
+    189.0
+   ],
+   [
+    1054.4,
+    189.3
+   ],
+   [
+    1054.3,
+    212.3
+   ],
+   [
+    984.3,
+    212.0
+   ]
+  ],
+  "amountWords": [
+   [
+    56.1,
+    252.2
+   ],
+   [
+    383.1,
+    253.9
+   ],
+   [
+    382.9,
+    300.9
+   ],
+   [
+    55.9,
+    299.2
+   ]
+  ],
+  "bankName": [
+   [
+    45.3,
+    415.1
+   ],
+   [
+    319.3,
+    416.6
+   ],
+   [
+    319.1,
+    446.6
+   ],
+   [
+    45.1,
+    445.1
+   ]
+  ],
+  "routingNumber": [
+   [
+    84.9,
+    491.4
+   ],
+   [
+    262.9,
+    492.3
+   ],
+   [
+    262.8,
+    516.3
+   ],
+   [
+    84.8,
+    515.4
+   ]
+  ],
+  "accountNumber": [
+   [
+    329.9,
+    492.6
+   ],
+   [
+    549.9,
+    493.7
+   ],
+   [
+    549.8,
+    517.7
+   ],
+   [
+    329.8,
+    516.6
+   ]
+  ]
+ }
+}

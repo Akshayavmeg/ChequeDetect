@@ -1,0 +1,13 @@
+{
+ "files_now": 112,
+ "files_manifest": 112,
+ "changed": [],
+ "new_files": [],
+ "missing": [],
+ "other_top_level": [
+  "300",
+  "DATA.xlsx",
+  "cheque_annotations.csv"
+ ],
+ "all_identical": true
+}

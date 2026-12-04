@@ -1,0 +1,187 @@
+{
+ "id": "SYN-000037",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000037.png",
+ "tier": "clean",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 36,
+ "size": [
+  1200,
+  550
+ ],
+ "degradation": {
+  "rotation_deg": -0.08,
+  "perspective_jitter": 0.0,
+  "scale": 1.0,
+  "jpeg_quality": null,
+  "margin": false
+ },
+ "fields": {
+  "chequeNumber": "85143",
+  "accountNumber": "1812418854",
+  "routingNumber": "994064877",
+  "bankName": "Pinecrest Credit Union",
+  "payeeName": "Daniel Tanaka",
+  "amountNumeric": "118.23",
+  "amountWords": "One hundred eighteen and 23/100",
+  "chequeDate": "2026-03-23"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "present",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    1071.3,
+    42.6
+   ],
+   [
+    1133.3,
+    42.7
+   ],
+   [
+    1133.3,
+    66.7
+   ],
+   [
+    1071.3,
+    66.6
+   ]
+  ],
+  "chequeDate": [
+   [
+    869.2,
+    107.4
+   ],
+   [
+    1011.2,
+    107.6
+   ],
+   [
+    1011.2,
+    136.6
+   ],
+   [
+    869.2,
+    136.4
+   ]
+  ],
+  "payeeName": [
+   [
+    257.1,
+    173.5
+   ],
+   [
+    460.1,
+    173.8
+   ],
+   [
+    460.1,
+    207.8
+   ],
+   [
+    257.1,
+    207.5
+   ]
+  ],
+  "amountNumeric": [
+   [
+    989.1,
+    189.5
+   ],
+   [
+    1073.1,
+    189.6
+   ],
+   [
+    1073.1,
+    211.6
+   ],
+   [
+    989.1,
+    211.5
+   ]
+  ],
+  "amountWords": [
+   [
+    58.0,
+    254.3
+   ],
+   [
+    450.0,
+    254.8
+   ],
+   [
+    450.0,
+    286.8
+   ],
+   [
+    58.0,
+    286.3
+   ]
+  ],
+  "bankName": [
+   [
+    45.8,
+    417.2
+   ],
+   [
+    287.8,
+    417.6
+   ],
+   [
+    287.8,
+    442.6
+   ],
+   [
+    45.8,
+    442.2
+   ]
+  ],
+  "routingNumber": [
+   [
+    85.7,
+    493.3
+   ],
+   [
+    264.7,
+    493.5
+   ],
+   [
+    264.7,
+    517.5
+   ],
+   [
+    85.7,
+    517.3
+   ]
+  ],
+  "accountNumber": [
+   [
+    332.7,
+    493.6
+   ],
+   [
+    531.7,
+    493.9
+   ],
+   [
+    531.7,
+    517.9
+   ],
+   [
+    332.7,
+    517.6
+   ]
+  ]
+ }
+}

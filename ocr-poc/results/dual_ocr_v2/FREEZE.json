@@ -1,0 +1,11 @@
+{
+ "protocol": "DUALOCR-2",
+ "frozen_on": "2026-11-30",
+ "supersedes": "DUALOCR-1 (ocr-poc/results/dual_ocr, unchanged)",
+ "files": {
+  "PROTOCOL.md": "7772f2541b69c6e6de6f5b992322d112baf265e618c9f61eafe8e1cd1b96cabd",
+  "MANIFEST.json": "beebd205052fd0a56619aeb43f0ace63cb5e0c149ee315bc70b567ed17ce5c02",
+  "RESULTS_TEMPLATE.md": "aa4c633a9543ee53c8901d52b10abf938b607a774f6eaac0ed4181334e908013"
+ },
+ "note": "Any change to these files is a new protocol version (DUALOCR-3). Frozen before any harness or run exists."
+}

@@ -95,7 +95,7 @@ export function WorkflowProgress({ chequeId, token, ocrStatus, refreshKey }: { c
             <span className="min-w-0">
               <span className="block font-medium">{s.label}</span>
               <span className={`mt-1 inline-block rounded-pill px-2 py-0.5 text-xs font-medium ${TONE[s.status]}`}>{STATUS_TEXT[s.status]}</span>
-              {s.note && <span className="ml-2 text-xs text-text-secondary">{s.note.replaceAll('_', ' ').toLowerCase()}</span>}
+              {s.note && <span className="ml-2 text-xs text-text-secondary">{s.note.replace(/_/g, ' ').toLowerCase()}</span>}
             </span>
           </li>
         ))}

@@ -1,0 +1,16 @@
+{
+ "engine": "tess_best",
+ "mode": "page",
+ "engine_name": "tesseract",
+ "version": "tesseract tesseract 5.5.4 / tesserocr 2.13.0",
+ "n": 300,
+ "threads": 4,
+ "load_s": 0.48,
+ "first_inference_s": 0.52,
+ "rss_before_load_mb": 46.2,
+ "rss_after_load_mb": 96.1,
+ "peak_rss_mb": 112.8,
+ "peak_child_rss_mb": 0.0,
+ "model_mb": 15.4,
+ "python": "3.11.18"
+}

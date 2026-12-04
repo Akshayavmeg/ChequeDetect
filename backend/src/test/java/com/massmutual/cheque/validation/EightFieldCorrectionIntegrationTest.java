@@ -114,7 +114,7 @@ class EightFieldCorrectionIntegrationTest {
     void listsAllEightExtractedFieldsPlusTheSeparateExpectedPayee() throws Exception {
         UUID id = chequeWithAllEight();
         JsonNode r = confirmations(id, "operator");
-        assertThat(r.get("fields")).hasSize(9);
+        assertThat(r.get("fields")).hasSize(10);
         for (var e : CORRECTIONS.entrySet()) {
             assertThat(find(r, e.getKey()).get("ocr").get("value").asString()).isEqualTo(e.getValue()[0]);
         }

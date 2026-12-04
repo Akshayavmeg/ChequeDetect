@@ -1,0 +1,169 @@
+{
+ "id": "SYN-000208",
+ "synthetic": true,
+ "notice": "SYNTHETIC DATA - not a real cheque or customer",
+ "image": "images/SYN-000208.jpg",
+ "tier": "severe",
+ "layout": "A",
+ "seed": 20261127,
+ "index": 207,
+ "size": [
+  896,
+  441
+ ],
+ "degradation": {
+  "rotation_deg": -1.17,
+  "perspective_jitter": 0.04,
+  "scale": 0.7,
+  "jpeg_quality": 46,
+  "margin": true
+ },
+ "fields": {
+  "chequeNumber": "55468",
+  "accountNumber": "97262253345",
+  "routingNumber": "999393857",
+  "bankName": "Northbridge Federal Bank",
+  "payeeName": "Victor Lee",
+  "amountNumeric": "57.76",
+  "amountWords": null,
+  "chequeDate": "2026-09-07"
+ },
+ "field_status": {
+  "chequeNumber": "present",
+  "accountNumber": "present",
+  "routingNumber": "present",
+  "bankName": "present",
+  "payeeName": "present",
+  "amountNumeric": "present",
+  "amountWords": "missing",
+  "chequeDate": "present"
+ },
+ "field_polygons": {
+  "chequeNumber": [
+   [
+    759.9,
+    76.0
+   ],
+   [
+    802.9,
+    76.6
+   ],
+   [
+    802.4,
+    92.8
+   ],
+   [
+    759.4,
+    92.2
+   ]
+  ],
+  "chequeDate": [
+   [
+    621.9,
+    119.2
+   ],
+   [
+    700.2,
+    120.0
+   ],
+   [
+    699.8,
+    133.5
+   ],
+   [
+    621.5,
+    132.7
+   ]
+  ],
+  "payeeName": [
+   [
+    200.3,
+    157.9
+   ],
+   [
+    296.5,
+    158.7
+   ],
+   [
+    296.5,
+    177.9
+   ],
+   [
+    200.4,
+    177.3
+   ]
+  ],
+  "amountNumeric": [
+   [
+    699.4,
+    171.8
+   ],
+   [
+    735.2,
+    172.1
+   ],
+   [
+    734.8,
+    183.5
+   ],
+   [
+    699.1,
+    183.2
+   ]
+  ],
+  "bankName": [
+   [
+    53.5,
+    328.5
+   ],
+   [
+    246.2,
+    328.0
+   ],
+   [
+    246.2,
+    348.2
+   ],
+   [
+    53.8,
+    349.0
+   ]
+  ],
+  "routingNumber": [
+   [
+    82.5,
+    380.2
+   ],
+   [
+    208.0,
+    379.5
+   ],
+   [
+    208.1,
+    395.6
+   ],
+   [
+    82.7,
+    396.5
+   ]
+  ],
+  "accountNumber": [
+   [
+    254.5,
+    379.2
+   ],
+   [
+    405.4,
+    378.3
+   ],
+   [
+    405.2,
+    394.3
+   ],
+   [
+    254.5,
+    395.3
+   ]
+  ]
+ }
+}

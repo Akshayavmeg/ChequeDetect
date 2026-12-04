@@ -1,0 +1,2590 @@
+{
+ "thresholds": {
+  "hit_inside_area": 0.5,
+  "iou": [
+   0.3,
+   0.5
+  ]
+ },
+ "n_images": 112,
+ "pipelines": {
+  "hybrid": {
+   "by_group": {
+    "all": {
+     "date": {
+      "n": 112,
+      "hit": 112,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.967,
+       1.0
+      ],
+      "cov_mean": 0.487,
+      "cov_median": 0.511,
+      "iou_mean": 0.649,
+      "iou_median": 0.654,
+      "iou>=0.3": 112,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.967,
+       1.0
+      ],
+      "iou>=0.5": 106,
+      "iou>=0.5_rate": 0.946,
+      "iou>=0.5_ci": [
+       0.888,
+       0.975
+      ]
+     },
+     "amount": {
+      "n": 112,
+      "hit": 110,
+      "hit_rate": 0.982,
+      "hit_ci": [
+       0.937,
+       0.995
+      ],
+      "cov_mean": 0.41,
+      "cov_median": 0.404,
+      "iou_mean": 0.465,
+      "iou_median": 0.466,
+      "iou>=0.3": 96,
+      "iou>=0.3_rate": 0.857,
+      "iou>=0.3_ci": [
+       0.78,
+       0.91
+      ],
+      "iou>=0.5": 47,
+      "iou>=0.5_rate": 0.42,
+      "iou>=0.5_ci": [
+       0.332,
+       0.512
+      ]
+     },
+     "ifsc": {
+      "n": 112,
+      "hit": 112,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.967,
+       1.0
+      ],
+      "cov_mean": 0.49,
+      "cov_median": 0.488,
+      "iou_mean": 0.483,
+      "iou_median": 0.478,
+      "iou>=0.3": 111,
+      "iou>=0.3_rate": 0.991,
+      "iou>=0.3_ci": [
+       0.951,
+       0.998
+      ],
+      "iou>=0.5": 40,
+      "iou>=0.5_rate": 0.357,
+      "iou>=0.5_ci": [
+       0.274,
+       0.449
+      ]
+     },
+     "acno": {
+      "n": 112,
+      "hit": 112,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.967,
+       1.0
+      ],
+      "cov_mean": 0.273,
+      "cov_median": 0.254,
+      "iou_mean": 0.392,
+      "iou_median": 0.36,
+      "iou>=0.3": 93,
+      "iou>=0.3_rate": 0.83,
+      "iou>=0.3_ci": [
+       0.75,
+       0.889
+      ],
+      "iou>=0.5": 14,
+      "iou>=0.5_rate": 0.125,
+      "iou>=0.5_ci": [
+       0.076,
+       0.199
+      ]
+     },
+     "sign": {
+      "n": 112,
+      "hit": 112,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.967,
+       1.0
+      ],
+      "cov_mean": 0.323,
+      "cov_median": 0.252,
+      "iou_mean": 0.44,
+      "iou_median": 0.446,
+      "iou>=0.3": 66,
+      "iou>=0.3_rate": 0.589,
+      "iou>=0.3_ci": [
+       0.497,
+       0.676
+      ],
+      "iou>=0.5": 55,
+      "iou>=0.5_rate": 0.491,
+      "iou>=0.5_ci": [
+       0.4,
+       0.582
+      ]
+     },
+     "name": {
+      "n": 112,
+      "hit": 112,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.967,
+       1.0
+      ],
+      "cov_mean": 0.386,
+      "cov_median": 0.384,
+      "iou_mean": 0.754,
+      "iou_median": 0.768,
+      "iou>=0.3": 112,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.967,
+       1.0
+      ],
+      "iou>=0.5": 110,
+      "iou>=0.5_rate": 0.982,
+      "iou>=0.5_ci": [
+       0.937,
+       0.995
+      ]
+     }
+    },
+    "split=train": {
+     "date": {
+      "n": 90,
+      "hit": 90,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.959,
+       1.0
+      ],
+      "cov_mean": 0.486,
+      "cov_median": 0.501,
+      "iou_mean": 0.652,
+      "iou_median": 0.667,
+      "iou>=0.3": 90,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.959,
+       1.0
+      ],
+      "iou>=0.5": 87,
+      "iou>=0.5_rate": 0.967,
+      "iou>=0.5_ci": [
+       0.907,
+       0.989
+      ]
+     },
+     "amount": {
+      "n": 90,
+      "hit": 88,
+      "hit_rate": 0.978,
+      "hit_ci": [
+       0.923,
+       0.994
+      ],
+      "cov_mean": 0.413,
+      "cov_median": 0.415,
+      "iou_mean": 0.468,
+      "iou_median": 0.468,
+      "iou>=0.3": 77,
+      "iou>=0.3_rate": 0.856,
+      "iou>=0.3_ci": [
+       0.768,
+       0.914
+      ],
+      "iou>=0.5": 39,
+      "iou>=0.5_rate": 0.433,
+      "iou>=0.5_ci": [
+       0.336,
+       0.536
+      ]
+     },
+     "ifsc": {
+      "n": 90,
+      "hit": 90,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.959,
+       1.0
+      ],
+      "cov_mean": 0.491,
+      "cov_median": 0.488,
+      "iou_mean": 0.485,
+      "iou_median": 0.485,
+      "iou>=0.3": 89,
+      "iou>=0.3_rate": 0.989,
+      "iou>=0.3_ci": [
+       0.94,
+       0.998
+      ],
+      "iou>=0.5": 36,
+      "iou>=0.5_rate": 0.4,
+      "iou>=0.5_ci": [
+       0.305,
+       0.503
+      ]
+     },
+     "acno": {
+      "n": 90,
+      "hit": 90,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.959,
+       1.0
+      ],
+      "cov_mean": 0.274,
+      "cov_median": 0.255,
+      "iou_mean": 0.396,
+      "iou_median": 0.36,
+      "iou>=0.3": 75,
+      "iou>=0.3_rate": 0.833,
+      "iou>=0.3_ci": [
+       0.743,
+       0.896
+      ],
+      "iou>=0.5": 12,
+      "iou>=0.5_rate": 0.133,
+      "iou>=0.5_ci": [
+       0.078,
+       0.219
+      ]
+     },
+     "sign": {
+      "n": 90,
+      "hit": 90,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.959,
+       1.0
+      ],
+      "cov_mean": 0.326,
+      "cov_median": 0.274,
+      "iou_mean": 0.436,
+      "iou_median": 0.432,
+      "iou>=0.3": 53,
+      "iou>=0.3_rate": 0.589,
+      "iou>=0.3_ci": [
+       0.486,
+       0.685
+      ],
+      "iou>=0.5": 43,
+      "iou>=0.5_rate": 0.478,
+      "iou>=0.5_ci": [
+       0.378,
+       0.58
+      ]
+     },
+     "name": {
+      "n": 90,
+      "hit": 90,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.959,
+       1.0
+      ],
+      "cov_mean": 0.389,
+      "cov_median": 0.387,
+      "iou_mean": 0.753,
+      "iou_median": 0.763,
+      "iou>=0.3": 90,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.959,
+       1.0
+      ],
+      "iou>=0.5": 89,
+      "iou>=0.5_rate": 0.989,
+      "iou>=0.5_ci": [
+       0.94,
+       0.998
+      ]
+     }
+    },
+    "split=validation": {
+     "date": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.53,
+      "cov_median": 0.522,
+      "iou_mean": 0.657,
+      "iou_median": 0.652,
+      "iou>=0.3": 11,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.741,
+       1.0
+      ],
+      "iou>=0.5": 11,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.741,
+       1.0
+      ]
+     },
+     "amount": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.419,
+      "cov_median": 0.378,
+      "iou_mean": 0.467,
+      "iou_median": 0.477,
+      "iou>=0.3": 10,
+      "iou>=0.3_rate": 0.909,
+      "iou>=0.3_ci": [
+       0.623,
+       0.984
+      ],
+      "iou>=0.5": 4,
+      "iou>=0.5_rate": 0.364,
+      "iou>=0.5_ci": [
+       0.152,
+       0.646
+      ]
+     },
+     "ifsc": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.496,
+      "cov_median": 0.501,
+      "iou_mean": 0.478,
+      "iou_median": 0.465,
+      "iou>=0.3": 11,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.741,
+       1.0
+      ],
+      "iou>=0.5": 2,
+      "iou>=0.5_rate": 0.182,
+      "iou>=0.5_ci": [
+       0.051,
+       0.477
+      ]
+     },
+     "acno": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.26,
+      "cov_median": 0.254,
+      "iou_mean": 0.358,
+      "iou_median": 0.334,
+      "iou>=0.3": 10,
+      "iou>=0.3_rate": 0.909,
+      "iou>=0.3_ci": [
+       0.623,
+       0.984
+      ],
+      "iou>=0.5": 0,
+      "iou>=0.5_rate": 0.0,
+      "iou>=0.5_ci": [
+       0.0,
+       0.259
+      ]
+     },
+     "sign": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.339,
+      "cov_median": 0.399,
+      "iou_mean": 0.482,
+      "iou_median": 0.515,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 0.636,
+      "iou>=0.3_ci": [
+       0.354,
+       0.848
+      ],
+      "iou>=0.5": 6,
+      "iou>=0.5_rate": 0.545,
+      "iou>=0.5_ci": [
+       0.28,
+       0.787
+      ]
+     },
+     "name": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.402,
+      "cov_median": 0.389,
+      "iou_mean": 0.794,
+      "iou_median": 0.79,
+      "iou>=0.3": 11,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.741,
+       1.0
+      ],
+      "iou>=0.5": 11,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.741,
+       1.0
+      ]
+     }
+    },
+    "split=test": {
+     "date": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.455,
+      "cov_median": 0.493,
+      "iou_mean": 0.614,
+      "iou_median": 0.597,
+      "iou>=0.3": 11,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.741,
+       1.0
+      ],
+      "iou>=0.5": 8,
+      "iou>=0.5_rate": 0.727,
+      "iou>=0.5_ci": [
+       0.434,
+       0.903
+      ]
+     },
+     "amount": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.377,
+      "cov_median": 0.405,
+      "iou_mean": 0.438,
+      "iou_median": 0.462,
+      "iou>=0.3": 9,
+      "iou>=0.3_rate": 0.818,
+      "iou>=0.3_ci": [
+       0.523,
+       0.949
+      ],
+      "iou>=0.5": 4,
+      "iou>=0.5_rate": 0.364,
+      "iou>=0.5_ci": [
+       0.152,
+       0.646
+      ]
+     },
+     "ifsc": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.483,
+      "cov_median": 0.455,
+      "iou_mean": 0.473,
+      "iou_median": 0.455,
+      "iou>=0.3": 11,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.741,
+       1.0
+      ],
+      "iou>=0.5": 2,
+      "iou>=0.5_rate": 0.182,
+      "iou>=0.5_ci": [
+       0.051,
+       0.477
+      ]
+     },
+     "acno": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.278,
+      "cov_median": 0.231,
+      "iou_mean": 0.395,
+      "iou_median": 0.366,
+      "iou>=0.3": 8,
+      "iou>=0.3_rate": 0.727,
+      "iou>=0.3_ci": [
+       0.434,
+       0.903
+      ],
+      "iou>=0.5": 2,
+      "iou>=0.5_rate": 0.182,
+      "iou>=0.5_ci": [
+       0.051,
+       0.477
+      ]
+     },
+     "sign": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.283,
+      "cov_median": 0.18,
+      "iou_mean": 0.434,
+      "iou_median": 0.52,
+      "iou>=0.3": 6,
+      "iou>=0.3_rate": 0.545,
+      "iou>=0.3_ci": [
+       0.28,
+       0.787
+      ],
+      "iou>=0.5": 6,
+      "iou>=0.5_rate": 0.545,
+      "iou>=0.5_ci": [
+       0.28,
+       0.787
+      ]
+     },
+     "name": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.347,
+      "cov_median": 0.381,
+      "iou_mean": 0.725,
+      "iou_median": 0.76,
+      "iou>=0.3": 11,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.741,
+       1.0
+      ],
+      "iou>=0.5": 10,
+      "iou>=0.5_rate": 0.909,
+      "iou>=0.5_ci": [
+       0.623,
+       0.984
+      ]
+     }
+    },
+    "bank=AXIS BANK": {
+     "date": {
+      "n": 87,
+      "hit": 87,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.958,
+       1.0
+      ],
+      "cov_mean": 0.503,
+      "cov_median": 0.513,
+      "iou_mean": 0.654,
+      "iou_median": 0.667,
+      "iou>=0.3": 87,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.958,
+       1.0
+      ],
+      "iou>=0.5": 85,
+      "iou>=0.5_rate": 0.977,
+      "iou>=0.5_ci": [
+       0.92,
+       0.994
+      ]
+     },
+     "amount": {
+      "n": 87,
+      "hit": 87,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.958,
+       1.0
+      ],
+      "cov_mean": 0.433,
+      "cov_median": 0.415,
+      "iou_mean": 0.48,
+      "iou_median": 0.472,
+      "iou>=0.3": 76,
+      "iou>=0.3_rate": 0.874,
+      "iou>=0.3_ci": [
+       0.788,
+       0.928
+      ],
+      "iou>=0.5": 37,
+      "iou>=0.5_rate": 0.425,
+      "iou>=0.5_ci": [
+       0.327,
+       0.53
+      ]
+     },
+     "ifsc": {
+      "n": 87,
+      "hit": 87,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.958,
+       1.0
+      ],
+      "cov_mean": 0.491,
+      "cov_median": 0.486,
+      "iou_mean": 0.492,
+      "iou_median": 0.485,
+      "iou>=0.3": 87,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.958,
+       1.0
+      ],
+      "iou>=0.5": 34,
+      "iou>=0.5_rate": 0.391,
+      "iou>=0.5_ci": [
+       0.295,
+       0.496
+      ]
+     },
+     "acno": {
+      "n": 87,
+      "hit": 87,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.958,
+       1.0
+      ],
+      "cov_mean": 0.252,
+      "cov_median": 0.254,
+      "iou_mean": 0.348,
+      "iou_median": 0.339,
+      "iou>=0.3": 68,
+      "iou>=0.3_rate": 0.782,
+      "iou>=0.3_ci": [
+       0.684,
+       0.855
+      ],
+      "iou>=0.5": 3,
+      "iou>=0.5_rate": 0.034,
+      "iou>=0.5_ci": [
+       0.012,
+       0.097
+      ]
+     },
+     "sign": {
+      "n": 87,
+      "hit": 87,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.958,
+       1.0
+      ],
+      "cov_mean": 0.329,
+      "cov_median": 0.274,
+      "iou_mean": 0.414,
+      "iou_median": 0.363,
+      "iou>=0.3": 45,
+      "iou>=0.3_rate": 0.517,
+      "iou>=0.3_ci": [
+       0.414,
+       0.619
+      ],
+      "iou>=0.5": 40,
+      "iou>=0.5_rate": 0.46,
+      "iou>=0.5_ci": [
+       0.359,
+       0.564
+      ]
+     },
+     "name": {
+      "n": 87,
+      "hit": 87,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.958,
+       1.0
+      ],
+      "cov_mean": 0.386,
+      "cov_median": 0.383,
+      "iou_mean": 0.751,
+      "iou_median": 0.766,
+      "iou>=0.3": 87,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.958,
+       1.0
+      ],
+      "iou>=0.5": 85,
+      "iou>=0.5_rate": 0.977,
+      "iou>=0.5_ci": [
+       0.92,
+       0.994
+      ]
+     }
+    },
+    "bank=CANARA BANK": {
+     "date": {
+      "n": 10,
+      "hit": 10,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.722,
+       1.0
+      ],
+      "cov_mean": 0.184,
+      "cov_median": 0.186,
+      "iou_mean": 0.53,
+      "iou_median": 0.522,
+      "iou>=0.3": 10,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.722,
+       1.0
+      ],
+      "iou>=0.5": 6,
+      "iou>=0.5_rate": 0.6,
+      "iou>=0.5_ci": [
+       0.313,
+       0.832
+      ]
+     },
+     "amount": {
+      "n": 10,
+      "hit": 8,
+      "hit_rate": 0.8,
+      "hit_ci": [
+       0.49,
+       0.943
+      ],
+      "cov_mean": 0.136,
+      "cov_median": 0.153,
+      "iou_mean": 0.217,
+      "iou_median": 0.217,
+      "iou>=0.3": 5,
+      "iou>=0.3_rate": 0.5,
+      "iou>=0.3_ci": [
+       0.237,
+       0.763
+      ],
+      "iou>=0.5": 0,
+      "iou>=0.5_rate": 0.0,
+      "iou>=0.5_ci": [
+       -0.0,
+       0.278
+      ]
+     },
+     "ifsc": {
+      "n": 10,
+      "hit": 10,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.722,
+       1.0
+      ],
+      "cov_mean": 0.38,
+      "cov_median": 0.386,
+      "iou_mean": 0.395,
+      "iou_median": 0.414,
+      "iou>=0.3": 9,
+      "iou>=0.3_rate": 0.9,
+      "iou>=0.3_ci": [
+       0.596,
+       0.982
+      ],
+      "iou>=0.5": 1,
+      "iou>=0.5_rate": 0.1,
+      "iou>=0.5_ci": [
+       0.018,
+       0.404
+      ]
+     },
+     "acno": {
+      "n": 10,
+      "hit": 10,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.722,
+       1.0
+      ],
+      "cov_mean": 0.281,
+      "cov_median": 0.284,
+      "iou_mean": 0.487,
+      "iou_median": 0.472,
+      "iou>=0.3": 10,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.722,
+       1.0
+      ],
+      "iou>=0.5": 4,
+      "iou>=0.5_rate": 0.4,
+      "iou>=0.5_ci": [
+       0.168,
+       0.687
+      ]
+     },
+     "sign": {
+      "n": 10,
+      "hit": 10,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.722,
+       1.0
+      ],
+      "cov_mean": 0.132,
+      "cov_median": 0.11,
+      "iou_mean": 0.389,
+      "iou_median": 0.422,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 0.7,
+      "iou>=0.3_ci": [
+       0.397,
+       0.892
+      ],
+      "iou>=0.5": 3,
+      "iou>=0.5_rate": 0.3,
+      "iou>=0.5_ci": [
+       0.108,
+       0.603
+      ]
+     },
+     "name": {
+      "n": 10,
+      "hit": 10,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.722,
+       1.0
+      ],
+      "cov_mean": 0.432,
+      "cov_median": 0.424,
+      "iou_mean": 0.717,
+      "iou_median": 0.719,
+      "iou>=0.3": 10,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.722,
+       1.0
+      ],
+      "iou>=0.5": 10,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.722,
+       1.0
+      ]
+     }
+    },
+    "bank=ICICI BANK": {
+     "date": {
+      "n": 8,
+      "hit": 8,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.676,
+       1.0
+      ],
+      "cov_mean": 0.593,
+      "cov_median": 0.569,
+      "iou_mean": 0.752,
+      "iou_median": 0.762,
+      "iou>=0.3": 8,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.676,
+       1.0
+      ],
+      "iou>=0.5": 8,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.676,
+       1.0
+      ]
+     },
+     "amount": {
+      "n": 8,
+      "hit": 8,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.676,
+       1.0
+      ],
+      "cov_mean": 0.422,
+      "cov_median": 0.415,
+      "iou_mean": 0.509,
+      "iou_median": 0.512,
+      "iou>=0.3": 8,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.676,
+       1.0
+      ],
+      "iou>=0.5": 5,
+      "iou>=0.5_rate": 0.625,
+      "iou>=0.5_ci": [
+       0.306,
+       0.863
+      ]
+     },
+     "ifsc": {
+      "n": 8,
+      "hit": 8,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.676,
+       1.0
+      ],
+      "cov_mean": 0.573,
+      "cov_median": 0.547,
+      "iou_mean": 0.435,
+      "iou_median": 0.416,
+      "iou>=0.3": 8,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.676,
+       1.0
+      ],
+      "iou>=0.5": 1,
+      "iou>=0.5_rate": 0.125,
+      "iou>=0.5_ci": [
+       0.022,
+       0.471
+      ]
+     },
+     "acno": {
+      "n": 8,
+      "hit": 8,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.676,
+       1.0
+      ],
+      "cov_mean": 0.22,
+      "cov_median": 0.227,
+      "iou_mean": 0.436,
+      "iou_median": 0.451,
+      "iou>=0.3": 8,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.676,
+       1.0
+      ],
+      "iou>=0.5": 0,
+      "iou>=0.5_rate": 0.0,
+      "iou>=0.5_ci": [
+       0.0,
+       0.324
+      ]
+     },
+     "sign": {
+      "n": 8,
+      "hit": 8,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.676,
+       1.0
+      ],
+      "cov_mean": 0.333,
+      "cov_median": 0.38,
+      "iou_mean": 0.568,
+      "iou_median": 0.623,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 0.875,
+      "iou>=0.3_ci": [
+       0.529,
+       0.978
+      ],
+      "iou>=0.5": 5,
+      "iou>=0.5_rate": 0.625,
+      "iou>=0.5_ci": [
+       0.306,
+       0.863
+      ]
+     },
+     "name": {
+      "n": 8,
+      "hit": 8,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.676,
+       1.0
+      ],
+      "cov_mean": 0.293,
+      "cov_median": 0.305,
+      "iou_mean": 0.844,
+      "iou_median": 0.843,
+      "iou>=0.3": 8,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.676,
+       1.0
+      ],
+      "iou>=0.5": 8,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.676,
+       1.0
+      ]
+     }
+    },
+    "bank=SYNDICATE BANK": {
+     "date": {
+      "n": 7,
+      "hit": 7,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.646,
+       1.0
+      ],
+      "cov_mean": 0.597,
+      "cov_median": 0.548,
+      "iou_mean": 0.646,
+      "iou_median": 0.599,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.646,
+       1.0
+      ],
+      "iou>=0.5": 7,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.646,
+       1.0
+      ]
+     },
+     "amount": {
+      "n": 7,
+      "hit": 7,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.646,
+       1.0
+      ],
+      "cov_mean": 0.5,
+      "cov_median": 0.489,
+      "iou_mean": 0.585,
+      "iou_median": 0.58,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.646,
+       1.0
+      ],
+      "iou>=0.5": 5,
+      "iou>=0.5_rate": 0.714,
+      "iou>=0.5_ci": [
+       0.359,
+       0.918
+      ]
+     },
+     "ifsc": {
+      "n": 7,
+      "hit": 7,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.646,
+       1.0
+      ],
+      "cov_mean": 0.543,
+      "cov_median": 0.566,
+      "iou_mean": 0.548,
+      "iou_median": 0.579,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.646,
+       1.0
+      ],
+      "iou>=0.5": 4,
+      "iou>=0.5_rate": 0.571,
+      "iou>=0.5_ci": [
+       0.25,
+       0.842
+      ]
+     },
+     "acno": {
+      "n": 7,
+      "hit": 7,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.646,
+       1.0
+      ],
+      "cov_mean": 0.587,
+      "cov_median": 0.582,
+      "iou_mean": 0.754,
+      "iou_median": 0.725,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.646,
+       1.0
+      ],
+      "iou>=0.5": 7,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.646,
+       1.0
+      ]
+     },
+     "sign": {
+      "n": 7,
+      "hit": 7,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.646,
+       1.0
+      ],
+      "cov_mean": 0.515,
+      "cov_median": 0.509,
+      "iou_mean": 0.697,
+      "iou_median": 0.737,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.646,
+       1.0
+      ],
+      "iou>=0.5": 7,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.646,
+       1.0
+      ]
+     },
+     "name": {
+      "n": 7,
+      "hit": 7,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.646,
+       1.0
+      ],
+      "cov_mean": 0.432,
+      "cov_median": 0.442,
+      "iou_mean": 0.737,
+      "iou_median": 0.733,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.646,
+       1.0
+      ],
+      "iou>=0.5": 7,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.646,
+       1.0
+      ]
+     }
+    }
+   },
+   "complete_cheque": {
+    "all_5_text_fields_hit": 110,
+    "all_6_fields_hit": 110,
+    "all_5_text_fields_iou>=0.5": 3,
+    "all_6_fields_iou>=0.5": 2,
+    "of": 112,
+    "all_5_text_fields_hit_ci": [
+     0.937,
+     0.995
+    ],
+    "all_6_fields_hit_ci": [
+     0.937,
+     0.995
+    ],
+    "all_5_text_fields_iou>=0.5_ci": [
+     0.009,
+     0.076
+    ],
+    "all_6_fields_iou>=0.5_ci": [
+     0.005,
+     0.063
+    ]
+   },
+   "errors": [],
+   "latency_s": {
+    "mean": 6.9,
+    "median": 7.2,
+    "p95": 11.28,
+    "max": 12.96
+   },
+   "detections_per_image": {
+    "mean": 35.8,
+    "outside_all_boxes_mean": 19.2,
+    "images_with_zero_detections": 0,
+    "detections_serving_2plus_fields_total": 1
+   },
+   "meta": {
+    "impl": "hybrid",
+    "threads": 2,
+    "images": 112,
+    "wall_s": 773.0,
+    "cpu_cores_used": 1.92,
+    "peak_rss_mb": 1633
+   }
+  },
+  "standard": {
+   "by_group": {
+    "all": {
+     "date": {
+      "n": 112,
+      "hit": 112,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.967,
+       1.0
+      ],
+      "cov_mean": 0.487,
+      "cov_median": 0.511,
+      "iou_mean": 0.649,
+      "iou_median": 0.654,
+      "iou>=0.3": 112,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.967,
+       1.0
+      ],
+      "iou>=0.5": 106,
+      "iou>=0.5_rate": 0.946,
+      "iou>=0.5_ci": [
+       0.888,
+       0.975
+      ]
+     },
+     "amount": {
+      "n": 112,
+      "hit": 110,
+      "hit_rate": 0.982,
+      "hit_ci": [
+       0.937,
+       0.995
+      ],
+      "cov_mean": 0.41,
+      "cov_median": 0.404,
+      "iou_mean": 0.465,
+      "iou_median": 0.466,
+      "iou>=0.3": 96,
+      "iou>=0.3_rate": 0.857,
+      "iou>=0.3_ci": [
+       0.78,
+       0.91
+      ],
+      "iou>=0.5": 47,
+      "iou>=0.5_rate": 0.42,
+      "iou>=0.5_ci": [
+       0.332,
+       0.512
+      ]
+     },
+     "ifsc": {
+      "n": 112,
+      "hit": 112,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.967,
+       1.0
+      ],
+      "cov_mean": 0.49,
+      "cov_median": 0.488,
+      "iou_mean": 0.483,
+      "iou_median": 0.478,
+      "iou>=0.3": 111,
+      "iou>=0.3_rate": 0.991,
+      "iou>=0.3_ci": [
+       0.951,
+       0.998
+      ],
+      "iou>=0.5": 40,
+      "iou>=0.5_rate": 0.357,
+      "iou>=0.5_ci": [
+       0.274,
+       0.449
+      ]
+     },
+     "acno": {
+      "n": 112,
+      "hit": 112,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.967,
+       1.0
+      ],
+      "cov_mean": 0.273,
+      "cov_median": 0.254,
+      "iou_mean": 0.392,
+      "iou_median": 0.36,
+      "iou>=0.3": 93,
+      "iou>=0.3_rate": 0.83,
+      "iou>=0.3_ci": [
+       0.75,
+       0.889
+      ],
+      "iou>=0.5": 14,
+      "iou>=0.5_rate": 0.125,
+      "iou>=0.5_ci": [
+       0.076,
+       0.199
+      ]
+     },
+     "sign": {
+      "n": 112,
+      "hit": 112,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.967,
+       1.0
+      ],
+      "cov_mean": 0.323,
+      "cov_median": 0.252,
+      "iou_mean": 0.44,
+      "iou_median": 0.446,
+      "iou>=0.3": 66,
+      "iou>=0.3_rate": 0.589,
+      "iou>=0.3_ci": [
+       0.497,
+       0.676
+      ],
+      "iou>=0.5": 55,
+      "iou>=0.5_rate": 0.491,
+      "iou>=0.5_ci": [
+       0.4,
+       0.582
+      ]
+     },
+     "name": {
+      "n": 112,
+      "hit": 112,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.967,
+       1.0
+      ],
+      "cov_mean": 0.386,
+      "cov_median": 0.384,
+      "iou_mean": 0.754,
+      "iou_median": 0.768,
+      "iou>=0.3": 112,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.967,
+       1.0
+      ],
+      "iou>=0.5": 110,
+      "iou>=0.5_rate": 0.982,
+      "iou>=0.5_ci": [
+       0.937,
+       0.995
+      ]
+     }
+    },
+    "split=train": {
+     "date": {
+      "n": 90,
+      "hit": 90,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.959,
+       1.0
+      ],
+      "cov_mean": 0.486,
+      "cov_median": 0.501,
+      "iou_mean": 0.652,
+      "iou_median": 0.667,
+      "iou>=0.3": 90,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.959,
+       1.0
+      ],
+      "iou>=0.5": 87,
+      "iou>=0.5_rate": 0.967,
+      "iou>=0.5_ci": [
+       0.907,
+       0.989
+      ]
+     },
+     "amount": {
+      "n": 90,
+      "hit": 88,
+      "hit_rate": 0.978,
+      "hit_ci": [
+       0.923,
+       0.994
+      ],
+      "cov_mean": 0.413,
+      "cov_median": 0.415,
+      "iou_mean": 0.468,
+      "iou_median": 0.468,
+      "iou>=0.3": 77,
+      "iou>=0.3_rate": 0.856,
+      "iou>=0.3_ci": [
+       0.768,
+       0.914
+      ],
+      "iou>=0.5": 39,
+      "iou>=0.5_rate": 0.433,
+      "iou>=0.5_ci": [
+       0.336,
+       0.536
+      ]
+     },
+     "ifsc": {
+      "n": 90,
+      "hit": 90,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.959,
+       1.0
+      ],
+      "cov_mean": 0.491,
+      "cov_median": 0.488,
+      "iou_mean": 0.485,
+      "iou_median": 0.485,
+      "iou>=0.3": 89,
+      "iou>=0.3_rate": 0.989,
+      "iou>=0.3_ci": [
+       0.94,
+       0.998
+      ],
+      "iou>=0.5": 36,
+      "iou>=0.5_rate": 0.4,
+      "iou>=0.5_ci": [
+       0.305,
+       0.503
+      ]
+     },
+     "acno": {
+      "n": 90,
+      "hit": 90,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.959,
+       1.0
+      ],
+      "cov_mean": 0.274,
+      "cov_median": 0.255,
+      "iou_mean": 0.396,
+      "iou_median": 0.36,
+      "iou>=0.3": 75,
+      "iou>=0.3_rate": 0.833,
+      "iou>=0.3_ci": [
+       0.743,
+       0.896
+      ],
+      "iou>=0.5": 12,
+      "iou>=0.5_rate": 0.133,
+      "iou>=0.5_ci": [
+       0.078,
+       0.219
+      ]
+     },
+     "sign": {
+      "n": 90,
+      "hit": 90,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.959,
+       1.0
+      ],
+      "cov_mean": 0.326,
+      "cov_median": 0.274,
+      "iou_mean": 0.436,
+      "iou_median": 0.432,
+      "iou>=0.3": 53,
+      "iou>=0.3_rate": 0.589,
+      "iou>=0.3_ci": [
+       0.486,
+       0.685
+      ],
+      "iou>=0.5": 43,
+      "iou>=0.5_rate": 0.478,
+      "iou>=0.5_ci": [
+       0.378,
+       0.58
+      ]
+     },
+     "name": {
+      "n": 90,
+      "hit": 90,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.959,
+       1.0
+      ],
+      "cov_mean": 0.389,
+      "cov_median": 0.387,
+      "iou_mean": 0.753,
+      "iou_median": 0.763,
+      "iou>=0.3": 90,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.959,
+       1.0
+      ],
+      "iou>=0.5": 89,
+      "iou>=0.5_rate": 0.989,
+      "iou>=0.5_ci": [
+       0.94,
+       0.998
+      ]
+     }
+    },
+    "split=validation": {
+     "date": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.53,
+      "cov_median": 0.522,
+      "iou_mean": 0.657,
+      "iou_median": 0.652,
+      "iou>=0.3": 11,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.741,
+       1.0
+      ],
+      "iou>=0.5": 11,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.741,
+       1.0
+      ]
+     },
+     "amount": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.419,
+      "cov_median": 0.378,
+      "iou_mean": 0.467,
+      "iou_median": 0.477,
+      "iou>=0.3": 10,
+      "iou>=0.3_rate": 0.909,
+      "iou>=0.3_ci": [
+       0.623,
+       0.984
+      ],
+      "iou>=0.5": 4,
+      "iou>=0.5_rate": 0.364,
+      "iou>=0.5_ci": [
+       0.152,
+       0.646
+      ]
+     },
+     "ifsc": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.496,
+      "cov_median": 0.501,
+      "iou_mean": 0.478,
+      "iou_median": 0.465,
+      "iou>=0.3": 11,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.741,
+       1.0
+      ],
+      "iou>=0.5": 2,
+      "iou>=0.5_rate": 0.182,
+      "iou>=0.5_ci": [
+       0.051,
+       0.477
+      ]
+     },
+     "acno": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.26,
+      "cov_median": 0.254,
+      "iou_mean": 0.358,
+      "iou_median": 0.334,
+      "iou>=0.3": 10,
+      "iou>=0.3_rate": 0.909,
+      "iou>=0.3_ci": [
+       0.623,
+       0.984
+      ],
+      "iou>=0.5": 0,
+      "iou>=0.5_rate": 0.0,
+      "iou>=0.5_ci": [
+       0.0,
+       0.259
+      ]
+     },
+     "sign": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.339,
+      "cov_median": 0.399,
+      "iou_mean": 0.482,
+      "iou_median": 0.515,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 0.636,
+      "iou>=0.3_ci": [
+       0.354,
+       0.848
+      ],
+      "iou>=0.5": 6,
+      "iou>=0.5_rate": 0.545,
+      "iou>=0.5_ci": [
+       0.28,
+       0.787
+      ]
+     },
+     "name": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.402,
+      "cov_median": 0.389,
+      "iou_mean": 0.794,
+      "iou_median": 0.79,
+      "iou>=0.3": 11,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.741,
+       1.0
+      ],
+      "iou>=0.5": 11,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.741,
+       1.0
+      ]
+     }
+    },
+    "split=test": {
+     "date": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.455,
+      "cov_median": 0.493,
+      "iou_mean": 0.614,
+      "iou_median": 0.597,
+      "iou>=0.3": 11,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.741,
+       1.0
+      ],
+      "iou>=0.5": 8,
+      "iou>=0.5_rate": 0.727,
+      "iou>=0.5_ci": [
+       0.434,
+       0.903
+      ]
+     },
+     "amount": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.377,
+      "cov_median": 0.405,
+      "iou_mean": 0.438,
+      "iou_median": 0.462,
+      "iou>=0.3": 9,
+      "iou>=0.3_rate": 0.818,
+      "iou>=0.3_ci": [
+       0.523,
+       0.949
+      ],
+      "iou>=0.5": 4,
+      "iou>=0.5_rate": 0.364,
+      "iou>=0.5_ci": [
+       0.152,
+       0.646
+      ]
+     },
+     "ifsc": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.483,
+      "cov_median": 0.455,
+      "iou_mean": 0.473,
+      "iou_median": 0.455,
+      "iou>=0.3": 11,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.741,
+       1.0
+      ],
+      "iou>=0.5": 2,
+      "iou>=0.5_rate": 0.182,
+      "iou>=0.5_ci": [
+       0.051,
+       0.477
+      ]
+     },
+     "acno": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.278,
+      "cov_median": 0.231,
+      "iou_mean": 0.395,
+      "iou_median": 0.366,
+      "iou>=0.3": 8,
+      "iou>=0.3_rate": 0.727,
+      "iou>=0.3_ci": [
+       0.434,
+       0.903
+      ],
+      "iou>=0.5": 2,
+      "iou>=0.5_rate": 0.182,
+      "iou>=0.5_ci": [
+       0.051,
+       0.477
+      ]
+     },
+     "sign": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.283,
+      "cov_median": 0.18,
+      "iou_mean": 0.434,
+      "iou_median": 0.52,
+      "iou>=0.3": 6,
+      "iou>=0.3_rate": 0.545,
+      "iou>=0.3_ci": [
+       0.28,
+       0.787
+      ],
+      "iou>=0.5": 6,
+      "iou>=0.5_rate": 0.545,
+      "iou>=0.5_ci": [
+       0.28,
+       0.787
+      ]
+     },
+     "name": {
+      "n": 11,
+      "hit": 11,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.741,
+       1.0
+      ],
+      "cov_mean": 0.347,
+      "cov_median": 0.381,
+      "iou_mean": 0.725,
+      "iou_median": 0.76,
+      "iou>=0.3": 11,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.741,
+       1.0
+      ],
+      "iou>=0.5": 10,
+      "iou>=0.5_rate": 0.909,
+      "iou>=0.5_ci": [
+       0.623,
+       0.984
+      ]
+     }
+    },
+    "bank=AXIS BANK": {
+     "date": {
+      "n": 87,
+      "hit": 87,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.958,
+       1.0
+      ],
+      "cov_mean": 0.503,
+      "cov_median": 0.513,
+      "iou_mean": 0.654,
+      "iou_median": 0.667,
+      "iou>=0.3": 87,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.958,
+       1.0
+      ],
+      "iou>=0.5": 85,
+      "iou>=0.5_rate": 0.977,
+      "iou>=0.5_ci": [
+       0.92,
+       0.994
+      ]
+     },
+     "amount": {
+      "n": 87,
+      "hit": 87,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.958,
+       1.0
+      ],
+      "cov_mean": 0.433,
+      "cov_median": 0.415,
+      "iou_mean": 0.48,
+      "iou_median": 0.472,
+      "iou>=0.3": 76,
+      "iou>=0.3_rate": 0.874,
+      "iou>=0.3_ci": [
+       0.788,
+       0.928
+      ],
+      "iou>=0.5": 37,
+      "iou>=0.5_rate": 0.425,
+      "iou>=0.5_ci": [
+       0.327,
+       0.53
+      ]
+     },
+     "ifsc": {
+      "n": 87,
+      "hit": 87,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.958,
+       1.0
+      ],
+      "cov_mean": 0.491,
+      "cov_median": 0.486,
+      "iou_mean": 0.492,
+      "iou_median": 0.485,
+      "iou>=0.3": 87,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.958,
+       1.0
+      ],
+      "iou>=0.5": 34,
+      "iou>=0.5_rate": 0.391,
+      "iou>=0.5_ci": [
+       0.295,
+       0.496
+      ]
+     },
+     "acno": {
+      "n": 87,
+      "hit": 87,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.958,
+       1.0
+      ],
+      "cov_mean": 0.252,
+      "cov_median": 0.254,
+      "iou_mean": 0.348,
+      "iou_median": 0.339,
+      "iou>=0.3": 68,
+      "iou>=0.3_rate": 0.782,
+      "iou>=0.3_ci": [
+       0.684,
+       0.855
+      ],
+      "iou>=0.5": 3,
+      "iou>=0.5_rate": 0.034,
+      "iou>=0.5_ci": [
+       0.012,
+       0.097
+      ]
+     },
+     "sign": {
+      "n": 87,
+      "hit": 87,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.958,
+       1.0
+      ],
+      "cov_mean": 0.329,
+      "cov_median": 0.274,
+      "iou_mean": 0.414,
+      "iou_median": 0.363,
+      "iou>=0.3": 45,
+      "iou>=0.3_rate": 0.517,
+      "iou>=0.3_ci": [
+       0.414,
+       0.619
+      ],
+      "iou>=0.5": 40,
+      "iou>=0.5_rate": 0.46,
+      "iou>=0.5_ci": [
+       0.359,
+       0.564
+      ]
+     },
+     "name": {
+      "n": 87,
+      "hit": 87,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.958,
+       1.0
+      ],
+      "cov_mean": 0.386,
+      "cov_median": 0.383,
+      "iou_mean": 0.751,
+      "iou_median": 0.766,
+      "iou>=0.3": 87,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.958,
+       1.0
+      ],
+      "iou>=0.5": 85,
+      "iou>=0.5_rate": 0.977,
+      "iou>=0.5_ci": [
+       0.92,
+       0.994
+      ]
+     }
+    },
+    "bank=CANARA BANK": {
+     "date": {
+      "n": 10,
+      "hit": 10,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.722,
+       1.0
+      ],
+      "cov_mean": 0.184,
+      "cov_median": 0.186,
+      "iou_mean": 0.53,
+      "iou_median": 0.522,
+      "iou>=0.3": 10,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.722,
+       1.0
+      ],
+      "iou>=0.5": 6,
+      "iou>=0.5_rate": 0.6,
+      "iou>=0.5_ci": [
+       0.313,
+       0.832
+      ]
+     },
+     "amount": {
+      "n": 10,
+      "hit": 8,
+      "hit_rate": 0.8,
+      "hit_ci": [
+       0.49,
+       0.943
+      ],
+      "cov_mean": 0.136,
+      "cov_median": 0.153,
+      "iou_mean": 0.217,
+      "iou_median": 0.217,
+      "iou>=0.3": 5,
+      "iou>=0.3_rate": 0.5,
+      "iou>=0.3_ci": [
+       0.237,
+       0.763
+      ],
+      "iou>=0.5": 0,
+      "iou>=0.5_rate": 0.0,
+      "iou>=0.5_ci": [
+       -0.0,
+       0.278
+      ]
+     },
+     "ifsc": {
+      "n": 10,
+      "hit": 10,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.722,
+       1.0
+      ],
+      "cov_mean": 0.38,
+      "cov_median": 0.386,
+      "iou_mean": 0.395,
+      "iou_median": 0.414,
+      "iou>=0.3": 9,
+      "iou>=0.3_rate": 0.9,
+      "iou>=0.3_ci": [
+       0.596,
+       0.982
+      ],
+      "iou>=0.5": 1,
+      "iou>=0.5_rate": 0.1,
+      "iou>=0.5_ci": [
+       0.018,
+       0.404
+      ]
+     },
+     "acno": {
+      "n": 10,
+      "hit": 10,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.722,
+       1.0
+      ],
+      "cov_mean": 0.281,
+      "cov_median": 0.284,
+      "iou_mean": 0.487,
+      "iou_median": 0.472,
+      "iou>=0.3": 10,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.722,
+       1.0
+      ],
+      "iou>=0.5": 4,
+      "iou>=0.5_rate": 0.4,
+      "iou>=0.5_ci": [
+       0.168,
+       0.687
+      ]
+     },
+     "sign": {
+      "n": 10,
+      "hit": 10,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.722,
+       1.0
+      ],
+      "cov_mean": 0.132,
+      "cov_median": 0.11,
+      "iou_mean": 0.389,
+      "iou_median": 0.422,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 0.7,
+      "iou>=0.3_ci": [
+       0.397,
+       0.892
+      ],
+      "iou>=0.5": 3,
+      "iou>=0.5_rate": 0.3,
+      "iou>=0.5_ci": [
+       0.108,
+       0.603
+      ]
+     },
+     "name": {
+      "n": 10,
+      "hit": 10,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.722,
+       1.0
+      ],
+      "cov_mean": 0.432,
+      "cov_median": 0.424,
+      "iou_mean": 0.717,
+      "iou_median": 0.719,
+      "iou>=0.3": 10,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.722,
+       1.0
+      ],
+      "iou>=0.5": 10,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.722,
+       1.0
+      ]
+     }
+    },
+    "bank=ICICI BANK": {
+     "date": {
+      "n": 8,
+      "hit": 8,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.676,
+       1.0
+      ],
+      "cov_mean": 0.593,
+      "cov_median": 0.569,
+      "iou_mean": 0.752,
+      "iou_median": 0.762,
+      "iou>=0.3": 8,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.676,
+       1.0
+      ],
+      "iou>=0.5": 8,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.676,
+       1.0
+      ]
+     },
+     "amount": {
+      "n": 8,
+      "hit": 8,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.676,
+       1.0
+      ],
+      "cov_mean": 0.422,
+      "cov_median": 0.415,
+      "iou_mean": 0.509,
+      "iou_median": 0.512,
+      "iou>=0.3": 8,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.676,
+       1.0
+      ],
+      "iou>=0.5": 5,
+      "iou>=0.5_rate": 0.625,
+      "iou>=0.5_ci": [
+       0.306,
+       0.863
+      ]
+     },
+     "ifsc": {
+      "n": 8,
+      "hit": 8,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.676,
+       1.0
+      ],
+      "cov_mean": 0.573,
+      "cov_median": 0.547,
+      "iou_mean": 0.435,
+      "iou_median": 0.416,
+      "iou>=0.3": 8,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.676,
+       1.0
+      ],
+      "iou>=0.5": 1,
+      "iou>=0.5_rate": 0.125,
+      "iou>=0.5_ci": [
+       0.022,
+       0.471
+      ]
+     },
+     "acno": {
+      "n": 8,
+      "hit": 8,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.676,
+       1.0
+      ],
+      "cov_mean": 0.22,
+      "cov_median": 0.227,
+      "iou_mean": 0.436,
+      "iou_median": 0.451,
+      "iou>=0.3": 8,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.676,
+       1.0
+      ],
+      "iou>=0.5": 0,
+      "iou>=0.5_rate": 0.0,
+      "iou>=0.5_ci": [
+       0.0,
+       0.324
+      ]
+     },
+     "sign": {
+      "n": 8,
+      "hit": 8,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.676,
+       1.0
+      ],
+      "cov_mean": 0.333,
+      "cov_median": 0.38,
+      "iou_mean": 0.568,
+      "iou_median": 0.623,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 0.875,
+      "iou>=0.3_ci": [
+       0.529,
+       0.978
+      ],
+      "iou>=0.5": 5,
+      "iou>=0.5_rate": 0.625,
+      "iou>=0.5_ci": [
+       0.306,
+       0.863
+      ]
+     },
+     "name": {
+      "n": 8,
+      "hit": 8,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.676,
+       1.0
+      ],
+      "cov_mean": 0.293,
+      "cov_median": 0.305,
+      "iou_mean": 0.844,
+      "iou_median": 0.843,
+      "iou>=0.3": 8,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.676,
+       1.0
+      ],
+      "iou>=0.5": 8,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.676,
+       1.0
+      ]
+     }
+    },
+    "bank=SYNDICATE BANK": {
+     "date": {
+      "n": 7,
+      "hit": 7,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.646,
+       1.0
+      ],
+      "cov_mean": 0.597,
+      "cov_median": 0.548,
+      "iou_mean": 0.646,
+      "iou_median": 0.599,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.646,
+       1.0
+      ],
+      "iou>=0.5": 7,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.646,
+       1.0
+      ]
+     },
+     "amount": {
+      "n": 7,
+      "hit": 7,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.646,
+       1.0
+      ],
+      "cov_mean": 0.5,
+      "cov_median": 0.489,
+      "iou_mean": 0.585,
+      "iou_median": 0.58,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.646,
+       1.0
+      ],
+      "iou>=0.5": 5,
+      "iou>=0.5_rate": 0.714,
+      "iou>=0.5_ci": [
+       0.359,
+       0.918
+      ]
+     },
+     "ifsc": {
+      "n": 7,
+      "hit": 7,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.646,
+       1.0
+      ],
+      "cov_mean": 0.543,
+      "cov_median": 0.566,
+      "iou_mean": 0.548,
+      "iou_median": 0.579,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.646,
+       1.0
+      ],
+      "iou>=0.5": 4,
+      "iou>=0.5_rate": 0.571,
+      "iou>=0.5_ci": [
+       0.25,
+       0.842
+      ]
+     },
+     "acno": {
+      "n": 7,
+      "hit": 7,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.646,
+       1.0
+      ],
+      "cov_mean": 0.587,
+      "cov_median": 0.582,
+      "iou_mean": 0.754,
+      "iou_median": 0.725,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.646,
+       1.0
+      ],
+      "iou>=0.5": 7,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.646,
+       1.0
+      ]
+     },
+     "sign": {
+      "n": 7,
+      "hit": 7,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.646,
+       1.0
+      ],
+      "cov_mean": 0.515,
+      "cov_median": 0.509,
+      "iou_mean": 0.697,
+      "iou_median": 0.737,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.646,
+       1.0
+      ],
+      "iou>=0.5": 7,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.646,
+       1.0
+      ]
+     },
+     "name": {
+      "n": 7,
+      "hit": 7,
+      "hit_rate": 1.0,
+      "hit_ci": [
+       0.646,
+       1.0
+      ],
+      "cov_mean": 0.432,
+      "cov_median": 0.442,
+      "iou_mean": 0.737,
+      "iou_median": 0.733,
+      "iou>=0.3": 7,
+      "iou>=0.3_rate": 1.0,
+      "iou>=0.3_ci": [
+       0.646,
+       1.0
+      ],
+      "iou>=0.5": 7,
+      "iou>=0.5_rate": 1.0,
+      "iou>=0.5_ci": [
+       0.646,
+       1.0
+      ]
+     }
+    }
+   },
+   "complete_cheque": {
+    "all_5_text_fields_hit": 110,
+    "all_6_fields_hit": 110,
+    "all_5_text_fields_iou>=0.5": 3,
+    "all_6_fields_iou>=0.5": 2,
+    "of": 112,
+    "all_5_text_fields_hit_ci": [
+     0.937,
+     0.995
+    ],
+    "all_6_fields_hit_ci": [
+     0.937,
+     0.995
+    ],
+    "all_5_text_fields_iou>=0.5_ci": [
+     0.009,
+     0.076
+    ],
+    "all_6_fields_iou>=0.5_ci": [
+     0.005,
+     0.063
+    ]
+   },
+   "errors": [],
+   "latency_s": {
+    "mean": 9.92,
+    "median": 9.23,
+    "p95": 15.43,
+    "max": 18.31
+   },
+   "detections_per_image": {
+    "mean": 35.8,
+    "outside_all_boxes_mean": 19.2,
+    "images_with_zero_detections": 0,
+    "detections_serving_2plus_fields_total": 1
+   },
+   "meta": {
+    "impl": "standard",
+    "threads": 2,
+    "images": 112,
+    "wall_s": 1111.2,
+    "cpu_cores_used": 1.94,
+    "peak_rss_mb": 1580
+   }
+  }
+ },
+ "paired_hybrid_vs_standard": {
+  "date": {
+   "both_hit": 112,
+   "only_hybrid": 0,
+   "only_standard": 0,
+   "neither": 0,
+   "cov_mean_diff_hybrid_minus_standard": 0.0,
+   "iou_mean_diff_hybrid_minus_standard": 0.0
+  },
+  "amount": {
+   "both_hit": 110,
+   "only_hybrid": 0,
+   "only_standard": 0,
+   "neither": 2,
+   "cov_mean_diff_hybrid_minus_standard": 0.0,
+   "iou_mean_diff_hybrid_minus_standard": 0.0
+  },
+  "ifsc": {
+   "both_hit": 112,
+   "only_hybrid": 0,
+   "only_standard": 0,
+   "neither": 0,
+   "cov_mean_diff_hybrid_minus_standard": 0.0,
+   "iou_mean_diff_hybrid_minus_standard": 0.0
+  },
+  "acno": {
+   "both_hit": 112,
+   "only_hybrid": 0,
+   "only_standard": 0,
+   "neither": 0,
+   "cov_mean_diff_hybrid_minus_standard": 0.0,
+   "iou_mean_diff_hybrid_minus_standard": 0.0
+  },
+  "sign": {
+   "both_hit": 112,
+   "only_hybrid": 0,
+   "only_standard": 0,
+   "neither": 0,
+   "cov_mean_diff_hybrid_minus_standard": 0.0,
+   "iou_mean_diff_hybrid_minus_standard": 0.0
+  },
+  "name": {
+   "both_hit": 112,
+   "only_hybrid": 0,
+   "only_standard": 0,
+   "neither": 0,
+   "cov_mean_diff_hybrid_minus_standard": 0.0,
+   "iou_mean_diff_hybrid_minus_standard": 0.0
+  }
+ }
+}
